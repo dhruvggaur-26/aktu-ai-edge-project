@@ -1,0 +1,24 @@
+{
+  "ID": "Gov_001",
+  "Title": "प्रधानमंत्री सुरक्षा बीमा योजना",
+  "baseline": [
+    {
+      "concept": "Healthcare & Public Health",
+      "score": 0.8002
+    },
+    {
+      "concept": "Housing & Basic Services",
+      "score": 0.7966
+    }
+  ],
+  "updated": [
+    {
+      "concept": "Healthcare & Public Health",
+      "score": 0.8002
+    },
+    {
+      "concept": "Housing & Basic Services",
+      "score": 0.7966
+    }
+  ]
+}

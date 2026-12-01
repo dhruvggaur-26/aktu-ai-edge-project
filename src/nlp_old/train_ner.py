@@ -9,8 +9,12 @@ from transformers import (
 )
 import evaluate
 import numpy as np
+from pathlib import Path
 
 # 1. Configuration and Setup
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+MODEL_CHECKPOINT_DIR = PROJECT_ROOT / "models" / "pytorch" / "indic_ner_checkpoint"
+FINAL_MODEL_DIR = PROJECT_ROOT / "models" / "pytorch" / "indic_ner_final"
 MODEL_NAME = "ai4bharat/indic-bert"
 DATASET_NAME = "ai4bharat/naamapadam"
 LANGUAGE = "hi" # Let's start with Hindi for the baseline
@@ -57,12 +61,18 @@ tokenized_datasets = dataset.map(tokenize_and_align_labels, batched=True)
 # IndicBERT is a multilingual ALBERT model covering 12 major Indian languages.
 model = AutoModelForTokenClassification.from_pretrained(
     MODEL_NAME, 
-    num_labels=7
+    num_labels=len(label_list),
+    id2label=id2label,
+    label2id=label2id
 )
 
 # 5. Define Evaluation Metrics
 seqeval = evaluate.load("seqeval")
 label_list = ['B-LOC', 'B-ORG', 'B-PER', 'I-LOC', 'I-ORG', 'I-PER', 'O']
+
+# Keep the saved model self-describing.
+id2label = {i: label for i, label in enumerate(label_list)}
+label2id = {label: i for i, label in id2label.items()}
 
 def compute_metrics(p):
     predictions, labels = p
@@ -87,7 +97,7 @@ def compute_metrics(p):
 
 # 6. Training Arguments
 training_args = TrainingArguments(
-    output_dir="../../models/pytorch/indic_ner_checkpoint",
+    output_dir=str(MODEL_CHECKPOINT_DIR),
     learning_rate=2e-5,
     per_device_train_batch_size=16,
     per_device_eval_batch_size=16,
@@ -101,8 +111,8 @@ training_args = TrainingArguments(
 trainer = Trainer(
     model=model,
     args=training_args,
-    train_dataset=tokenized_datasets["train"].select(range(1000)), # Subset for initial testing
-    eval_dataset=tokenized_datasets["validation"].select(range(200)),
+    train_dataset=tokenized_datasets["train"].select(range(min(1000, len(tokenized_datasets["train"])))), # Subset for initial testing
+    eval_dataset=tokenized_datasets["validation"].select(range(min(200, len(tokenized_datasets["validation"])))),
     processing_class=tokenizer,
     data_collator=DataCollatorForTokenClassification(tokenizer=tokenizer),
     compute_metrics=compute_metrics,
@@ -112,5 +122,5 @@ print("Starting training...")
 trainer.train()
 
 # 8. Save the Final Model for Member 2
-trainer.save_model("../../models/pytorch/indic_ner_final")
+trainer.save_model(str(FINAL_MODEL_DIR))
 print("Model saved successfully! Member 2 can now begin ONNX quantization.")

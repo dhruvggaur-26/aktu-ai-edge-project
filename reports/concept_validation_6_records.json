@@ -1,0 +1,110 @@
+[
+  {
+    "ID": "Gov_001",
+    "title": "प्रधानमंत्री सुरक्षा बीमा योजना",
+    "expected_primary": "Economy & Finance",
+    "predicted_top2": [
+      {
+        "concept": "Healthcare & Public Health",
+        "score": 0.8002
+      },
+      {
+        "concept": "Housing & Basic Services",
+        "score": 0.7966
+      }
+    ],
+    "expected_rank_in_top2": null,
+    "top1_correct": false,
+    "top2_correct": false
+  },
+  {
+    "ID": "MYSCHEME_EN_005",
+    "title": "Pension Scheme to Widow",
+    "expected_primary": "Social Welfare & Inclusion",
+    "predicted_top2": [
+      {
+        "concept": "Social Welfare & Inclusion",
+        "score": 0.8278
+      },
+      {
+        "concept": "Housing & Basic Services",
+        "score": 0.8151
+      }
+    ],
+    "expected_rank_in_top2": 1,
+    "top1_correct": true,
+    "top2_correct": true
+  },
+  {
+    "ID": "MYSCHEME_EN_007",
+    "title": "Agnipath Yojana",
+    "expected_primary": "Defence & Security",
+    "predicted_top2": [
+      {
+        "concept": "Defence & Security",
+        "score": 0.8126
+      },
+      {
+        "concept": "Employment & Skill Development",
+        "score": 0.8115
+      }
+    ],
+    "expected_rank_in_top2": 1,
+    "top1_correct": true,
+    "top2_correct": true
+  },
+  {
+    "ID": "MYSCHEME_EN_011",
+    "title": "National Savings Time Deposit (TD)",
+    "expected_primary": "Economy & Finance",
+    "predicted_top2": [
+      {
+        "concept": "Housing & Basic Services",
+        "score": 0.8011
+      },
+      {
+        "concept": "Digital Transformation",
+        "score": 0.7979
+      }
+    ],
+    "expected_rank_in_top2": null,
+    "top1_correct": false,
+    "top2_correct": false
+  },
+  {
+    "ID": "MYSCHEME_EN_020",
+    "title": "Halpati Housing Scheme",
+    "expected_primary": "Housing & Basic Services",
+    "predicted_top2": [
+      {
+        "concept": "Housing & Basic Services",
+        "score": 0.8108
+      },
+      {
+        "concept": "Law & Justice",
+        "score": 0.8079
+      }
+    ],
+    "expected_rank_in_top2": 1,
+    "top1_correct": true,
+    "top2_correct": true
+  },
+  {
+    "ID": "MYSCHEME_EN_034",
+    "title": "Financial Loan for Training of Commercial Pilot",
+    "expected_primary": "Employment & Skill Development",
+    "predicted_top2": [
+      {
+        "concept": "Education",
+        "score": 0.8181
+      },
+      {
+        "concept": "Housing & Basic Services",
+        "score": 0.8154
+      }
+    ],
+    "expected_rank_in_top2": null,
+    "top1_correct": false,
+    "top2_correct": false
+  }
+]

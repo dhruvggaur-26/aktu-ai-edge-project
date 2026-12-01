@@ -43,49 +43,34 @@ The project is divided into four main modules.
 
 ## Module 1 — Data Ingestion Module
 
-### Objective
+The Data Ingestion Module is responsible for collecting and preparing multilingual textual data from different online sources such as websites, news portals, government portals, and other publicly available sources. The collected data may contain different languages, formats, and unnecessary information. Therefore, the module performs basic data validation and preprocessing to ensure that the input data is suitable for further analysis. It includes operations such as removing unwanted content, handling incomplete or duplicate data, detecting the language of the text, and tokenizing the text into smaller meaningful units. The processed data is then passed to the AI Analytics Engine for further analysis.
 
-The Data Ingestion Module is responsible for collecting and preparing multilingual textual data for downstream NLP and AI processing.
-
-### Responsibilities
-
-- Collect textual data from:
-  - Government portals
-  - News portals
-  - Websites
-  - Other relevant online sources
-- Validate collected records.
-- Clean collected text.
-- Detect the language of textual content.
-- Tokenize textual data.
-- Normalize collected records into a common data structure.
-- Prepare a clean and structured dataset for the AI Analytics Engine.
+### Major Features:
+- Collection of multilingual textual data.
+- Data validation and basic quality checking.
+- Removal of unwanted or duplicate content.
+- Language detection.
+- Text cleaning and normalization.
+- Tokenization of textual data.
+- Preparation of structured input for NLP processing.
 
 ### Current Data Sources
-
 The current dataset collection includes government-related textual information from:
-
 - Press Information Bureau (PIB)
 - Prime Minister of India (PM India)
 - News On AIR
 - DD News
 - MyScheme
+- Lok Bhavan Maharashtra
+- MahaSamvad
 
 ### Current Languages
-
-The project currently works with:
-
-- Hindi
-- English
-
-Additional multilingual expansion may be performed as the project develops.
+- Hindi (`hi`)
+- English (`en`)
+- Marathi (`mr`)
 
 ### Current Dataset Structure
-
-The raw datasets are maintained separately according to source and language.
-
-Examples:
-
+The raw datasets are maintained separately according to source and language:
 ```text
 data/raw/
 ├── pib_raw.jsonl
@@ -96,4 +81,68 @@ data/raw/
 ├── pmindia_english_raw.jsonl
 ├── newsonair_english_raw.jsonl
 ├── myscheme_english_raw.jsonl
+├── lokbhavan_marathi_raw.jsonl
+├── mahasamvad_marathi_raw.jsonl
 └── government_data_raw.xlsx
+```
+
+---
+
+## Module 2 — AI Analytics Engine
+
+The AI Analytics Engine is the core processing module of the proposed system. It applies Natural Language Processing (NLP) techniques to analyze the multilingual textual data received from the Data Ingestion Module. The module performs multiple analytical tasks to extract meaningful information from unstructured text. Named Entity Recognition (NER) is used to identify important entities such as people, organizations, locations, and other relevant entities. Concept Discovery identifies important concepts present in the text, while keyword and key phrase extraction helps identify the major topics or terms. The module also identifies semantic relationships between extracted information and performs Sentiment Analysis to determine the sentiment expressed in the text. The output of this module is structured information that can be stored and analyzed further.
+
+### Major Features:
+- Multilingual Natural Language Processing.
+- Named Entity Recognition (NER).
+- Concept Discovery.
+- Keyword extraction.
+- Key phrase extraction.
+- Semantic relationship identification.
+- Sentiment Analysis.
+- Generation of structured analytical insights.
+
+### Innovative Aspect:
+The integration of NER, Concept Discovery, semantic relationship identification, and Sentiment Analysis within a common analytics engine allows different aspects of textual information to be analyzed together.
+
+
+---
+
+---
+
+## Module 3: Knowledge Base Management Module
+
+The Knowledge Base Management Module is responsible for storing and organizing the information extracted by the AI Analytics Engine. It stores processed documents along with identified entities, concepts, sentiment information, and related metadata. The module maintains relationships between entities and concepts so that the extracted information can be accessed in a structured manner. It also provides indexing and mapping mechanisms to improve information retrieval and searching. Users can search, filter, and retrieve relevant information from the stored knowledge base. This module acts as the connection between the AI analysis results and the interactive analytics dashboard.
+
+### Major Features:
+- Storage of processed documents.
+- Storage of extracted entities and concepts.
+- Storage of sentiment information.
+- Metadata management.
+- Entity relationship management.
+- Concept mapping.
+- Data indexing.
+- Search and filtering.
+- Efficient information retrieval.
+
+### Possible Technology:
+The project proposal identifies Neo4j/RDF-based knowledge representation for integrating entity, concept, and sentiment information.
+
+---
+
+## Module 4: Interactive Analytics Dashboard
+
+The Interactive Analytics Dashboard provides a user-friendly interface for viewing and interacting with the information generated by the system. It presents extracted entities, concepts, multilingual statistics, sentiment results, trends, and other analytical information through interactive charts, graphs, tables, and visual elements. The dashboard will also allow users to search and filter the available information according to their requirements. Users can generate reports and export relevant analytical results for further use. The interface will be designed to be responsive so that the system can be accessed conveniently through different screen sizes.
+
+### Major Features:
+- Interactive visualization of entities.
+- Concept visualization.
+- Multilingual statistics.
+- Sentiment trend visualization.
+- Analytical charts and graphs.
+- Advanced search.
+- Data filtering.
+- Report generation.
+- Data export.
+
+

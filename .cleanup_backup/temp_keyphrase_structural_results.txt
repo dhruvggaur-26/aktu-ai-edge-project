@@ -1,0 +1,1788 @@
+KEY PHRASE STRUCTURAL FILTER EXPERIMENT
+======================================================================
+
+======================================================================
+1. NewsOnAir_EN_034 [en]
+TEXT: The Defence Ministry today signed a contract with Accurate Industrial Controls Private Limited in New Delhi to procure Auxiliary Power Units (APUs) for T-72 and T-90 Tanks at a cost of 586 crore rupees. The contract was signed in presence of Defence Secretary Rajesh Kumar Singh. The Ministry said th
+----------------------------------------------------------------------
+1. Auxiliary Power Units
+   YAKE : 0.0008
+   E5   : 0.8291
+   NGRAM: 3
+   FILTER: accepted
+2. Defence Ministry
+   YAKE : 0.0198
+   E5   : 0.8280
+   NGRAM: 2
+   FILTER: accepted
+3. Defence Secretary Rajesh
+   YAKE : 0.0046
+   E5   : 0.8178
+   NGRAM: 3
+   FILTER: accepted
+4. Auxiliary Power
+   YAKE : 0.0132
+   E5   : 0.8157
+   NGRAM: 2
+   FILTER: accepted
+5. Defence Secretary
+   YAKE : 0.0230
+   E5   : 0.8131
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+2. MYSCHEME_EN_058 [en]
+TEXT: Brief Description: The aims to award laptops to meritorious students of Board Examination. Through this scheme, laptops are provided to eligible students who meet the published merit criteria. Detailed Description: The scheme "Awarding of Laptops to Meritorious Students of Meghalaya " has been imple
+----------------------------------------------------------------------
+1. Class XII
+   YAKE : 0.0210
+   E5   : 0.8212
+   NGRAM: 2
+   FILTER: accepted
+2. School Board Examinations
+   YAKE : 0.0097
+   E5   : 0.8158
+   NGRAM: 3
+   FILTER: accepted
+3. Board Examination
+   YAKE : 0.0189
+   E5   : 0.8153
+   NGRAM: 2
+   FILTER: accepted
+4. Meghalaya Board
+   YAKE : 0.0367
+   E5   : 0.8147
+   NGRAM: 2
+   FILTER: accepted
+5. Board Examinations
+   YAKE : 0.0189
+   E5   : 0.8126
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+3. MYSCHEME_EN_013 [en]
+TEXT: Brief Description: A scholarship scheme by the University Grants Commission for Girl students who are admitted in the first year of PG courses in any designated university or a postgraduate college, and happen to be the only girl child in the family. The amount of fellowship is ₹ 36,200/- per annum.
+----------------------------------------------------------------------
+1. scholarship scheme
+   YAKE : 0.0479
+   E5   : 0.8533
+   NGRAM: 2
+   FILTER: accepted
+2. University Grants Commission
+   YAKE : 0.0039
+   E5   : 0.8430
+   NGRAM: 3
+   FILTER: accepted
+3. University Grants
+   YAKE : 0.0228
+   E5   : 0.8393
+   NGRAM: 2
+   FILTER: accepted
+4. National Scholarship
+   YAKE : 0.0557
+   E5   : 0.8332
+   NGRAM: 2
+   FILTER: accepted
+5. Grants Commission
+   YAKE : 0.0186
+   E5   : 0.8304
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+4. NewsOnAir_EN_086 [en]
+TEXT: Science and Technology Minister Dr Jitendra Singh has said that digital technologies can provide greater visibility, prediction, coordination and operational efficiency. The Minister said this while addressing the third edition of FICCI Conference on Digitalisation, AI Automation and Technology Inte
+----------------------------------------------------------------------
+1. digital technologies
+   YAKE : 0.0468
+   E5   : 0.8355
+   NGRAM: 2
+   FILTER: accepted
+2. Technology Minister
+   YAKE : 0.0270
+   E5   : 0.8284
+   NGRAM: 2
+   FILTER: accepted
+3. Conference on Digitalisation
+   YAKE : 0.0373
+   E5   : 0.8242
+   NGRAM: 3
+   FILTER: accepted
+4. Technology Pivot
+   YAKE : 0.0534
+   E5   : 0.8215
+   NGRAM: 2
+   FILTER: accepted
+5. FICCI Conference
+   YAKE : 0.0429
+   E5   : 0.8208
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+5. PIB_EN_041 [en]
+TEXT: Vice President of India, Shri C. P. Radhakrishnan, will visit Raipur, Chhattisgarh, on September 2, 2026. During his visit, the Vice President will attend the 3rd Convocation of AIIMS Raipur. ***** PR/ASM/VMJ Vice President of India, Shri C. P. Radhakrishnan, will visit Raipur, Chhattisgarh, on Sept
+----------------------------------------------------------------------
+1. Vice President
+   YAKE : 0.0225
+   E5   : 0.8233
+   NGRAM: 2
+   FILTER: accepted
+2. AIIMS Raipur
+   YAKE : 0.0444
+   E5   : 0.8201
+   NGRAM: 2
+   FILTER: accepted
+3. Convocation of AIIMS
+   YAKE : 0.0568
+   E5   : 0.8177
+   NGRAM: 3
+   FILTER: accepted
+4. VMJ Vice President
+   YAKE : 0.0403
+   E5   : 0.8131
+   NGRAM: 3
+   FILTER: accepted
+5. President of India
+   YAKE : 0.0632
+   E5   : 0.8100
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+6. PIB_EN_026 [en]
+TEXT: Vice-President Shri C. P. Radhakrishnan today visited the Donyi-Polo Mission School for the Hearing, Visually and Intellectually Impaired at Chimpu, Itanagar, and interacted with students, teachers and staff. He visited various activity areas of the institution and addressed the students. Vice-Presi
+----------------------------------------------------------------------
+1. Donyi-Polo Mission School
+   YAKE : 0.0050
+   E5   : 0.8352
+   NGRAM: 3
+   FILTER: accepted
+2. Vice-President Shri
+   YAKE : 0.0118
+   E5   : 0.8212
+   NGRAM: 2
+   FILTER: accepted
+3. Minister Shri Pema
+   YAKE : 0.0035
+   E5   : 0.8152
+   NGRAM: 3
+   FILTER: accepted
+4. Shri Pema Khandu
+   YAKE : 0.0052
+   E5   : 0.8113
+   NGRAM: 3
+   FILTER: accepted
+5. Minister Shri Chowna
+   YAKE : 0.0097
+   E5   : 0.8094
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+7. PIB_EN_015 [en]
+TEXT: Vice-President of India, Shri C. P. Radhakrishnan, today inaugurated the Centenary Conference of the UPASI (United Planters’ Association of Southern India) Tea Research Foundation at Coonoor, The Nilgiris, and called for greater research, modernisation, branding and value addition to make Indian tea
+----------------------------------------------------------------------
+1. Tea Research Foundation
+   YAKE : 0.0038
+   E5   : 0.8367
+   NGRAM: 3
+   FILTER: accepted
+2. Tea Research
+   YAKE : 0.0031
+   E5   : 0.8331
+   NGRAM: 2
+   FILTER: accepted
+3. market Indian tea
+   YAKE : 0.0104
+   E5   : 0.8326
+   NGRAM: 3
+   FILTER: accepted
+4. Centenary Conference
+   YAKE : 0.0146
+   E5   : 0.8218
+   NGRAM: 2
+   FILTER: accepted
+5. Indian tea
+   YAKE : 0.0051
+   E5   : 0.8218
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+8. MYSCHEME_EN_072 [en]
+TEXT: Brief Description: It is the policy of the Government of National Capital Territory of Delhi that students get access to high quality higher education provided by Delhi State Universities irrespective of their caste, creed, economic background, or gender. Detailed Description: Detailed Delhi Governm
+----------------------------------------------------------------------
+1. Delhi Higher Education
+   YAKE : 0.0056
+   E5   : 0.8314
+   NGRAM: 3
+   FILTER: accepted
+2. Detailed Delhi Government
+   YAKE : 0.0059
+   E5   : 0.8311
+   NGRAM: 3
+   FILTER: accepted
+3. tuition fee
+   YAKE : 0.0142
+   E5   : 0.8256
+   NGRAM: 2
+   FILTER: accepted
+4. Delhi State Universities
+   YAKE : 0.0090
+   E5   : 0.8253
+   NGRAM: 3
+   FILTER: accepted
+5. Delhi State
+   YAKE : 0.0127
+   E5   : 0.8205
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+9. NewsOnAir_EN_084 [en]
+TEXT: BJP’s month-long nationwide Seva Sankalp Abhiyaan has begun from today to mark the completion of 25 years of Prime Minister Narendra Modi’s public life and service. As part of the Seva Sankalp Abhiyaan which will continue till 17th of next month, the first day of the campaign is being observed as Se
+----------------------------------------------------------------------
+1. Narendra Modi
+   YAKE : 0.0179
+   E5   : 0.8339
+   NGRAM: 2
+   FILTER: accepted
+2. Prime Minister Modi
+   YAKE : 0.0079
+   E5   : 0.8327
+   NGRAM: 3
+   FILTER: accepted
+3. Prime Minister Narendra
+   YAKE : 0.0040
+   E5   : 0.8324
+   NGRAM: 3
+   FILTER: accepted
+4. Prime Minister
+   YAKE : 0.0141
+   E5   : 0.8317
+   NGRAM: 2
+   FILTER: accepted
+5. blood donation
+   YAKE : 0.0351
+   E5   : 0.8294
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+10. MYSCHEME_EN_053 [en]
+TEXT: Brief Description: The "Passenger Auto Rickshaw Loan Scheme" introduced by the Social Justice and Empowerment Department offers financial assistance in the form of loans to Scheduled Caste individuals from Antyodaya families to purchase passenger auto rickshaws and enhance their livelihood opportuni
+----------------------------------------------------------------------
+1. Rickshaw Loan Scheme
+   YAKE : 0.0017
+   E5   : 0.8525
+   NGRAM: 3
+   FILTER: accepted
+2. Auto Rickshaw Loan
+   YAKE : 0.0010
+   E5   : 0.8497
+   NGRAM: 3
+   FILTER: accepted
+3. Rickshaw Loan
+   YAKE : 0.0093
+   E5   : 0.8415
+   NGRAM: 2
+   FILTER: accepted
+4. passenger auto rickshaws
+   YAKE : 0.0006
+   E5   : 0.8401
+   NGRAM: 3
+   FILTER: accepted
+5. Scheduled Caste individuals
+   YAKE : 0.0022
+   E5   : 0.8328
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+11. NewsOnAir_EN_053 [en]
+TEXT: SEMICON India 2026, the fifth edition of India’s flagship semiconductor conference, concluded successfully at Yashobhoomi in New Delhi yesterday. The three-day conference under the theme “Silicon to Systems: Building the Ecosystem” featured over 600 exhibitors. These included around 300 internationa
+----------------------------------------------------------------------
+1. inaugurated SEMICON India
+   YAKE : 0.0384
+   E5   : 0.8580
+   NGRAM: 3
+   FILTER: accepted
+2. flagship semiconductor conference
+   YAKE : 0.0168
+   E5   : 0.8463
+   NGRAM: 3
+   FILTER: accepted
+3. SEMICON India
+   YAKE : 0.0306
+   E5   : 0.8393
+   NGRAM: 2
+   FILTER: accepted
+4. flagship semiconductor
+   YAKE : 0.0651
+   E5   : 0.8375
+   NGRAM: 2
+   FILTER: accepted
+5. Silicon to Systems
+   YAKE : 0.0329
+   E5   : 0.8163
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+12. PMIndia_EN_086 [en]
+TEXT: Prime Minister Shri Narendra Modi today met with the President of the Islamic Republic of Iran, H.E. Dr. Masoud Pezeshkian, on the sidelines of the BRICS Summit in New Delhi. This was the second meeting between the two leaders in under two weeks. They had met earlier on the sidelines of the SCO Summ
+----------------------------------------------------------------------
+1. BRICS Summit
+   YAKE : 0.0322
+   E5   : 0.8336
+   NGRAM: 2
+   FILTER: accepted
+2. Prime Minister
+   YAKE : 0.0143
+   E5   : 0.8268
+   NGRAM: 2
+   FILTER: accepted
+3. Narendra Modi
+   YAKE : 0.0038
+   E5   : 0.8199
+   NGRAM: 2
+   FILTER: accepted
+4. Prime Minister Shri
+   YAKE : 0.0036
+   E5   : 0.8155
+   NGRAM: 3
+   FILTER: accepted
+5. Masoud Pezeshkian
+   YAKE : 0.0149
+   E5   : 0.8122
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+13. MYSCHEME_EN_045 [en]
+TEXT: Brief Description: The scheme “Stipends to Students of Economically Backward Class for Technical and Vocational Courses after SSC” by the Social Justice and Empowerment Department, Government of Gujarat, supports education for backward class students by providing a monthly stipend for one year. Deta
+----------------------------------------------------------------------
+1. vocational education
+   YAKE : 0.0333
+   E5   : 0.8285
+   NGRAM: 2
+   FILTER: accepted
+2. Economically Backward Class
+   YAKE : 0.0021
+   E5   : 0.8285
+   NGRAM: 3
+   FILTER: accepted
+3. Digital Gujarat
+   YAKE : 0.0307
+   E5   : 0.8282
+   NGRAM: 2
+   FILTER: accepted
+4. Backward Class
+   YAKE : 0.0062
+   E5   : 0.8236
+   NGRAM: 2
+   FILTER: accepted
+5. Government ITI
+   YAKE : 0.0318
+   E5   : 0.8227
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+14. NewsOnAir_EN_009 [en]
+TEXT: Union Minister of Heavy Industries H.D. Kumaraswamy today said that India and the European Union can combine their strengths to accelerate the clean energy transition and advance sustainable transport through innovative e-mobility solutions. The Minister held discussions with a delegation of the Com
+----------------------------------------------------------------------
+1. Minister highlighted India
+   YAKE : 0.0526
+   E5   : 0.8381
+   NGRAM: 3
+   FILTER: accepted
+2. European Union
+   YAKE : 0.0353
+   E5   : 0.8264
+   NGRAM: 2
+   FILTER: accepted
+3. Union Minister
+   YAKE : 0.0367
+   E5   : 0.8263
+   NGRAM: 2
+   FILTER: accepted
+4. Heavy Industries
+   YAKE : 0.0048
+   E5   : 0.8259
+   NGRAM: 2
+   FILTER: accepted
+5. energy transition
+   YAKE : 0.0734
+   E5   : 0.8257
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+15. PMIndia_EN_023 [en]
+TEXT: Prime Minister Shri Narendra Modi will distribute more than 51,000 appointment letters to newly appointed youth in various Government Organisations at the 20th Rozgar Mela on 19 September 2026 at 12:30 PM via video conferencing. He will also address the newly selected candidates on the occasion. Thi
+----------------------------------------------------------------------
+1. Rozgar Mela
+   YAKE : 0.0130
+   E5   : 0.8343
+   NGRAM: 2
+   FILTER: accepted
+2. Minister Shri
+   YAKE : 0.0049
+   E5   : 0.8230
+   NGRAM: 2
+   FILTER: accepted
+3. Prime Minister
+   YAKE : 0.0113
+   E5   : 0.8224
+   NGRAM: 2
+   FILTER: accepted
+4. Narendra Modi
+   YAKE : 0.0049
+   E5   : 0.8198
+   NGRAM: 2
+   FILTER: accepted
+5. video conferencing
+   YAKE : 0.0302
+   E5   : 0.8097
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+16. MYSCHEME_EN_017 [en]
+TEXT: Brief Description: The scheme "Coffee Development Programme in North Eastern Region: Expansion of Coffee" by the Coffee Board, Department of Commerce, Ministry of Commerce and Industry, aims to facilitate afforestation in the Jhum lands and help settle the tribals on a permanent footing. Detailed De
+----------------------------------------------------------------------
+1. Coffee Development Programme
+   YAKE : 0.0006
+   E5   : 0.8586
+   NGRAM: 3
+   FILTER: accepted
+2. Coffee Development Project
+   YAKE : 0.0020
+   E5   : 0.8474
+   NGRAM: 3
+   FILTER: accepted
+3. Coffee Development
+   YAKE : 0.0032
+   E5   : 0.8439
+   NGRAM: 2
+   FILTER: accepted
+4. Integrated Coffee Development
+   YAKE : 0.0020
+   E5   : 0.8410
+   NGRAM: 3
+   FILTER: accepted
+5. Development Programme
+   YAKE : 0.0048
+   E5   : 0.8348
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+17. MYSCHEME_EN_016 [en]
+TEXT: Brief Description: The scheme “Scheme for Grant of Rewards to the Children of Salt Labourers” was launched by Department for Promotion of Industry and Internal Trade (DPIIT), Ministry of Commerce and Industry in the year 1985. Detailed Description: The scheme “Scheme for Grant of Rewards to the Chil
+----------------------------------------------------------------------
+1. Salt Industry
+   YAKE : 0.0142
+   E5   : 0.8281
+   NGRAM: 2
+   FILTER: accepted
+2. Salt Factory
+   YAKE : 0.0089
+   E5   : 0.8268
+   NGRAM: 2
+   FILTER: accepted
+3. salt workers
+   YAKE : 0.0118
+   E5   : 0.8252
+   NGRAM: 2
+   FILTER: accepted
+4. Salt Labourers
+   YAKE : 0.0120
+   E5   : 0.8244
+   NGRAM: 2
+   FILTER: accepted
+5. salt worker
+   YAKE : 0.0079
+   E5   : 0.8182
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+18. MYSCHEME_EN_048 [en]
+TEXT: Brief Description: The scheme "Tution Sahay Yojana (Unreserved Category)" by the Department of Social Justice and Empowerment, Gujarat, aims to provide financial assistance of ₹15,000/- annually to unreserved category students in the science stream of Class 11th and 12th. Detailed Description: The s
+----------------------------------------------------------------------
+1. Tuition Sahay Yojana
+   YAKE : 0.0085
+   E5   : 0.8290
+   NGRAM: 3
+   FILTER: accepted
+2. Gujarat Unreserved Educational
+   YAKE : 0.0120
+   E5   : 0.8288
+   NGRAM: 3
+   FILTER: accepted
+3. Tution Sahay Yojana
+   YAKE : 0.0010
+   E5   : 0.8223
+   NGRAM: 3
+   FILTER: accepted
+4. unreserved category students
+   YAKE : 0.0158
+   E5   : 0.8150
+   NGRAM: 3
+   FILTER: accepted
+5. Tution Sahay
+   YAKE : 0.0079
+   E5   : 0.8146
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+19. PIB_EN_012 [en]
+TEXT: The President of India, Smt. Droupadi Murmu has greeted teachers across the country on the eve of Teachers’ Day. In a message, the President has said, “On the occasion of Teachers’ Day, I extend my heartfelt greetings to all our teachers across the country. Teachers’ Day is observed to mark the birt
+----------------------------------------------------------------------
+1. Sarvepalli Radhakrishnan
+   YAKE : 0.0813
+   E5   : 0.8416
+   NGRAM: 2
+   FILTER: accepted
+2. Teachers’ Day
+   YAKE : 0.0102
+   E5   : 0.8349
+   NGRAM: 2
+   FILTER: accepted
+3. President of India
+   YAKE : 0.0250
+   E5   : 0.8286
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+20. PIB_EN_020 [en]
+TEXT: Vice-President of India, Shri C. P. Radhakrishnan, today participated as the Chief Guest at the 79th Hyderabad Liberation Day celebrations held at Parade Ground, Secunderabad, Telangana. Vice-President Shri C. P. Radhakrishnan participated as Chief Guest at the 79th Hyderabad Liberation Day celebrat
+----------------------------------------------------------------------
+1. Hyderabad Liberation Day
+   YAKE : 0.0006
+   E5   : 0.8343
+   NGRAM: 3
+   FILTER: accepted
+2. Hyderabad Liberation
+   YAKE : 0.0021
+   E5   : 0.8272
+   NGRAM: 2
+   FILTER: accepted
+3. Sardar Patel
+   YAKE : 0.0129
+   E5   : 0.8267
+   NGRAM: 2
+   FILTER: accepted
+4. Vice-President Shri
+   YAKE : 0.0077
+   E5   : 0.8230
+   NGRAM: 2
+   FILTER: accepted
+5. Liberation Day celebrations
+   YAKE : 0.0025
+   E5   : 0.8179
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+21. NewsOnAir_HI_004 [hi]
+TEXT: जल शक्ति मंत्री सी आर पाटिल ने राज्यों और केंद्र शासित प्रदेशों के साथ वर्चुअल बैठक के दौरान स्वच्छ सेवा आकलन (एसएसए) का शुभारंभ किया। मंत्रालय ने कहा कि एसएसए ग्राम पंचायत स्तर का वार्षिक डिजिटल स्व-मूल्यांकन ढांचा है, जिसे ग्रामीण क्षेत्रों में स्वच्छता सेवा वितरण के आकलन और निगरानी के लिए विकसित 
+----------------------------------------------------------------------
+1. स्वच्छ सेवा आकलन
+   YAKE : 0.0013
+   E5   : 0.8412
+   NGRAM: 3
+   FILTER: accepted
+2. स्वच्छता सेवा वितरण
+   YAKE : 0.0005
+   E5   : 0.8392
+   NGRAM: 3
+   FILTER: accepted
+3. स्वच्छता सेवा
+   YAKE : 0.0047
+   E5   : 0.8363
+   NGRAM: 2
+   FILTER: accepted
+4. स्वच्छ सेवा
+   YAKE : 0.0107
+   E5   : 0.8269
+   NGRAM: 2
+   FILTER: accepted
+5. सेवा आकलन
+   YAKE : 0.0107
+   E5   : 0.8266
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+22. NewsOnAir_HI_054 [hi]
+TEXT: भारत के मुख्य न्यायाधीश (सीजेआई) सूर्यकांत ने न्यायाधीशों के विरुद्ध शिकायतों के निवारण हेतु सर्वोच्च न्यायालय और उच्च न्यायालयों द्वारा विकसित तंत्र को सुदृढ़, सक्रिय और समयबद्ध बताया है। उन्होंने न्यायपालिका में निरंतर सुधार और अधिक पारदर्शिता की आवश्यकता पर बल दिया। नई दिल्ली में कल आयोजित राम जे
+----------------------------------------------------------------------
+1. सर्वोच्च न्यायालय
+   YAKE : 0.0028
+   E5   : 0.8398
+   NGRAM: 2
+   FILTER: accepted
+2. मुख्य न्यायाधीश
+   YAKE : 0.0028
+   E5   : 0.8394
+   NGRAM: 2
+   FILTER: accepted
+3. हेतु सर्वोच्च न्यायालय
+   YAKE : 0.0005
+   E5   : 0.8221
+   NGRAM: 3
+   FILTER: accepted
+4. निवारण हेतु सर्वोच्च
+   YAKE : 0.0005
+   E5   : 0.8060
+   NGRAM: 3
+   FILTER: accepted
+5. छठे संस्करण
+   YAKE : 0.0058
+   E5   : 0.7951
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+23. 2305582 [hi]
+TEXT: प्रधानमंत्री श्री नरेंद्र मोदी के 'आत्मनिर्भर और समृद्ध किसान' के विजन को धरातल पर तेजी से उतारते हुए केंद्रीय कृषि एवं किसान कल्याण और ग्रामीण विकास मंत्री श्री शिवराज सिंह चौहान ने आज पांच राज्यों- उत्तराखंड, आंध्र प्रदेश, ओडिशा, तमिलनाडु और त्रिपुरा के कृषि मंत्रियों और वरिष्ठ अधिकारियों के साथ ए
+----------------------------------------------------------------------
+1. मंत्री श्री शिवराज
+   YAKE : 0.0008
+   E5   : 0.8418
+   NGRAM: 3
+   FILTER: accepted
+2. शिवराज सिंह
+   YAKE : 0.0065
+   E5   : 0.8398
+   NGRAM: 2
+   FILTER: accepted
+3. किसान कल्याण मंत्री
+   YAKE : 0.0014
+   E5   : 0.8361
+   NGRAM: 3
+   FILTER: accepted
+4. कृषि मंत्री श्री
+   YAKE : 0.0019
+   E5   : 0.8334
+   NGRAM: 3
+   FILTER: accepted
+5. किसान कल्याण
+   YAKE : 0.0031
+   E5   : 0.8333
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+24. NewsOnAir_HI_033 [hi]
+TEXT: सर्वोच्च न्यायालय ने आज एक अवमानना याचिका पर शिक्षा मंत्रालय के स्कूल शिक्षा सचिव से जवाब मांगा। याचिका में कहा गया है कि स्कूल शिक्षा सचिव ने 14 वर्ष से कम आयु के बच्चों को शिक्षा या धार्मिक शिक्षा प्रदान करने वाले सभी संस्थानों को विनियमित करने के निर्देश देने वाली याचिका पर विचार करने के न्यायालय
+----------------------------------------------------------------------
+1. शिक्षा सचिव
+   YAKE : 0.0042
+   E5   : 0.8372
+   NGRAM: 2
+   FILTER: accepted
+2. सर्वोच्च न्यायालय
+   YAKE : 0.0071
+   E5   : 0.8353
+   NGRAM: 2
+   FILTER: accepted
+3. स्कूल शिक्षा सचिव
+   YAKE : 0.0004
+   E5   : 0.8351
+   NGRAM: 3
+   FILTER: accepted
+4. धर्मनिरपेक्ष शिक्षा प्रदान
+   YAKE : 0.0007
+   E5   : 0.8265
+   NGRAM: 3
+   FILTER: accepted
+5. अवमानना याचिका
+   YAKE : 0.0083
+   E5   : 0.8247
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+25. 2306119 [hi]
+TEXT: सामाजिक और आर्थिक रूप से वंचित पृष्ठभूमि से आने वाले सफाई कर्मचारियों के लिए सीमित शिक्षा, अनियमित आय और अत्यधिक शारीरिक श्रम पर निर्भरता के कारण वित्तीय सुरक्षा हासिल करना कठिन हो सकता है। मैकेनाइज्ड स्वच्छता सेवाओं के लिए समय पर मिलने वाला सहयोग अधिक सुरक्षित कार्य, स्व-रोजगार और गरिमापूर्ण जीवन क
+----------------------------------------------------------------------
+1. मैकेनाइज्ड स्वच्छता सेवाओं
+   YAKE : 0.0001
+   E5   : 0.8438
+   NGRAM: 3
+   FILTER: accepted
+2. स्वच्छता सेवाओं
+   YAKE : 0.0007
+   E5   : 0.8426
+   NGRAM: 2
+   FILTER: accepted
+3. वित्तीय सहायता स्वच्छता
+   YAKE : 0.0001
+   E5   : 0.8413
+   NGRAM: 3
+   FILTER: accepted
+4. मैकेनाइज्ड स्वच्छता
+   YAKE : 0.0007
+   E5   : 0.8406
+   NGRAM: 2
+   FILTER: accepted
+5. स्वच्छता उद्यमी योजना
+   YAKE : 0.0000
+   E5   : 0.8403
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+26. DDNews_HI_012 [hi]
+TEXT: पर्यावरण मंत्रालय ने दिल्ली सहित पंजाब, हरियाणा, राजस्थान और उत्तर प्रदेश जैसे राज्यों में पराली जलाने की घटनाओं पर रोक के लिए नए नियमों का प्रस्ताव दिया है। प्रस्तावित नियमों के तहत, जिस खेत में पराली जलाने की घटना होगी, उसे घटना की तारीख से 15 महीने के लिए खतरनाक श्रेणी (रेड कैटेगरी) में रखा जाएगा
+----------------------------------------------------------------------
+1. पर्यावरण मुआवजे
+   YAKE : 0.0026
+   E5   : 0.8491
+   NGRAM: 2
+   FILTER: accepted
+2. नियमों में पर्यावरण
+   YAKE : 0.0003
+   E5   : 0.8292
+   NGRAM: 3
+   FILTER: accepted
+3. राज्यों में पराली
+   YAKE : 0.0003
+   E5   : 0.8252
+   NGRAM: 3
+   FILTER: accepted
+4. जारी मसौदा नियमों
+   YAKE : 0.0003
+   E5   : 0.8226
+   NGRAM: 3
+   FILTER: accepted
+5. खेत में पराली
+   YAKE : 0.0003
+   E5   : 0.8198
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+27. NewsOnAir_HI_078 [hi]
+TEXT: पर्यावरण, वन और जलवायु परिवर्तन मंत्री भूपेंद्र यादव ने कहा कि गुजरात ने ‘मिष्टी’ योजना के अंतर्गत कच्छ में 27 हजार हेक्टेयर में मैंग्रोव पौधे लगाकर महत्वपूर्ण उपलब्धि हासिल की है। पर्यावरण मंत्री ने जाखौ स्थित वैज्ञानिक नर्सरी का भी दौरा किया। श्री यादव ने संवाददाताओं को गुजरात में तटीय जैव विविधता
+----------------------------------------------------------------------
+1. मंत्री भूपेंद्र यादव
+   YAKE : 0.0006
+   E5   : 0.8456
+   NGRAM: 3
+   FILTER: accepted
+2. वन्यजीव संरक्षण
+   YAKE : 0.0066
+   E5   : 0.8376
+   NGRAM: 2
+   FILTER: accepted
+3. मंत्री भूपेंद्र
+   YAKE : 0.0073
+   E5   : 0.8373
+   NGRAM: 2
+   FILTER: accepted
+4. परिवर्तन मंत्री भूपेंद्र
+   YAKE : 0.0006
+   E5   : 0.8317
+   NGRAM: 3
+   FILTER: accepted
+5. जलवायु परिवर्तन मंत्री
+   YAKE : 0.0006
+   E5   : 0.8194
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+28. DDNews_HI_005 [hi]
+TEXT: प्रोजेक्ट चीता के चार साल पूरे होने के मौके पर श्योपुर जिले के कूनो नेशनल पार्क से बड़ी खुशखबरी सामने आई है। भारत में जन्मी मादा चीता केजीपी 12 ने चार नए शावकों को जन्म दिया है। नए शावकों के जन्म के साथ ही देश में चीतों की संख्या बढ़कर 56 हो गई है। नए मेहमानों के आने से कूनो में एक बार फिर चीता कुनब
+----------------------------------------------------------------------
+1. प्रोजेक्ट चीता
+   YAKE : 0.0048
+   E5   : 0.8400
+   NGRAM: 2
+   FILTER: accepted
+2. मादा चीता केजीपी
+   YAKE : 0.0020
+   E5   : 0.8313
+   NGRAM: 3
+   FILTER: accepted
+3. जन्मी मादा चीता
+   YAKE : 0.0021
+   E5   : 0.8275
+   NGRAM: 3
+   FILTER: accepted
+4. कूनो नेशनल पार्क
+   YAKE : 0.0015
+   E5   : 0.8262
+   NGRAM: 3
+   FILTER: accepted
+5. मंत्री भूपेंद्र यादव
+   YAKE : 0.0019
+   E5   : 0.8235
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+29. NewsOnAir_HI_025 [hi]
+TEXT: विदेश मंत्रालय ने कहा है कि नई दिल्‍ली में 18वें ब्रिक्‍स शिखर सम्‍मेलन से इतर प्रधानमंत्री नरेन्‍द्र मोदी और चीन के राष्‍ट्रपति षी चिंनफिंग की बैठक के दौरान कई मुद्दों पर चर्चा हुई। विदेश मंत्रालय के प्रवक्‍ता रणधीर जायसवाल ने आज शाम नई दिल्‍ली में संवाददाताओं को बताया कि बैठक में प्रधानमंत्री ने च
+----------------------------------------------------------------------
+1. श्री जायसवाल
+   YAKE : 0.0001
+   E5   : 0.8320
+   NGRAM: 2
+   FILTER: accepted
+2. में श्री जायसवाल
+   YAKE : 0.0001
+   E5   : 0.8203
+   NGRAM: 3
+   FILTER: accepted
+3. ब्रिक्‍स शिखर सम्‍मेलन
+   YAKE : 0.0002
+   E5   : 0.8020
+   NGRAM: 3
+   FILTER: accepted
+4. दिल्‍ली में
+   YAKE : 0.0018
+   E5   : 0.7978
+   NGRAM: 2
+   FILTER: accepted
+5. बारे में श्री
+   YAKE : 0.0001
+   E5   : 0.7817
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+30. PMIndia_HI_060 [hi]
+TEXT: प्रधानमंत्री श्री नरेन्द्र मोदी ने प्रकृति के साथ सामंजस्य, शांति और सभी के कल्याण की प्रार्थना करते हुए एक संस्कृत सुभाषितम् साझा किया है। प्रधानमंत्री ने एक्‍स पर लिखा: “शं नो वातः पवतां शं नस्तपतु सूर्यः। शं नः कनिक्रदद् देवः पर्जन्योऽभिवर्षतु॥” हमारे लिए वायु शांतिपूर्ण, सुखदायक और पवित्र करने व
+----------------------------------------------------------------------
+1. श्री नरेन्द्र मोदी
+   YAKE : 0.0008
+   E5   : 0.8495
+   NGRAM: 3
+   FILTER: accepted
+2. प्रधानमंत्री श्री नरेन्द्र
+   YAKE : 0.0009
+   E5   : 0.8367
+   NGRAM: 3
+   FILTER: accepted
+3. संस्कृत सुभाषितम् साझा
+   YAKE : 0.0008
+   E5   : 0.8337
+   NGRAM: 3
+   FILTER: accepted
+4. Narendra Modi
+   YAKE : 0.0019
+   E5   : 0.8286
+   NGRAM: 2
+   FILTER: accepted
+5. नस्तपतु सूर्यः
+   YAKE : 0.0023
+   E5   : 0.8247
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+31. 2308020 [hi]
+TEXT: आरबीआई के गर्वनर श्री संजय मल्होत्रा जी, ग्लोबल फिनटेक फेस्ट के चेयरमैन क्रिस गोपाल कृष्णन जी, फिनटेक वर्ल्ड के सभी innovators, leaders and investors, देवियों और सज्जनों। Global Fintech Fest में देश विदेश से आए सभी Guests और Delegates का मैं अभिनंदन करता हूं। मुझे खुशी है कि आज यहां एक और हैट्रिक लग
+----------------------------------------------------------------------
+1. Global Fintech Fest
+   YAKE : 0.0001
+   E5   : 0.8521
+   NGRAM: 3
+   FILTER: accepted
+2. Fintech Fest
+   YAKE : 0.0019
+   E5   : 0.8408
+   NGRAM: 2
+   FILTER: accepted
+3. Global Fintech
+   YAKE : 0.0019
+   E5   : 0.8350
+   NGRAM: 2
+   FILTER: accepted
+4. Fintech Fest में
+   YAKE : 0.0006
+   E5   : 0.8322
+   NGRAM: 3
+   FILTER: accepted
+5. भारत में
+   YAKE : 0.0083
+   E5   : 0.8048
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+32. PMIndia_HI_075 [hi]
+TEXT: प्रधानमंत्री श्री नरेन्द्र मोदी ने 9/11 के दर्दनाक हमलों की 25वीं बरसी पर पीड़ितों को याद करते हुए उन्हें श्रद्धांजलि अर्पित की है और उन परिवारों के साथ एकजुटता व्यक्त की है जिनकी जिंदगी इन भयानक हमलों से हमेशा के लिए बदल गई। श्री मोदी ने कहा कि आतंकवाद ने दुनिया भर में अनगिनत जिंदगियों को छीना है। 
+----------------------------------------------------------------------
+1. सीमा पार आतंकवाद
+   YAKE : 0.0007
+   E5   : 0.8258
+   NGRAM: 3
+   FILTER: accepted
+2. पार आतंकवाद
+   YAKE : 0.0052
+   E5   : 0.8256
+   NGRAM: 2
+   FILTER: accepted
+3. श्री मोदी
+   YAKE : 0.0064
+   E5   : 0.8237
+   NGRAM: 2
+   FILTER: accepted
+4. संकल्प अटल है
+   YAKE : 0.0008
+   E5   : 0.8106
+   NGRAM: 3
+   FILTER: accepted
+5. में अनगिनत जिंदगियों
+   YAKE : 0.0006
+   E5   : 0.8028
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+33. NewsOnAir_HI_047 [hi]
+TEXT: प्रधानमंत्री नरेन्‍द्र मोदी ने आज संवत्सरी के अवसर पर जनता को शुभकामनाएं दीं। सोशल मीडिया पोस्ट में प्रधानमंत्री ने कहा कि संवत्सरी हमें याद दिलाती है कि क्षमा और करुणा हर रिश्ते को मजबूत बनाते हैं। उन्होंने आशा व्यक्त की कि इस पवित्र अवसर पर विनम्रता लोगों का मार्गदर्शन करेगी तथा दया और सद्भावना हर
+----------------------------------------------------------------------
+1. नरेन्‍द्र मोदी
+   YAKE : 0.0175
+   E5   : 0.8263
+   NGRAM: 2
+   FILTER: accepted
+2. सोशल मीडिया पोस्ट
+   YAKE : 0.0024
+   E5   : 0.8071
+   NGRAM: 3
+   FILTER: accepted
+3. सोशल मीडिया
+   YAKE : 0.0175
+   E5   : 0.7975
+   NGRAM: 2
+   FILTER: accepted
+4. मीडिया पोस्ट
+   YAKE : 0.0175
+   E5   : 0.7970
+   NGRAM: 2
+   FILTER: accepted
+5. मीडिया पोस्ट में
+   YAKE : 0.0024
+   E5   : 0.7922
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+34. 2307979 [hi]
+TEXT: शोधकर्ताओं ने दंत चिकित्सा अनुप्रयोगों के लिए टाइटेनियम मिश्र धातु और ज़िरकोनिया घटकों को एकीकृत करने वाली दो परतों की एक संरचना विकसित की है जो शल्य चिकित्सा की जटिलता को कम करते हुए स्थायित्व, इंटरफेसियल स्थिरता और जैव अनुकूलता बढ़ाती है। परंपरागत डेंटल इम्प्लांट में तीन घटक होते हैं: जबड़े की हड्
+----------------------------------------------------------------------
+1. टाइटेनियम मिश्र धातु
+   YAKE : 0.0001
+   E5   : 0.8553
+   NGRAM: 3
+   FILTER: accepted
+2. टाइटेनियम मिश्र
+   YAKE : 0.0010
+   E5   : 0.8479
+   NGRAM: 2
+   FILTER: accepted
+3. मिश्र धातु
+   YAKE : 0.0009
+   E5   : 0.8400
+   NGRAM: 2
+   FILTER: accepted
+4. दंत चिकित्सा
+   YAKE : 0.0014
+   E5   : 0.8396
+   NGRAM: 2
+   FILTER: accepted
+5. दंत चिकित्सा अनुप्रयोगों
+   YAKE : 0.0001
+   E5   : 0.8353
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+35. DDNews_HI_060 [hi]
+TEXT: इटली की प्रधानमंत्री जियोर्जिया मेलोनी ने भारत के पीएम नरेंद्र मोदी को उनके 76वें जन्मदिन की हार्दिक शुभकामनाएं दी हैं। उन्होंने अपने संदेश में प्रधानमंत्री के अच्छे स्वास्थ्य और सफलता की कामना की। सोशल मीडिया प्लेटफॉर्म एक्स पर प्रधानमंत्री को ‘मित्र’ कहकर संबोधित किया। उन्होंने लिखा, “मैं ‘अपने मि
+----------------------------------------------------------------------
+1. प्रधानमंत्री मोदी
+   YAKE : 0.0036
+   E5   : 0.8364
+   NGRAM: 2
+   FILTER: accepted
+2. प्रधानमंत्री नरेंद्र मोदी
+   YAKE : 0.0002
+   E5   : 0.8350
+   NGRAM: 3
+   FILTER: accepted
+3. प्रधानमंत्री नरेंद्र
+   YAKE : 0.0042
+   E5   : 0.8267
+   NGRAM: 2
+   FILTER: accepted
+4. शुभकामनाएं सोशल मीडिया
+   YAKE : 0.0004
+   E5   : 0.8046
+   NGRAM: 3
+   FILTER: accepted
+5. सोशल मीडिया
+   YAKE : 0.0024
+   E5   : 0.7983
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+36. DDNews_HI_091 [hi]
+TEXT: प्रधानमंत्री नरेंद्र मोदी गुरुवार को नई दिल्ली स्थित यशोभूमि में सेमीकॉन इंडिया 2026 के पांचवें संस्करण का उद्घाटन करेंगे। यह तीन दिवसीय वैश्विक सम्मेलन और प्रदर्शनी गुरुवार से शुरू होकर 19 सितंबर (शनिवार) तक चलेगा। आयोजन का उद्देश्य सेमीकंडक्टर और इलेक्ट्रॉनिक्स मूल्य श्रृंखला में भारत की बढ़ती क्ष
+----------------------------------------------------------------------
+1. सेमीकॉन इंडिया
+   YAKE : 0.0024
+   E5   : 0.8542
+   NGRAM: 2
+   FILTER: accepted
+2. पवेलियन सेमीकॉन इंडिया
+   YAKE : 0.0003
+   E5   : 0.8516
+   NGRAM: 3
+   FILTER: accepted
+3. कार्यबल विकास पवेलियन
+   YAKE : 0.0004
+   E5   : 0.8331
+   NGRAM: 3
+   FILTER: accepted
+4. प्रधानमंत्री नरेंद्र मोदी
+   YAKE : 0.0002
+   E5   : 0.8287
+   NGRAM: 3
+   FILTER: accepted
+5. सम्मेलन में भारत
+   YAKE : 0.0003
+   E5   : 0.8269
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+37. Gov_004 [hi]
+TEXT: युवा मामले और खेल मंत्रालय द्वारा 18 से 29 वर्ष की आयु वर्ग के अनुशासित और समर्पित युवाओं की क्षमता का दोहन करने के लिए एक स्वयंसेवी योजना, जो राष्ट्र निर्माण गतिविधियों में शामिल होने के लिए झुकाव और भावना रखते हैं। स्वयंसेवक राष्ट्र निर्माण गतिविधियों में दो साल तक काम करेंगे, जिसके लिए उन्हें 500
+----------------------------------------------------------------------
+1. स्वयंसेवक राष्ट्र निर्माण
+   YAKE : 0.0037
+   E5   : 0.8297
+   NGRAM: 3
+   FILTER: accepted
+2. राष्ट्र निर्माण
+   YAKE : 0.0084
+   E5   : 0.8281
+   NGRAM: 2
+   FILTER: accepted
+3. राष्ट्र निर्माण गतिविधियों
+   YAKE : 0.0042
+   E5   : 0.8276
+   NGRAM: 3
+   FILTER: accepted
+4. स्वयंसेवक राष्ट्र
+   YAKE : 0.0290
+   E5   : 0.8233
+   NGRAM: 2
+   FILTER: accepted
+5. निर्माण गतिविधियों
+   YAKE : 0.0293
+   E5   : 0.8212
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+38. DDNews_HI_034 [hi]
+TEXT: प्रधानमंत्री नरेंद्र मोदी शनिवार को सुबह करीब 10 बजे नई दिल्ली स्थित विज्ञान भवन में “पर्यावरण और जलवायु गतिकी का भविष्य” विषय पर आयोजित अंतरराष्ट्रीय सम्मेलन का उद्घाटन करेंगे। यह दो दिवसीय सम्मेलन 19 और 20 सितंबर को राष्ट्रीय हरित अधिकरण (एनजीटी) द्वारा आयोजित किया जा रहा है। इसमें पर्यावरण संबंधी
+----------------------------------------------------------------------
+1. पर्यावरण शासन
+   YAKE : 0.0010
+   E5   : 0.8507
+   NGRAM: 2
+   FILTER: accepted
+2. पर्यावरण संबंधी
+   YAKE : 0.0056
+   E5   : 0.8496
+   NGRAM: 2
+   FILTER: accepted
+3. पर्यावरण विशेषज्ञ
+   YAKE : 0.0056
+   E5   : 0.8457
+   NGRAM: 2
+   FILTER: accepted
+4. पर्यावरण शासन प्रणालियों
+   YAKE : 0.0003
+   E5   : 0.8444
+   NGRAM: 3
+   FILTER: accepted
+5. पर्यावरण प्रभाव मूल्यांकन
+   YAKE : 0.0005
+   E5   : 0.8397
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+39. DDNews_HI_058 [hi]
+TEXT: प्रधानमंत्री नरेंद्र मोदी के 76वें जन्मदिन पर देशभर से उन्हें बधाइयां मिल रही हैं। बॉलीवुड के कई कलाकारों के साथ-साथ साउथ इंडियन सिनेमा के बड़े नाम भी प्रधानमंत्री को जन्मदिन की बधाई दे रहे हैं। मलयालम सिनेमा के मशहूर अभिनेता मोहनलाल ने प्रधानमंत्री को जन्मदिन की बधाई देते हुए सोशल मीडिया प्लेटफॉर्म
+----------------------------------------------------------------------
+1. प्रधानमंत्री नरेंद्र मोदी
+   YAKE : 0.0005
+   E5   : 0.8524
+   NGRAM: 3
+   FILTER: accepted
+2. प्रधानमंत्री नरेंद्र
+   YAKE : 0.0047
+   E5   : 0.8471
+   NGRAM: 2
+   FILTER: accepted
+3. सोशल मीडिया पोस्ट
+   YAKE : 0.0004
+   E5   : 0.8184
+   NGRAM: 3
+   FILTER: accepted
+4. मीडिया पोस्ट
+   YAKE : 0.0043
+   E5   : 0.8168
+   NGRAM: 2
+   FILTER: accepted
+5. सोशल मीडिया
+   YAKE : 0.0023
+   E5   : 0.8082
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+40. 2305888 [hi]
+TEXT: व्यापार, वाणिज्य और निवेश पर भारत-अफगानिस्तान संयुक्त कार्य समूह (जेडब्ल्यूजी) की बैठक एक सितंबर, 2026 को वर्चुअल माध्यम से आयोजित की गई। इस बैठक में भारत और अफगानिस्तान के अधिकारियों ने भाग लिया, जिनमें वाणिज्य, उद्योग, सीमा शुल्क, नियामक प्राधिकरणों और राजनयिक मिशनों के प्रतिनिधि शामिल थे। दोनों प
+----------------------------------------------------------------------
+1. सीमा शुल्क सहयोग
+   YAKE : 0.0003
+   E5   : 0.8423
+   NGRAM: 3
+   FILTER: accepted
+2. शुल्क सहयोग
+   YAKE : 0.0050
+   E5   : 0.8402
+   NGRAM: 2
+   FILTER: accepted
+3. निवेश संबंधों
+   YAKE : 0.0046
+   E5   : 0.8360
+   NGRAM: 2
+   FILTER: accepted
+4. सीमा शुल्क
+   YAKE : 0.0015
+   E5   : 0.8252
+   NGRAM: 2
+   FILTER: accepted
+5. संबंधित मुद्दे शामिल
+   YAKE : 0.0004
+   E5   : 0.8123
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+41. LokBhavan_MR_217 [mr]
+TEXT: गुढीपाडव्यानिमित्त राज्यपालांनी उभारली गुढी गुढी पाडवा व नूतन वर्षानिमित्त राज्यपाल जिष्णु देव वर्मा यांनी गुरुवारी (दि. १९ मार्च) आपल्या लोकभवन येथील निवासस्थानी गुढी उभारुन पूजा व आरती केली. यावेळी लोकभवनातील अधिकारी व सहकारी उपस्थित होते. *****
+----------------------------------------------------------------------
+1. राज्यपाल जिष्णु देव
+   YAKE : 0.0116
+   E5   : 0.8378
+   NGRAM: 3
+   FILTER: accepted
+2. गुढीपाडव्यानिमित्त राज्यपालांनी
+   YAKE : 0.0338
+   E5   : 0.8352
+   NGRAM: 2
+   FILTER: accepted
+3. वर्षानिमित्त राज्यपाल जिष्णु
+   YAKE : 0.0116
+   E5   : 0.8317
+   NGRAM: 3
+   FILTER: accepted
+4. राज्यपाल जिष्णु
+   YAKE : 0.0494
+   E5   : 0.8248
+   NGRAM: 2
+   FILTER: accepted
+5. नूतन वर्षानिमित्त राज्यपाल
+   YAKE : 0.0116
+   E5   : 0.8227
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+42. LokBhavan_MR_175 [mr]
+TEXT: महाराष्ट्र लोकभवन येथे महाराष्ट्र व गुजरात राज्य स्थापना दिन साजरा बाल वारकऱ्यांच्या दिंडीने लोकभवन दुमदुमले राज्यपालांच्या हस्ते राज्यातील पदम पुरस्कार विजेते सन्मानित बाल वारकऱ्यांनी केलेल्या ‘ज्ञानदेव – तुकाराम’ गजराच्या सुरांनी आज महाराष्ट्र लोकभवन परिसर दुमदुमला. राज्यपाल जिष्णु देव वर्मा व त्य
+----------------------------------------------------------------------
+1. गुजरात राज्य स्थापना
+   YAKE : 0.0200
+   E5   : 0.8354
+   NGRAM: 3
+   FILTER: accepted
+2. महाराष्ट्र लोकभवन
+   YAKE : 0.0289
+   E5   : 0.8235
+   NGRAM: 2
+   FILTER: accepted
+3. लोकभवन येथे महाराष्ट्र
+   YAKE : 0.0148
+   E5   : 0.8174
+   NGRAM: 3
+   FILTER: accepted
+4. महाराष्ट्र लोकभवन परिसर
+   YAKE : 0.0148
+   E5   : 0.8143
+   NGRAM: 3
+   FILTER: accepted
+5. राज्य स्थापना
+   YAKE : 0.0290
+   E5   : 0.8123
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+43. LokBhavan_MR_143 [mr]
+TEXT: म्यानमार राष्ट्राध्यक्षांचे मुंबई येथे आगमन सध्या भारत दौऱ्यावर असलेले म्यानमार प्रजासत्ताकाचे राष्ट्राध्यक्ष उ मिन आँग लॉन्ग यांचे मंगळवारी मुंबई येथील छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळावर आगमन झाले. राज्यपाल जिष्णु देव वर्मा यांनी त्यांचे स्वागत केले. यावेळी राज्याचे राजशिष्टाचार मंत्री 
+----------------------------------------------------------------------
+1. महाराज आंतरराष्ट्रीय विमानतळावर
+   YAKE : 0.0292
+   E5   : 0.8131
+   NGRAM: 3
+   FILTER: accepted
+2. मिन आँग लॉन्ग
+   YAKE : 0.0292
+   E5   : 0.8126
+   NGRAM: 3
+   FILTER: accepted
+3. शिवाजी महाराज आंतरराष्ट्रीय
+   YAKE : 0.0292
+   E5   : 0.8066
+   NGRAM: 3
+   FILTER: accepted
+4. मिन आँग
+   YAKE : 0.0890
+   E5   : 0.8064
+   NGRAM: 2
+   FILTER: accepted
+5. आँग लॉन्ग
+   YAKE : 0.0890
+   E5   : 0.8041
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+44. LokBhavan_MR_080 [mr]
+TEXT: आर्यनचे माजी मुख्याध्यापक नीलकंठ नामजोशी यांचेकडून राज्यपालांना पुस्तक भेट पारंपरिक पद्धतीने पुस्तक वाचनाचा आनंद हरवू नये: राज्यपाल गिरगाव मुंबई येथील आर्यन हायस्कुलचे सेवानिवृत्त मुख्याध्यापक नीलकंठ नामजोशी यांनी आज राज्यपाल जिष्णु देव वर्मा यांची लोकभवन, मुंबई येथे भेट घेऊन त्यांना आपण लिहिलेल्या 
+----------------------------------------------------------------------
+1. मुख्याध्यापक नीलकंठ नामजोशी
+   YAKE : 0.0064
+   E5   : 0.8275
+   NGRAM: 3
+   FILTER: accepted
+2. सेवानिवृत्त मुख्याध्यापक नीलकंठ
+   YAKE : 0.0045
+   E5   : 0.8189
+   NGRAM: 3
+   FILTER: accepted
+3. मुख्याध्यापक नीलकंठ
+   YAKE : 0.0099
+   E5   : 0.8175
+   NGRAM: 2
+   FILTER: accepted
+4. नीलकंठ नामजोशी
+   YAKE : 0.0387
+   E5   : 0.8150
+   NGRAM: 2
+   FILTER: accepted
+5. माजी मुख्याध्यापक नीलकंठ
+   YAKE : 0.0045
+   E5   : 0.8124
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+45. LokBhavan_MR_111 [mr]
+TEXT: डॉ. बाबासाहेब आंबेडकर यांचे विचार समताधिष्ठित भारताच्या निर्मितीसाठी प्रेरणादायी – राज्यपाल जिष्णु देव वर्मा राज्यघटनेचे शिल्पकार भारतरत्न डॉ. बाबासाहेब आंबेडकर यांनी सामाजिक न्याय, समता आणि वंचित घटकांच्या उत्थानासाठी आयुष्यभर संघर्ष केला. समाजातील वंचित आणि उपेक्षित घटकांना शिक्षण, सन्मान, समान सं
+----------------------------------------------------------------------
+1. राज्यपाल जिष्णु देव
+   YAKE : 0.0691
+   E5   : 0.8205
+   NGRAM: 3
+   FILTER: accepted
+2. बाबासाहेब आंबेडकर
+   YAKE : 0.0247
+   E5   : 0.8196
+   NGRAM: 2
+   FILTER: accepted
+3. बाबासाहेब आंबेडकर यांचे
+   YAKE : 0.0657
+   E5   : 0.8175
+   NGRAM: 3
+   FILTER: accepted
+4. आंबेडकर यांचे विचार
+   YAKE : 0.0519
+   E5   : 0.8121
+   NGRAM: 3
+   FILTER: accepted
+5. जिष्णु देव वर्मा
+   YAKE : 0.0664
+   E5   : 0.8048
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+46. LokBhavan_MR_173 [mr]
+TEXT: ज्येष्ठ पार्श्वगायिका उषा मंगेशकर, गझल तसेच पार्श्वगायक हरिहरन, सेलेब्रिटी शेफ संजीव कपूर, अभिनेत्री सुषमा देशपांडे, ज्येष्ठ पत्रकार राही भिडे व बीड जिल्ह्यात एचआयव्ही एड्सग्रस्त मुलांच्या संगोपन व पुनर्वसनासाठी कार्य करीत असलेले दत्ता बारगजे व संध्या बारगजे यांना आज जीवन गौरव पुरस्काराने सन्मानित क
+----------------------------------------------------------------------
+1. पार्श्वगायिका उषा मंगेशकर
+   YAKE : 0.0104
+   E5   : 0.8243
+   NGRAM: 3
+   FILTER: accepted
+2. दत्ता बारगजे
+   YAKE : 0.0492
+   E5   : 0.8148
+   NGRAM: 2
+   FILTER: accepted
+3. सुषमा देशपांडे
+   YAKE : 0.0423
+   E5   : 0.8131
+   NGRAM: 2
+   FILTER: accepted
+4. अभिनेत्री सुषमा देशपांडे
+   YAKE : 0.0080
+   E5   : 0.8119
+   NGRAM: 3
+   FILTER: accepted
+5. ज्येष्ठ पार्श्वगायिका उषा
+   YAKE : 0.0355
+   E5   : 0.8119
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+47. LokBhavan_MR_053 [mr]
+TEXT: ईद ए मिलाद निमित्त राज्यपालांच्या शुभेच्छा महाराष्ट्राचे राज्यपाल ज‍िष्णु देव वर्मा यांनी ईद ए मिलाद निमित्त राज्यातील जनतेला शुभेच्छा दिल्या आहेत. प्रेषित मोहम्मद पैगंबर यांचा जन्मदिवस असलेला ईद ए मिलाद हा सण त्यांच्या प्रेम, दया व त्यागाच्या शिकवणीचे स्मरण करुन देतो. ईद ए मिलादच्या मंगल पर्वावर मी
+----------------------------------------------------------------------
+1. महाराष्ट्राचे राज्यपाल ज‍िष्णु
+   YAKE : 0.0067
+   E5   : 0.8459
+   NGRAM: 3
+   FILTER: accepted
+2. निमित्त राज्यपालांच्या शुभेच्छा
+   YAKE : 0.0152
+   E5   : 0.8402
+   NGRAM: 3
+   FILTER: accepted
+3. मिलाद निमित्त राज्यपालांच्या
+   YAKE : 0.0068
+   E5   : 0.8376
+   NGRAM: 3
+   FILTER: accepted
+4. राज्यपाल ज‍िष्णु देव
+   YAKE : 0.0067
+   E5   : 0.8313
+   NGRAM: 3
+   FILTER: accepted
+5. महाराष्ट्राचे राज्यपाल
+   YAKE : 0.0346
+   E5   : 0.8289
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+48. LokBhavan_MR_048 [mr]
+TEXT: मुंबईत जागतिक महापौर परिषद होणार अखिल भारतीय स्थानिक स्वराज्य संस्थेने उत्कृष्टता केंद्र म्हणून विकसित व्हावे: राज्यपाल देशात झपाट्याने होत असलेल्या नागरीकरणामुळे निर्माण होणाऱ्या विविध आव्हानांना सामोरे जाण्यासाठी अखिल भारतीय स्थानिक स्वराज्य संस्थेने भविष्यातील नागरी प्रशासन क्षेत्रातील उत्कृष्टता
+----------------------------------------------------------------------
+1. भारतीय स्थानिक स्वराज्य
+   YAKE : 0.0121
+   E5   : 0.8128
+   NGRAM: 3
+   FILTER: accepted
+2. स्थानिक स्वराज्य
+   YAKE : 0.0182
+   E5   : 0.8075
+   NGRAM: 2
+   FILTER: accepted
+3. उत्कृष्टता केंद्र
+   YAKE : 0.0141
+   E5   : 0.8042
+   NGRAM: 2
+   FILTER: accepted
+4. संस्थेने उत्कृष्टता केंद्र
+   YAKE : 0.0179
+   E5   : 0.8006
+   NGRAM: 3
+   FILTER: accepted
+5. स्वराज्य संस्था
+   YAKE : 0.0513
+   E5   : 0.7984
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+49. LokBhavan_MR_195 [mr]
+TEXT: लोकभवन येथे भारतरत्न डॉ बाबासाहेब आंबेडकर यांना अभिवादन भारतीय राज्यघटनेचे शिल्पकार भारतरत्न डॉ. बाबासाहेब आंबेडकर यांच्या १३५ व्या जयंतीनिमित्त राज्यपाल जिष्णु देव वर्मा यांनी मंगळवारी (दि. १४) लोकभवन येथे डॉ. आंबेडकर यांच्या अर्धाकृती पुतळ्याला पुष्पांजली अर्पण करुन अभिवादन केले. यावेळी राज्यपालां
+----------------------------------------------------------------------
+1. राज्यघटनेचे शिल्पकार भारतरत्न
+   YAKE : 0.0093
+   E5   : 0.8378
+   NGRAM: 3
+   FILTER: accepted
+2. आंबेडकर यांना अभिवादन
+   YAKE : 0.0445
+   E5   : 0.8351
+   NGRAM: 3
+   FILTER: accepted
+3. लोकभवन येथे भारतरत्न
+   YAKE : 0.0117
+   E5   : 0.8347
+   NGRAM: 3
+   FILTER: accepted
+4. भारतीय राज्यघटनेचे शिल्पकार
+   YAKE : 0.0114
+   E5   : 0.8257
+   NGRAM: 3
+   FILTER: accepted
+5. राज्यघटनेचे शिल्पकार
+   YAKE : 0.0489
+   E5   : 0.8221
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+50. LokBhavan_MR_050 [mr]
+TEXT: विकासासोबत पर्यावरण संवर्धनाची सांगड घालणे काळाची गरज: राज्यपाल जिष्णु देव वर्मा ‘ग्रीन क्रुसेडर्स आणि अचिव्हर्स पुरस्कार’ प्रदान सोहळा पुणे, दि. ३०: विकास आणि पर्यावरण यांच्यात संघर्ष नसून, दोन्हींची सांगड घालून शाश्वत विकास साधणे ही काळाची गरज आहे. निसर्गाचे संवर्धन करणे हे प्रत्येक नागरिकाचे मूलभ
+----------------------------------------------------------------------
+1. जिष्णु देव वर्मा
+   YAKE : 0.0586
+   E5   : 0.8139
+   NGRAM: 3
+   FILTER: accepted
+2. सांगड घालणे काळाची
+   YAKE : 0.0464
+   E5   : 0.7802
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+51. LokBhavan_MR_184 [mr]
+TEXT: कृत्रिम बुद्धिमत्तेला संवेदनशील बनवण्याबाबत चिंतन व्हावे: राज्यपाल जिष्णु देव वर्मा नामशेष होत असलेल्या कलांचे जतन करण्यासाठी विद्यापीठांनी पुढाकार घेण्याची राज्यपालांची सूचना आगामी काळात कृत्रिम बुद्धिमत्ता व मशीन लर्निंग विविध क्षेत्रात मोठी भूमिका बजावणार आहे. त्याचे लाभ जसे अनेक आहेत तसेच त्यातू
+----------------------------------------------------------------------
+1. संवेदनशील बनवण्याबाबत चिंतन
+   YAKE : 0.0347
+   E5   : 0.8153
+   NGRAM: 3
+   FILTER: accepted
+2. राज्यपालांची सूचना
+   YAKE : 0.0568
+   E5   : 0.8069
+   NGRAM: 2
+   FILTER: accepted
+3. राज्यपालांची सूचना आगामी
+   YAKE : 0.0144
+   E5   : 0.8054
+   NGRAM: 3
+   FILTER: accepted
+4. पुढाकार घेण्याची राज्यपालांची
+   YAKE : 0.0461
+   E5   : 0.7947
+   NGRAM: 3
+   FILTER: accepted
+5. लर्निंग विविध क्षेत्रात
+   YAKE : 0.0144
+   E5   : 0.7940
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+52. LokBhavan_MR_177 [mr]
+TEXT: ६७ वा महाराष्ट्र राज्य स्थापना दिन: राज्यपालांची राष्ट्रध्वजाला मानवंदना महाराष्ट्र राज्याच्या ६७ व्या स्थापना दिनानिमित्त राज्यपाल जिष्णू देव वर्मा यांनी शुक्रवारी (दि. १ मे) छत्रपती शिवाजी महाराज उद्यान मुंबई येथे झालेल्या मुख्य शासकीय सोहळ्यात राष्ट्रध्वज फडकावला, राष्ट्रध्वजाला मानवंदना दिली व उ
+----------------------------------------------------------------------
+1. राज्यपालांची राष्ट्रध्वजाला मानवंदना
+   YAKE : 0.0219
+   E5   : 0.8347
+   NGRAM: 3
+   FILTER: accepted
+2. राष्ट्रध्वजाला मानवंदना
+   YAKE : 0.0505
+   E5   : 0.8307
+   NGRAM: 2
+   FILTER: accepted
+3. मानवंदना महाराष्ट्र राज्याच्या
+   YAKE : 0.0484
+   E5   : 0.8237
+   NGRAM: 3
+   FILTER: accepted
+4. राज्यपालांची राष्ट्रध्वजाला
+   YAKE : 0.0585
+   E5   : 0.8236
+   NGRAM: 2
+   FILTER: accepted
+5. राज्यपाल जिष्णू देव
+   YAKE : 0.0251
+   E5   : 0.8166
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+53. LokBhavan_MR_136 [mr]
+TEXT: नवतंत्रज्ञानाचा जबाबदारीने स्वीकार करताना पत्रकारांनी सत्य पडताळणी आणि संपादकीय जबाबदारी अबाधित राखावी –राज्यपाल जिष्णु देव वर्मा मुंबई, दि. ९: पत्रकारांनी सर्वसामान्य नागरिकांच्या समस्या सातत्याने समाजासमोर मांडाव्यात. समाजातील दुर्लक्षित घटकांच्या प्रश्नांना प्राधान्य द्यावे. कृत्रिम बुद्धिमत्ता ह
+----------------------------------------------------------------------
+1. संपादकीय जबाबदारी
+   YAKE : 0.0757
+   E5   : 0.8208
+   NGRAM: 2
+   FILTER: accepted
+2. संपादकीय जबाबदारी अबाधित
+   YAKE : 0.0625
+   E5   : 0.8184
+   NGRAM: 3
+   FILTER: accepted
+3. जिष्णु देव वर्मा
+   YAKE : 0.0435
+   E5   : 0.8145
+   NGRAM: 3
+   FILTER: accepted
+4. देव वर्मा मुंबई
+   YAKE : 0.0493
+   E5   : 0.8047
+   NGRAM: 3
+   FILTER: accepted
+5. देव वर्मा
+   YAKE : 0.0748
+   E5   : 0.8024
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+54. LokBhavan_MR_023 [mr]
+TEXT: राज्यपालांचे चक्रधर स्वामींच्या प्रतिमेला पुष्पांजली वाहून अभिवादन महानुभाव संप्रदायाचे संस्थापक भगवान सर्वज्ञ श्रीचक्रधर स्वामी यांच्या जयंतीनिमित्त राज्यपाल ज‍िष्णु देव वर्मा यांनी आज लोकभवन येथे चक्रधर स्वामींच्या प्रतिमेला पुष्पांजली वाहून अभिवादन केले. यावेळी राज्यपालांचे सचिव डॉ. प्रशांत नारनव
+----------------------------------------------------------------------
+1. चक्रधर स्वामींच्या प्रतिमेला
+   YAKE : 0.0070
+   E5   : 0.8341
+   NGRAM: 3
+   FILTER: accepted
+2. पुष्पांजली वाहून अभिवादन
+   YAKE : 0.0070
+   E5   : 0.8305
+   NGRAM: 3
+   FILTER: accepted
+3. चक्रधर स्वामींच्या
+   YAKE : 0.0312
+   E5   : 0.8228
+   NGRAM: 2
+   FILTER: accepted
+4. स्वामींच्या प्रतिमेला पुष्पांजली
+   YAKE : 0.0048
+   E5   : 0.8205
+   NGRAM: 3
+   FILTER: accepted
+5. येथे चक्रधर स्वामींच्या
+   YAKE : 0.0217
+   E5   : 0.8202
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+55. LokBhavan_MR_236 [mr]
+TEXT: शेगाव येथे राष्ट्रीय आरोग्य मेळावा; राष्ट्रपतींच्या हस्ते शुभारंभ औषधी वनस्पतींचे संवर्धन ही लोकचळवळ व्हावी – राष्ट्रपती द्रौपदी मुर्मू बुलडाणा, दि. २५: आयुर्वेद व योगशास्त्र ही भारतीय ज्ञान परंपरा जगाला स्वस्थ भविष्या’ची ग्वाही देणारी आहे. त्याचा अवलंब व प्रसार होत असतानाच, औषधी वनस्पतींचे संवर्धनह
+----------------------------------------------------------------------
+1. शुभारंभ औषधी वनस्पतींचे
+   YAKE : 0.0644
+   E5   : 0.8254
+   NGRAM: 3
+   FILTER: accepted
+2. राष्ट्रपती द्रौपदी मुर्मू
+   YAKE : 0.0293
+   E5   : 0.8227
+   NGRAM: 3
+   FILTER: accepted
+3. राष्ट्रपती द्रौपदी
+   YAKE : 0.0601
+   E5   : 0.8145
+   NGRAM: 2
+   FILTER: accepted
+4. औषधी वनस्पतींचे
+   YAKE : 0.0809
+   E5   : 0.8098
+   NGRAM: 2
+   FILTER: accepted
+5. राष्ट्रपतींच्या हस्ते शुभारंभ
+   YAKE : 0.0285
+   E5   : 0.8082
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+56. LokBhavan_MR_275 [mr]
+TEXT: मुलांनो खूप खूप शिका… मेहनत करा, मोठे व्हा! राज्यपाल आचार्य देवव्रत यांनी साधला विद्यार्थ्यांशी संवाद नाशिक, दि. २ (जिमाका वृत्तसेवा): मुलांनो खूप शिकून मोठे व्हा. त्यासाठी परिश्रम घ्या, असे आवाहन राज्यपाल आचार्य देवव्रत यांनी केले. पिंपरखेड, ता. दिंडोरी येथील आदिवासी विकास विभागाच्या शासकीय निवासी 
+----------------------------------------------------------------------
+1. खूप खूप शिका…
+   YAKE : 0.0743
+   E5   : 0.8202
+   NGRAM: 3
+   FILTER: accepted
+2. खूप शिका… मेहनत
+   YAKE : 0.0361
+   E5   : 0.8098
+   NGRAM: 3
+   FILTER: accepted
+3. शिका… मेहनत करा
+   YAKE : 0.0141
+   E5   : 0.8097
+   NGRAM: 3
+   FILTER: accepted
+4. मोठे व्हा
+   YAKE : 0.0732
+   E5   : 0.8039
+   NGRAM: 2
+   FILTER: accepted
+5. मेहनत करा
+   YAKE : 0.0513
+   E5   : 0.7914
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+57. LokBhavan_MR_064 [mr]
+TEXT: राज्यपाल जिष्णु देव वर्मा यांची सीओईपी तंत्रज्ञान विद्यापीठाच्‍या दीक्षांत समारंभाला उपस्थिती अभियंत्यांनी इतरांसाठी संधी आणि नोकऱ्या निर्माण करणारे उद्योग आणि संस्था स्थापन कराव्यात- राज्यपाल पुणे, दि. १६: सीओईपी तंत्रज्ञान विद्यापीठाची भारताच्या आर्थिक वाढीत आणि राष्ट्रीय विकासात अर्थपूर्ण योगदान 
+----------------------------------------------------------------------
+1. सीओईपी तंत्रज्ञान
+   YAKE : 0.0525
+   E5   : 0.8403
+   NGRAM: 2
+   FILTER: accepted
+2. राज्यपाल जिष्णु देव
+   YAKE : 0.0328
+   E5   : 0.8178
+   NGRAM: 3
+   FILTER: accepted
+3. कराव्यात- राज्यपाल पुणे
+   YAKE : 0.0222
+   E5   : 0.8054
+   NGRAM: 3
+   FILTER: accepted
+4. जिष्णु देव वर्मा
+   YAKE : 0.0177
+   E5   : 0.8021
+   NGRAM: 3
+   FILTER: accepted
+5. समारंभाला उपस्थिती अभियंत्यांनी
+   YAKE : 0.0333
+   E5   : 0.7967
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+58. LokBhavan_MR_194 [mr]
+TEXT: राज्यपालांच्या हस्ते अग्निशमन सेवा सप्ताहाचे उदघाटन मुंबईतील १२ अग्निशमन अधिकारी, जवानांना राष्ट्रपती पदके प्रदान राष्ट्रीय अग्निशमन दिनानिमित्त आज राज्यपाल जिष्णु देव वर्मा यांच्या प्रमुख उपस्थितीत लोकभवन मुंबई येथे अग्निशमन सेवा सप्ताहाचा शुभारंभ करण्यात आला. यावेळी मुंबई अग्निशमन दल, एमआयडीसी व म
+----------------------------------------------------------------------
+1. अग्निशमन सेवा
+   YAKE : 0.0212
+   E5   : 0.8274
+   NGRAM: 2
+   FILTER: accepted
+2. अग्निशमन अधिकारी
+   YAKE : 0.0123
+   E5   : 0.8216
+   NGRAM: 2
+   FILTER: accepted
+3. मुंबई अग्निशमन
+   YAKE : 0.0325
+   E5   : 0.8207
+   NGRAM: 2
+   FILTER: accepted
+4. हस्ते अग्निशमन
+   YAKE : 0.0488
+   E5   : 0.8116
+   NGRAM: 2
+   FILTER: accepted
+5. प्रमुख उपस्थितीत लोकभवन
+   YAKE : 0.0194
+   E5   : 0.8029
+   NGRAM: 3
+   FILTER: accepted
+
+======================================================================
+59. LokBhavan_MR_041 [mr]
+TEXT: लोकभवन येथे जन्माष्टमी निमित्त भजन संध्या महाराष्ट्र लोकभवनातील दरबार हॉल आज भक्तिरसात न्हाऊन निघाला. जन्माष्टमीचे औचित्य साधून भजन सम्राट अनुप जलोटा यांच्या भजनांचा कार्यक्रम विविध क्षेत्रातील मान्यवरांच्या उपस्थितीत आज संपन्न झाला. राज्यपाल जिष्णु देव वर्मा यांच्या प्रमुख उपस्थितीत झालेल्या कार्यक
+----------------------------------------------------------------------
+1. जन्माष्टमी निमित्त भजन
+   YAKE : 0.0321
+   E5   : 0.8457
+   NGRAM: 3
+   FILTER: accepted
+2. लोकभवन येथे जन्माष्टमी
+   YAKE : 0.0091
+   E5   : 0.8410
+   NGRAM: 3
+   FILTER: accepted
+3. निमित्त भजन
+   YAKE : 0.1267
+   E5   : 0.8363
+   NGRAM: 2
+   FILTER: accepted
+4. संध्या महाराष्ट्र लोकभवनातील
+   YAKE : 0.0333
+   E5   : 0.8317
+   NGRAM: 3
+   FILTER: accepted
+5. महाराष्ट्र लोकभवनातील
+   YAKE : 0.0516
+   E5   : 0.8317
+   NGRAM: 2
+   FILTER: accepted
+
+======================================================================
+60. MahaSamvad_MR_003 [mr]
+TEXT: चर्मकार समाजातील गुणवंत विद्यार्थ्यांचा सत्कार ६५० व्या जयंती वर्षाचे औचित्य साधून राज्यभरात विविध कार्यक्रमांचे आयोजन नागपूर, दि. २७:- चर्मकार समाजाच्या शैक्षणिक आणि सामाजिक प्रगतीसाठी राज्य शासन कटिबद्ध आहे. याअनुषंगाने नागपूरनजीकच्या बाबुळखेडा परिसरात श्री संत रविदास महाराजांचे स्मारक व सभागृहाच्
+----------------------------------------------------------------------
+1. श्री संत रविदास
+   YAKE : 0.0813
+   E5   : 0.8146
+   NGRAM: 3
+   FILTER: accepted
+2. मंत्री नितीन गडकरी
+   YAKE : 0.0775
+   E5   : 0.8129
+   NGRAM: 3
+   FILTER: accepted
+3. कार्यक्रमांचे आयोजन नागपूर
+   YAKE : 0.0930
+   E5   : 0.8034
+   NGRAM: 3
+   FILTER: accepted
+4. व्या जयंती
+   YAKE : 0.1042
+   E5   : 0.8005
+   NGRAM: 2
+   FILTER: accepted
+5. जयंती वर्षाचे औचित्य
+   YAKE : 0.0734
+   E5   : 0.7988
+   NGRAM: 3
+   FILTER: accepted
+
+
+======================================================================
+EXPERIMENT SUMMARY
+======================================================================
+EN : 210 candidates → 98 final
+HI : 278 candidates → 100 final
+MR : 253 candidates → 97 final
+
+TOTAL candidates : 741
+TOTAL final      : 295

@@ -1,0 +1,134 @@
+[
+  {
+    "ID": "Gov_001",
+    "title": "प्रधानमंत्री सुरक्षा बीमा योजना",
+    "expected": "Economy & Finance",
+    "title_rank": 4,
+    "body_rank": 3,
+    "combined_rank": 3,
+    "combined_top3": [
+      {
+        "concept": "Healthcare & Public Health",
+        "score": 0.7898
+      },
+      {
+        "concept": "Housing & Basic Services",
+        "score": 0.7849
+      },
+      {
+        "concept": "Economy & Finance",
+        "score": 0.7848
+      }
+    ]
+  },
+  {
+    "ID": "MYSCHEME_EN_005",
+    "title": "Pension Scheme to Widow",
+    "expected": "Social Welfare & Inclusion",
+    "title_rank": 1,
+    "body_rank": 1,
+    "combined_rank": 1,
+    "combined_top3": [
+      {
+        "concept": "Social Welfare & Inclusion",
+        "score": 0.8091
+      },
+      {
+        "concept": "Housing & Basic Services",
+        "score": 0.7983
+      },
+      {
+        "concept": "Agriculture & Rural Development",
+        "score": 0.7929
+      }
+    ]
+  },
+  {
+    "ID": "MYSCHEME_EN_007",
+    "title": "Agnipath Yojana",
+    "expected": "Defence & Security",
+    "title_rank": 18,
+    "body_rank": 1,
+    "combined_rank": 6,
+    "combined_top3": [
+      {
+        "concept": "Employment & Skill Development",
+        "score": 0.7922
+      },
+      {
+        "concept": "Education",
+        "score": 0.7905
+      },
+      {
+        "concept": "Tribal Development",
+        "score": 0.7899
+      }
+    ]
+  },
+  {
+    "ID": "MYSCHEME_EN_011",
+    "title": "National Savings Time Deposit (TD)",
+    "expected": "Economy & Finance",
+    "title_rank": 4,
+    "body_rank": 4,
+    "combined_rank": 2,
+    "combined_top3": [
+      {
+        "concept": "Housing & Basic Services",
+        "score": 0.7979
+      },
+      {
+        "concept": "Economy & Finance",
+        "score": 0.7917
+      },
+      {
+        "concept": "Digital Transformation",
+        "score": 0.7906
+      }
+    ]
+  },
+  {
+    "ID": "MYSCHEME_EN_020",
+    "title": "Halpati Housing Scheme",
+    "expected": "Housing & Basic Services",
+    "title_rank": 1,
+    "body_rank": 1,
+    "combined_rank": 1,
+    "combined_top3": [
+      {
+        "concept": "Housing & Basic Services",
+        "score": 0.8039
+      },
+      {
+        "concept": "Social Welfare & Inclusion",
+        "score": 0.7894
+      },
+      {
+        "concept": "Tribal Development",
+        "score": 0.7886
+      }
+    ]
+  },
+  {
+    "ID": "MYSCHEME_EN_034",
+    "title": "Financial Loan for Training of Commercial Pilot",
+    "expected": "Employment & Skill Development",
+    "title_rank": 1,
+    "body_rank": 3,
+    "combined_rank": 1,
+    "combined_top3": [
+      {
+        "concept": "Employment & Skill Development",
+        "score": 0.8012
+      },
+      {
+        "concept": "Education",
+        "score": 0.8007
+      },
+      {
+        "concept": "Housing & Basic Services",
+        "score": 0.7948
+      }
+    ]
+  }
+]

@@ -1,0 +1,108 @@
+{
+  "total_records": 30,
+  "in_taxonomy_records": 25,
+  "other_unclear_records": 5,
+  "overall_in_taxonomy_metrics": {
+    "evaluated": 25,
+    "top1_correct": 13,
+    "top1_accuracy_percent": 52.0,
+    "top2_correct": 20,
+    "top2_accuracy_percent": 80.0
+  },
+  "language_metrics": {
+    "en": {
+      "evaluated": 7,
+      "top1_correct": 4,
+      "top1_accuracy_percent": 57.14,
+      "top2_correct": 6,
+      "top2_accuracy_percent": 85.71
+    },
+    "hi": {
+      "evaluated": 10,
+      "top1_correct": 6,
+      "top1_accuracy_percent": 60.0,
+      "top2_correct": 8,
+      "top2_accuracy_percent": 80.0
+    },
+    "mr": {
+      "evaluated": 8,
+      "top1_correct": 3,
+      "top1_accuracy_percent": 37.5,
+      "top2_correct": 6,
+      "top2_accuracy_percent": 75.0
+    }
+  },
+  "other_unclear_cases": [
+    {
+      "ID": "PMIndia_EN_017",
+      "Title": "PM shares an article reflecting on initiatives building a more circular and competitive textile industry",
+      "predictions": [
+        {
+          "concept": "Industry & Manufacturing",
+          "score": 0.7975
+        },
+        {
+          "concept": "Environment & Climate",
+          "score": 0.7911
+        }
+      ]
+    },
+    {
+      "ID": "DDNews_HI_102",
+      "Title": "राष्ट्रपति मुर्मु ने पीएम मोदी को जन्मदिन की शुभकामनाएं दीं, कहा- ‘आपने सुशासन के नए प्रतिमान किए स्थापित’",
+      "predictions": [
+        {
+          "concept": "International Relations & Diplomacy",
+          "score": 0.7985
+        },
+        {
+          "concept": "Defence & Security",
+          "score": 0.7918
+        }
+      ]
+    },
+    {
+      "ID": "2306145",
+      "Title": "प्रधानमंत्री ने पानी पर आयोजित राष्ट्रीय विभागीय शिखर सम्मेलन के समापन सत्र की अध्यक्षता की",
+      "predictions": [
+        {
+          "concept": "Infrastructure & Transport",
+          "score": 0.7946
+        },
+        {
+          "concept": "Housing & Basic Services",
+          "score": 0.7924
+        }
+      ]
+    },
+    {
+      "ID": "PMIndia_EN_080",
+      "Title": "PM extends greetings on Rosh Hashanah to PM Netanyahu, people of Israel and Jewish communities worldwide",
+      "predictions": [
+        {
+          "concept": "International Relations & Diplomacy",
+          "score": 0.7757
+        },
+        {
+          "concept": "Tribal Development",
+          "score": 0.7754
+        }
+      ]
+    },
+    {
+      "ID": "PMIndia_EN_059",
+      "Title": "PM extends greetings on Samvatsari",
+      "predictions": [
+        {
+          "concept": "Tribal Development",
+          "score": 0.7808
+        },
+        {
+          "concept": "International Relations & Diplomacy",
+          "score": 0.7806
+        }
+      ]
+    }
+  ],
+  "methodology": "Top-1 and top-2 accuracy are calculated only on human labels that belong to the existing concept taxonomy. Other / Unclear records are reported separately because the model always returns concepts from the taxonomy."
+}

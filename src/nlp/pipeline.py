@@ -3,11 +3,12 @@
 
 from copy import deepcopy
 from typing import Any, Dict
-
+from src.nlp.sentiment import analyze_sentiment
 from src.nlp.ner import extract_entities
 from src.nlp.concepts import discover_concepts
 from src.nlp.keywords import extract_keywords
 from src.nlp.keyphrases import extract_keyphrases
+from src.nlp.semantic import extract_relationships
 
 
 SUPPORTED_LANGUAGES = {"en", "hi", "mr"}
@@ -42,13 +43,17 @@ def process_record(record: Dict[str, Any]) -> Dict[str, Any]:
         title = str(title)
 
     modules = {
-        "ner": lambda: extract_entities(text, language),
-        "concepts": lambda: discover_concepts(text, language),
-        "keywords": lambda: extract_keywords(text, language),
-        "keyphrases": lambda: extract_keyphrases(
-            text, language, title=title
-        ),
-    }
+    "ner": lambda: extract_entities(text, language),
+    "semantic": lambda: extract_relationships(
+        text, results.get("ner"), language
+    ),
+    "concepts": lambda: discover_concepts(text, language),
+    "keywords": lambda: extract_keywords(text, language),
+    "keyphrases": lambda: extract_keyphrases(
+        text, language, title=title
+    ),
+    "sentiment": lambda: analyze_sentiment(text, language),
+}
 
     results = {}
     errors = {}

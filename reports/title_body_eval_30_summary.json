@@ -1,0 +1,38 @@
+{
+  "total_records": 30,
+  "in_taxonomy_records": 25,
+  "other_unclear_records": 5,
+  "title_weight": 0.4,
+  "body_weight": 0.6,
+  "metrics": {
+    "evaluated": 25,
+    "top1_correct": 11,
+    "top1_accuracy_percent": 44.0,
+    "top2_correct": 17,
+    "top2_accuracy_percent": 68.0
+  },
+  "language_metrics": {
+    "en": {
+      "evaluated": 7,
+      "top1_correct": 5,
+      "top1_accuracy_percent": 71.43,
+      "top2_correct": 6,
+      "top2_accuracy_percent": 85.71
+    },
+    "hi": {
+      "evaluated": 10,
+      "top1_correct": 5,
+      "top1_accuracy_percent": 50.0,
+      "top2_correct": 8,
+      "top2_accuracy_percent": 80.0
+    },
+    "mr": {
+      "evaluated": 8,
+      "top1_correct": 1,
+      "top1_accuracy_percent": 12.5,
+      "top2_correct": 3,
+      "top2_accuracy_percent": 37.5
+    }
+  },
+  "methodology": "Experimental title/body weighted scoring. Uses existing concept embeddings and taxonomy. Other / Unclear records excluded from standard accuracy. Exploratory results only."
+}

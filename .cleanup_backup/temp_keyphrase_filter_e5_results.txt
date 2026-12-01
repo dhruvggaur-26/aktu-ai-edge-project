@@ -1,0 +1,1952 @@
+
+================================================================================
+LANGUAGE: EN
+================================================================================
+
+--------------------------------------------------------------------------------
+ID: NewsOnAir_EN_034
+TITLE: Defence Ministry Signs ₹586 Crore Contract for APUs for T-72 and T-90 Tanks
+
+REMOVED CANDIDATES:
+  - [TEMPORAL] Defence Ministry today
+
+FILTERED CANDIDATES:
+  - Accurate Industrial
+  - Private Limited
+  - New Delhi
+  - procure Auxiliary
+  - Power Units
+  - Industrial Controls
+  - Controls Private
+  - Auxiliary Power
+  - crore rupees
+  - Defence Ministry
+  - Auxiliary Power Units
+  - Accurate Industrial Controls
+  - Industrial Controls Private
+  - Controls Private Limited
+  - procure Auxiliary Power
+  - Limited in New
+
+E5 TOP RANKING:
+  0.8305 | procure Auxiliary Power
+  0.8291 | Auxiliary Power Units
+  0.8280 | Defence Ministry
+  0.8157 | Auxiliary Power
+  0.8089 | procure Auxiliary
+
+--------------------------------------------------------------------------------
+ID: MYSCHEME_EN_058
+TITLE: Awarding Laptops To Meritorious Students Of Meghalaya
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] applicant
+  - [AUXILIARY_END] applicant must
+  - [SINGLE_WORD] Board
+  - [AUXILIARY_END] applicant should
+  - [SINGLE_WORD] Meghalaya
+  - [AUXILIARY_END] applicant must have
+
+FILTERED CANDIDATES:
+  - meritorious students
+  - Board Examination
+  - Board Examinations
+  - Class XII
+  - students who
+  - School Board Examinations
+  - meritorious students who
+  - Annual Board Examinations
+  - Annual School Board
+  - XII Annual Board
+
+E5 TOP RANKING:
+  0.8212 | Class XII
+  0.8158 | School Board Examinations
+  0.8153 | Board Examination
+  0.8126 | Board Examinations
+  0.8073 | meritorious students
+
+--------------------------------------------------------------------------------
+ID: MYSCHEME_EN_013
+TITLE: Post Graduate Indira Gandhi Scholarship For Single Girl Child
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] Girl
+  - [SINGLE_WORD] will
+  - [SINGLE_WORD] University
+
+FILTERED CANDIDATES:
+  - girl child
+  - Grants Commission
+  - only girl
+  - University Grants
+  - Girl students
+  - designated university
+  - Brief Description
+  - University Grants Commission
+  - only girl child
+  - any designated university
+  - Girl students who
+
+E5 TOP RANKING:
+  0.8430 | University Grants Commission
+  0.8393 | University Grants
+  0.8304 | Grants Commission
+  0.8099 | Girl students who
+  0.8098 | designated university
+
+--------------------------------------------------------------------------------
+ID: NewsOnAir_EN_086
+TITLE: Union Minister Jitendra Singh addresses FICCI conference on digitalisation, AI and automation in mining
+
+REMOVED CANDIDATES:
+  - [AUXILIARY_END] Singh has
+  - [AUXILIARY_START] has said
+  - [AUXILIARY_END] Minister said
+  - [AUXILIARY_END] Jitendra Singh has
+  - [AUXILIARY_START] can provide greater
+  - [AUXILIARY_END] Singh has said
+  - [AUXILIARY_END] digital technologies can
+  - [TEMPORAL] New Delhi today
+
+FILTERED CANDIDATES:
+  - Jitendra Singh
+  - greater visibility
+  - operational efficiency
+  - provide greater
+  - Technology Minister
+  - Technology Integration
+  - FICCI Conference
+  - provide greater visibility
+  - technologies can provide
+  - coordination and operational
+
+E5 TOP RANKING:
+  0.8284 | Technology Minister
+  0.8208 | FICCI Conference
+  0.8192 | Technology Integration
+  0.8168 | operational efficiency
+  0.8160 | Jitendra Singh
+
+--------------------------------------------------------------------------------
+ID: PIB_EN_041
+TITLE: Vice President to visit Chhattisgarh on September 2
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] Raipur
+  - [SINGLE_WORD] President
+  - [SINGLE_WORD] Vice
+  - [AUXILIARY_END] President will
+  - [SINGLE_WORD] Chhattisgarh
+  - [SINGLE_WORD] India
+  - [SINGLE_WORD] Shri
+  - [AUXILIARY_END] Vice President will
+  - [AUXILIARY_START] will visit Raipur
+
+FILTERED CANDIDATES:
+  - Vice President
+  - AIIMS Raipur
+  - visit Raipur
+  - VMJ Vice President
+  - Convocation of AIIMS
+  - President of India
+
+E5 TOP RANKING:
+  0.8389 | visit Raipur
+  0.8233 | Vice President
+  0.8201 | AIIMS Raipur
+  0.8177 | Convocation of AIIMS
+  0.8131 | VMJ Vice President
+
+--------------------------------------------------------------------------------
+ID: PIB_EN_026
+TITLE: Vice-President Shri C. P. Radhakrishnan visits Donyi-Polo Mission School for Specially Abled Children in Itanagar
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] Shri
+  - [AUXILIARY_END] Radhakrishnan said
+  - [SINGLE_WORD] Radhakrishnan
+
+FILTERED CANDIDATES:
+  - Arunachal Pradesh
+  - Minister Shri
+  - Donyi-Polo Mission
+  - Mission School
+  - Vice-President Shri
+  - Shri Pema
+  - Chief Minister
+  - Chief Minister Shri
+  - Minister Shri Pema
+  - Donyi-Polo Mission School
+  - Shri Pema Khandu
+  - Minister Shri Chowna
+
+E5 TOP RANKING:
+  0.8352 | Donyi-Polo Mission School
+  0.8212 | Vice-President Shri
+  0.8152 | Minister Shri Pema
+  0.8113 | Shri Pema Khandu
+  0.8094 | Minister Shri Chowna
+
+--------------------------------------------------------------------------------
+ID: PIB_EN_015
+TITLE: Vice-President calls for modernising tea industry, strengthening research and building Indian tea brands for global markets
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] Tea
+  - [SINGLE_WORD] Research
+  - [SINGLE_WORD] India
+  - [SINGLE_WORD] Shri
+
+FILTERED CANDIDATES:
+  - Tea Research
+  - Indian tea
+  - Southern India
+  - Centenary Conference
+  - Research Foundation
+  - said India
+  - Tea Research Foundation
+  - market Indian tea
+  - United Planters’ Association
+  - Radhakrishnan said India
+
+E5 TOP RANKING:
+  0.8367 | Tea Research Foundation
+  0.8331 | Tea Research
+  0.8326 | market Indian tea
+  0.8218 | Centenary Conference
+  0.8218 | Indian tea
+
+--------------------------------------------------------------------------------
+ID: MYSCHEME_EN_072
+TITLE: Merit Cum Means Linked Financial Assistance Scheme
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] students
+  - [SINGLE_WORD] Delhi
+  - [SINGLE_WORD] Scheme
+
+FILTERED CANDIDATES:
+  - Capital Territory
+  - higher education
+  - meritorious students
+  - Delhi State
+  - Security Scheme
+  - tuition fee
+  - National Capital
+  - National Capital Territory
+  - Delhi Higher Education
+  - National Food Security
+  - Food Security Scheme
+  - Detailed Delhi Government
+  - Delhi State Universities
+  - Delhi State Public
+
+E5 TOP RANKING:
+  0.8314 | Delhi Higher Education
+  0.8311 | Detailed Delhi Government
+  0.8256 | tuition fee
+  0.8253 | Delhi State Universities
+  0.8205 | Delhi State
+
+--------------------------------------------------------------------------------
+ID: NewsOnAir_EN_084
+TITLE: Month-long Seva Sankalp Abhiyaan begins marking PM Modi’s 25 yrs in public service
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] Seva
+  - [AUXILIARY_END] Sankalp Abhiyaan has
+
+FILTERED CANDIDATES:
+  - Seva Sankalp
+  - Sankalp Abhiyaan
+  - Prime Minister
+  - Minister Narendra
+  - Narendra Modi
+  - Seva Diwas
+  - nationwide Seva
+  - Minister Modi
+  - blood donation
+  - Seva Sankalp Abhiyaan
+  - nationwide Seva Sankalp
+  - Prime Minister Narendra
+  - month-long nationwide Seva
+  - Minister Narendra Modi
+  - Sankalp Abhiyaan which
+  - Prime Minister Modi
+
+E5 TOP RANKING:
+  0.8339 | Narendra Modi
+  0.8327 | Prime Minister Modi
+  0.8324 | Prime Minister Narendra
+  0.8317 | Prime Minister
+  0.8305 | Minister Modi
+
+--------------------------------------------------------------------------------
+ID: MYSCHEME_EN_053
+TITLE: Passenger Auto Rickshaw Loan Scheme (DAADC)
+
+REMOVED CANDIDATES:
+  None
+
+FILTERED CANDIDATES:
+  - Passenger Auto
+  - Scheduled Caste
+  - Auto Rickshaw
+  - auto rickshaws
+  - Social Justice
+  - Empowerment Department
+  - Rickshaw Loan
+  - purchase passenger
+  - Loan Scheme
+  - Caste individuals
+  - Passenger Auto Rickshaw
+  - passenger auto rickshaws
+  - Auto Rickshaw Loan
+  - purchase passenger auto
+  - Rickshaw Loan Scheme
+  - Scheduled Caste individuals
+  - Empowerment Department offers
+
+E5 TOP RANKING:
+  0.8525 | Rickshaw Loan Scheme
+  0.8497 | Auto Rickshaw Loan
+  0.8415 | Rickshaw Loan
+  0.8401 | passenger auto rickshaws
+  0.8331 | purchase passenger
+
+--------------------------------------------------------------------------------
+ID: NewsOnAir_EN_053
+TITLE: SEMICON India 2026 concludes successfully at Yashobhoomi in New Delhi
+
+REMOVED CANDIDATES:
+  - [TEMPORAL] Delhi yesterday
+  - [SINGLE_WORD] India
+  - [SINGLE_WORD] Yashobhoomi
+  - [SINGLE_WORD] New
+  - [SINGLE_WORD] Delhi
+  - [TEMPORAL] New Delhi yesterday
+
+FILTERED CANDIDATES:
+  - New Delhi
+  - concluded successfully
+  - fifth edition
+  - SEMICON India
+  - flagship semiconductor
+  - Yashobhoomi in New
+  - successfully at Yashobhoomi
+  - flagship semiconductor conference
+  - Silicon to Systems
+
+E5 TOP RANKING:
+  0.8463 | flagship semiconductor conference
+  0.8393 | SEMICON India
+  0.8375 | flagship semiconductor
+  0.8163 | Silicon to Systems
+  0.8114 | New Delhi
+
+--------------------------------------------------------------------------------
+ID: PMIndia_EN_086
+TITLE: PM meets with the President of Iran on the sidelines of BRICS Summit
+
+REMOVED CANDIDATES:
+  - [TEMPORAL] Modi today
+  - [TEMPORAL] Narendra Modi today
+
+FILTERED CANDIDATES:
+  - New Delhi
+  - Shri Narendra
+  - Narendra Modi
+  - Islamic Republic
+  - Minister Shri
+  - Prime Minister
+  - Masoud Pezeshkian
+  - two leaders
+  - BRICS Summit
+  - Shri Narendra Modi
+  - Minister Shri Narendra
+  - Modi today met
+  - Prime Minister Shri
+  - Summit in New
+
+E5 TOP RANKING:
+  0.8336 | BRICS Summit
+  0.8268 | Prime Minister
+  0.8199 | Narendra Modi
+  0.8155 | Prime Minister Shri
+  0.8135 | two leaders
+
+--------------------------------------------------------------------------------
+ID: MYSCHEME_EN_045
+TITLE: Stipends to Students of Economically Backward Class for Technical and Vocational Courses after SSC
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] Step
+  - [SINGLE_WORD] SSC
+
+FILTERED CANDIDATES:
+  - Social Justice
+  - Backward Class
+  - after SSC
+  - Empowerment Department
+  - Economically Backward
+  - Vocational Courses
+  - class students
+  - Brief Description
+  - Economically Backward Class
+  - Courses after SSC
+  - Vocational Courses after
+  - backward class students
+  - Technical and Vocational
+  - Justice and Empowerment
+  - education after SSC
+  - vocational education after
+
+E5 TOP RANKING:
+  0.8374 | education after SSC
+  0.8335 | Vocational Courses
+  0.8306 | Courses after SSC
+  0.8285 | Economically Backward Class
+  0.8236 | Backward Class
+
+--------------------------------------------------------------------------------
+ID: NewsOnAir_EN_009
+TITLE: Union Minister H.D Kumaraswamy Calls for Stronger India-EU Cooperation in Clean Energy, E-Mobility and Industrial Decarbonisation
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] energy
+  - [SINGLE_WORD] Minister
+  - [SINGLE_WORD] Heavy
+  - [SINGLE_WORD] Industries
+  - [AUXILIARY_END] European Union can
+
+FILTERED CANDIDATES:
+  - Heavy Industries
+  - European Union
+  - Union Minister
+  - European Parliament
+  - clean energy
+  - energy transition
+  - Union can combine
+  - Minister of Heavy
+  - Minister highlighted India
+
+E5 TOP RANKING:
+  0.8381 | Minister highlighted India
+  0.8264 | European Union
+  0.8263 | Union Minister
+  0.8259 | Heavy Industries
+  0.8257 | energy transition
+
+--------------------------------------------------------------------------------
+ID: PMIndia_EN_023
+TITLE: Under 20th Rozgar Mela, PM to distribute more than 51,000 appointment letters to the newly appointed youth in Government on 19 September
+
+REMOVED CANDIDATES:
+  - [AUXILIARY_END] Modi will
+  - [AUXILIARY_END] Narendra Modi will
+
+FILTERED CANDIDATES:
+  - Minister Shri
+  - Shri Narendra
+  - Narendra Modi
+  - Prime Minister
+  - Rozgar Mela
+  - more than
+  - video conferencing
+  - Government Organisations
+  - distribute more
+  - Minister Shri Narendra
+  - Shri Narendra Modi
+  - Prime Minister Shri
+  - Modi will distribute
+  - distribute more than
+  - via video conferencing
+
+E5 TOP RANKING:
+  0.8343 | Rozgar Mela
+  0.8282 | Modi will distribute
+  0.8230 | Minister Shri
+  0.8224 | Prime Minister
+  0.8198 | Narendra Modi
+
+--------------------------------------------------------------------------------
+ID: MYSCHEME_EN_017
+TITLE: Coffee Development Programme in North Eastern Region: Expansion of Coffee
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] Coffee
+  - [SINGLE_WORD] Commerce
+  - [SINGLE_WORD] Development
+
+FILTERED CANDIDATES:
+  - Coffee Development
+  - Coffee Board
+  - Development Programme
+  - Eastern Region
+  - North Eastern
+  - Development Project
+  - Development Support
+  - Coffee Development Programme
+  - North Eastern Region
+  - Integrated Coffee Development
+  - Coffee Development Project
+  - Department of Commerce
+  - Ministry of Commerce
+
+E5 TOP RANKING:
+  0.8586 | Coffee Development Programme
+  0.8474 | Coffee Development Project
+  0.8439 | Coffee Development
+  0.8410 | Integrated Coffee Development
+  0.8348 | Development Programme
+
+--------------------------------------------------------------------------------
+ID: MYSCHEME_EN_016
+TITLE: Scheme For Grant Of Rewards To The Children Of Salt Labourers
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] Salt
+
+FILTERED CANDIDATES:
+  - Salt Commissioner
+  - salt worker
+  - Internal Trade
+  - Salt Factory
+  - salt workers
+  - Salt Labourers
+  - Regional Officer
+  - Salt Industry
+  - rewards shall
+  - Regional Officer shall
+  - Ministry of Commerce
+  - Department for Promotion
+
+E5 TOP RANKING:
+  0.8281 | Salt Industry
+  0.8268 | Salt Factory
+  0.8252 | salt workers
+  0.8244 | Salt Labourers
+  0.8182 | salt worker
+
+--------------------------------------------------------------------------------
+ID: MYSCHEME_EN_048
+TITLE: Tuition Sahay Yojana (Unreserved Category)
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] Step
+  - [SINGLE_WORD] Click
+  - [SINGLE_WORD] Unreserved
+  - [AUXILIARY_END] applicant must
+
+FILTERED CANDIDATES:
+  - Sahay Yojana
+  - Tution Sahay
+  - Unreserved Category
+  - Social Justice
+  - Gujarat Unreserved
+  - Brief Description
+  - Tution Sahay Yojana
+  - Justice and Empowerment
+  - Tuition Sahay Yojana
+  - Gujarat Unreserved Educational
+  - unreserved category students
+  - Department of Social
+
+E5 TOP RANKING:
+  0.8290 | Tuition Sahay Yojana
+  0.8288 | Gujarat Unreserved Educational
+  0.8223 | Tution Sahay Yojana
+  0.8150 | unreserved category students
+  0.8146 | Tution Sahay
+
+--------------------------------------------------------------------------------
+ID: PIB_EN_012
+TITLE: PRESIDENT OF INDIA’S GREETINGS ON THE EVE OF TEACHERS’ DAY
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] teachers
+  - [SINGLE_WORD] President
+  - [SINGLE_WORD] Day
+  - [SINGLE_WORD] Teachers
+  - [SINGLE_WORD] their
+  - [SINGLE_WORD] India
+  - [AUXILIARY_END] President has
+  - [SINGLE_WORD] all
+
+FILTERED CANDIDATES:
+  - Teachers’ Day
+  - teachers across
+  - President of India
+
+E5 TOP RANKING:
+  0.8349 | Teachers’ Day
+  0.8286 | President of India
+  0.8091 | teachers across
+
+--------------------------------------------------------------------------------
+ID: PIB_EN_020
+TITLE: Vice-President Shri C. P. Radhakrishnan participates in Hyderabad Liberation Day celebrations in Telangana
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] Hyderabad
+  - [SINGLE_WORD] Liberation
+  - [SINGLE_WORD] said
+  - [SINGLE_WORD] Shri
+
+FILTERED CANDIDATES:
+  - Hyderabad Liberation
+  - Liberation Day
+  - Parade Ground
+  - Vice-President Shri
+  - Day celebrations
+  - Sardar Patel
+  - Hyderabad Liberation Day
+  - Liberation Day celebrations
+
+E5 TOP RANKING:
+  0.8343 | Hyderabad Liberation Day
+  0.8272 | Hyderabad Liberation
+  0.8267 | Sardar Patel
+  0.8230 | Vice-President Shri
+  0.8179 | Liberation Day celebrations
+
+================================================================================
+LANGUAGE: HI
+================================================================================
+
+--------------------------------------------------------------------------------
+ID: NewsOnAir_HI_004
+TITLE: जल शक्ति मंत्री सी आर पाटिल ने स्वच्छ सेवा आकलन का किया शुभारंभ
+
+REMOVED CANDIDATES:
+  - [SENTENCE_FRAGMENT] है। मंत्रालय
+  - [GRAMMATICAL_END] विकसित किया
+  - [SENTENCE_FRAGMENT] किया। मंत्रालय
+  - [GRAMMATICAL_END] किया है
+  - [SENTENCE_FRAGMENT] किया है। मंत्रालय
+  - [GRAMMATICAL_END] विकसित किया है
+  - [SENTENCE_FRAGMENT] शुभारंभ किया। मंत्रालय
+
+FILTERED CANDIDATES:
+  - सेवा वितरण
+  - स्वच्छता सेवा
+  - ग्राम पंचायतों
+  - ग्राम सभाओं
+  - केंद्र शासित
+  - स्वच्छ सेवा
+  - स्वच्छता सेवा वितरण
+  - स्वच्छ सेवा आकलन
+  - इससे ग्राम पंचायतों
+  - केंद्र शासित प्रदेशों
+  - विकसित किया गया
+  - केंद्र शासित प्रदेश
+  - किया गया है
+
+E5 TOP RANKING:
+  0.8412 | स्वच्छ सेवा आकलन
+  0.8392 | स्वच्छता सेवा वितरण
+  0.8363 | स्वच्छता सेवा
+  0.8269 | स्वच्छ सेवा
+  0.8232 | सेवा वितरण
+
+--------------------------------------------------------------------------------
+ID: NewsOnAir_HI_054
+TITLE: राम जेठमलानी स्मृति व्याख्यान में बोले सीजेआई सूर्यकांत, न्यायपालिका में निरंतर सुधार और अधिक पारदर्शिता की जरुरत
+
+REMOVED CANDIDATES:
+  - [SENTENCE_FRAGMENT] है। उन्होंने
+  - [GRAMMATICAL_END] उन्होंने कहा
+  - [GRAMMATICAL_END] आगे कहा
+  - [SENTENCE_FRAGMENT] सकती। उन्होंने
+  - [SENTENCE_FRAGMENT] है। उन्होंने कहा
+  - [SENTENCE_FRAGMENT] सकती। उन्होंने कहा
+  - [GRAMMATICAL_END] उन्होंने आगे कहा
+  - [SENTENCE_FRAGMENT] है। उन्होंने आगे
+  - [SENTENCE_FRAGMENT] बताया है। उन्होंने
+  - [SENTENCE_FRAGMENT] सकती है। उन्होंने
+  - [SENTENCE_FRAGMENT] मूल है। उन्होंने
+  - [SENTENCE_FRAGMENT] है। उन्होंने न्यायपालिका
+  - [SENTENCE_FRAGMENT] है। न्यायमूर्ति सूर्यकांत
+
+FILTERED CANDIDATES:
+  - मुख्य न्यायाधीश
+  - सर्वोच्च न्यायालय
+  - इसे जांच-पड़ताल
+  - उन्होंने आगे
+  - उन्होंने न्यायपालिका
+  - छठे संस्करण
+  - हेतु सर्वोच्च न्यायालय
+
+E5 TOP RANKING:
+  0.8398 | सर्वोच्च न्यायालय
+  0.8394 | मुख्य न्यायाधीश
+  0.8221 | हेतु सर्वोच्च न्यायालय
+  0.8059 | उन्होंने न्यायपालिका
+  0.7958 | इसे जांच-पड़ताल
+
+--------------------------------------------------------------------------------
+ID: 2305582
+TITLE: ​मोदी सरकार का किसान कल्याण संकल्प: श्री शिवराज सिंह चौहान द्वारा 5 राज्यों को कृषि विकास के लिए 1,183 करोड़ रु. से अधिक की दूसरी 'मदर सैंक्शन' जारी
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] करोड़
+
+FILTERED CANDIDATES:
+  - करोड़ रुपए
+  - एवं किसान
+  - मंत्री श्री
+  - किसान कल्याण
+  - कृषि एवं
+  - श्री शिवराज
+  - आंध्र प्रदेश
+  - शिवराज सिंह
+  - एवं किसान कल्याण
+  - कृषि एवं किसान
+  - मंत्री श्री शिवराज
+  - द्वितीय मदर सैंक्शन
+  - श्री शिवराज सिंह
+  - केंद्रीय मंत्री श्री
+  - किसान कल्याण मंत्री
+  - किसान कल्याण विभाग
+
+E5 TOP RANKING:
+  0.8418 | मंत्री श्री शिवराज
+  0.8398 | शिवराज सिंह
+  0.8393 | श्री शिवराज सिंह
+  0.8361 | किसान कल्याण मंत्री
+  0.8333 | किसान कल्याण
+
+--------------------------------------------------------------------------------
+ID: NewsOnAir_HI_033
+TITLE: सर्वोच्च न्यायालय ने स्कूल शिक्षा सचिव से अवमानना याचिका पर चार सप्ताह में मांगा जवाब
+
+REMOVED CANDIDATES:
+  - [GRAMMATICAL_END] पालन नहीं किया
+  - [SENTENCE_FRAGMENT] नहीं किया। शीर्ष
+  - [SENTENCE_FRAGMENT] किया। शीर्ष न्यायालय
+
+FILTERED CANDIDATES:
+  - वाले सभी
+  - सभी संस्थानों
+  - निर्देश देने
+  - शिक्षा प्रदान
+  - स्कूल शिक्षा
+  - शिक्षा सचिव
+  - मान्यता प्राप्त
+  - सर्वोच्च न्यायालय
+  - देने वाली
+  - अवमानना याचिका
+  - वाले सभी संस्थानों
+  - स्कूल शिक्षा सचिव
+  - निर्देश देने वाली
+  - धार्मिक शिक्षा प्रदान
+  - धर्मनिरपेक्ष शिक्षा प्रदान
+  - देने वाली याचिका
+  - उचित कदम उठाने
+
+E5 TOP RANKING:
+  0.8372 | शिक्षा सचिव
+  0.8353 | सर्वोच्च न्यायालय
+  0.8351 | स्कूल शिक्षा सचिव
+  0.8265 | धर्मनिरपेक्ष शिक्षा प्रदान
+  0.8247 | अवमानना याचिका
+
+--------------------------------------------------------------------------------
+ID: 2306119
+TITLE: सीवर सफाई कर्मी से स्वच्छता उद्यमी तक: नमस्ते-सुय (NAMASTE-SUY) योजना ने कैसे किया कैलाश चंद्र का सशक्तिकरण
+
+REMOVED CANDIDATES:
+  None
+
+FILTERED CANDIDATES:
+  - शारीरिक श्रम
+  - अत्यधिक शारीरिक
+  - कैलाश चंद्र
+  - स्वच्छता उद्यमी
+  - सीवर सफाई
+  - श्रम वाले
+  - मैकेनाइज्ड स्वच्छता
+  - उद्यमी योजना
+  - स्वच्छता सेवाओं
+  - सहायता प्राप्त
+  - अत्यधिक शारीरिक श्रम
+  - शारीरिक श्रम वाले
+  - स्वच्छता उद्यमी योजना
+  - श्रम वाले सीवर
+  - वाले सीवर सफाई
+  - स्वच्छता सेवाएं प्रदान
+  - मैकेनाइज्ड स्वच्छता सेवाओं
+  - सीवर सफाई कर्मी
+  - चंद्र अत्यधिक शारीरिक
+  - वित्तीय सहायता स्वच्छता
+
+E5 TOP RANKING:
+  0.8438 | मैकेनाइज्ड स्वच्छता सेवाओं
+  0.8426 | स्वच्छता सेवाओं
+  0.8413 | वित्तीय सहायता स्वच्छता
+  0.8406 | मैकेनाइज्ड स्वच्छता
+  0.8403 | स्वच्छता उद्यमी योजना
+
+--------------------------------------------------------------------------------
+ID: DDNews_HI_012
+TITLE: केंद्र सरकार का पराली जलाने वाले खेतों को ‘खतरनाक श्रेणी’ में रखने का प्रस्ताव
+
+REMOVED CANDIDATES:
+  - [GRAMMATICAL_END] नहीं किया
+  - [SENTENCE_FRAGMENT] है। पराली
+  - [SENTENCE_FRAGMENT] जाएगा। हालांकि
+  - [SENTENCE_FRAGMENT] है। पराली जलाने
+  - [SENTENCE_FRAGMENT] गया है। पराली
+  - [SENTENCE_FRAGMENT] जाएगा। मसौदा नियमों
+  - [SENTENCE_FRAGMENT] है। प्रस्तावित नियमों
+  - [SENTENCE_FRAGMENT] रखा जाएगा। हालांकि
+
+FILTERED CANDIDATES:
+  - पराली जलाने
+  - मसौदा नियमों
+  - पांच एकड़
+  - खतरनाक श्रेणी
+  - गया है
+  - पर्यावरण मुआवजे
+  - प्रस्तावित नियमों
+  - जारी मसौदा नियमों
+  - नहीं किया गया
+  - किया गया है
+  - खतरनाक श्रेणी अगले
+  - तहत लगाया गया
+
+E5 TOP RANKING:
+  0.8491 | पर्यावरण मुआवजे
+  0.8226 | जारी मसौदा नियमों
+  0.8186 | पराली जलाने
+  0.8185 | मसौदा नियमों
+  0.8171 | प्रस्तावित नियमों
+
+--------------------------------------------------------------------------------
+ID: NewsOnAir_HI_078
+TITLE: गुजरात ने कच्छ में 27 हजार हेक्टेयर में मैंग्रोव पौधे लगाकर हासिल की महत्वपूर्ण उपलब्धि: पर्यावरण मंत्री
+
+REMOVED CANDIDATES:
+  - [SENTENCE_FRAGMENT] गया। इसके अतिरिक्त
+  - [SENTENCE_FRAGMENT] किया। श्री यादव
+  - [SENTENCE_FRAGMENT] है। पर्यावरण मंत्री
+
+FILTERED CANDIDATES:
+  - हजार हेक्टेयर
+  - केंद्रीय मंत्री
+  - इसके अतिरिक्त
+  - शामिल हैं
+  - अंतर्गत कच्छ
+  - अंतर्गत ‘सायरा
+  - भूपेंद्र यादव
+  - श्री यादव
+  - वन्यजीव संरक्षण
+  - परिवर्तन मंत्री
+  - व्‍यवस्‍था शामिल हैं
+  - मंत्री भूपेंद्र यादव
+  - जलवायु परिवर्तन मंत्री
+  - परिवर्तन मंत्री भूपेंद्र
+  - लगाकर महत्वपूर्ण उपलब्धि
+  - महत्वपूर्ण उपलब्धि हासिल
+  - जाखौ स्थित वैज्ञानिक
+
+E5 TOP RANKING:
+  0.8456 | मंत्री भूपेंद्र यादव
+  0.8376 | वन्यजीव संरक्षण
+  0.8317 | परिवर्तन मंत्री भूपेंद्र
+  0.8222 | भूपेंद्र यादव
+  0.8194 | जलवायु परिवर्तन मंत्री
+
+--------------------------------------------------------------------------------
+ID: DDNews_HI_005
+TITLE: भारत में जन्मी चीता केजीपी 12 ने चार नए शावकों को जन्म दिया, देश में चीतों की संख्या बढ़कर 56 हुई
+
+REMOVED CANDIDATES:
+  - [GRAMMATICAL_END] रहा है
+  - [SENTENCE_FRAGMENT] किया। भूपेंद्र यादव
+  - [GRAMMATICAL_END] जन्म दिया है
+  - [SENTENCE_FRAGMENT] साझा किया। भूपेंद्र
+
+FILTERED CANDIDATES:
+  - प्रोजेक्ट चीता
+  - प्लेटफॉर्म ‘एक्स
+  - सोशल मीडिया
+  - मीडिया प्लेटफॉर्म
+  - भूपेंद्र यादव
+  - चार साल
+  - कूनो नेशनल
+  - नेशनल पार्क
+  - चीता केजीपी
+  - मीडिया प्लेटफॉर्म ‘एक्स
+  - सोशल मीडिया प्लेटफॉर्म
+  - कूनो नेशनल पार्क
+  - मंत्री भूपेंद्र यादव
+  - मादा चीता केजीपी
+  - जन्मी मादा चीता
+  - चार साल पूरे
+
+E5 TOP RANKING:
+  0.8400 | प्रोजेक्ट चीता
+  0.8313 | मादा चीता केजीपी
+  0.8275 | जन्मी मादा चीता
+  0.8262 | कूनो नेशनल पार्क
+  0.8235 | मंत्री भूपेंद्र यादव
+
+--------------------------------------------------------------------------------
+ID: NewsOnAir_HI_025
+TITLE: विदेश मंत्रालय: चीन के साथ मुख्‍य चिंताओं को दूर करने में आपसी सम्मान और संवेदनशीलता मार्गदर्शक सिद्धांत होना चाहिए
+
+REMOVED CANDIDATES:
+  - [GRAMMATICAL_END] उन्‍होंने कहा
+  - [SENTENCE_FRAGMENT] है। श्री
+  - [SENTENCE_FRAGMENT] है। उन्‍होंने
+  - [SINGLE_WORD] कहा
+  - [SENTENCE_FRAGMENT] हैं। श्री
+  - [SENTENCE_FRAGMENT] चाहिए। श्री
+  - [SENTENCE_FRAGMENT] है। भारत
+  - [SENTENCE_FRAGMENT] की। उन्‍होंने
+  - [SENTENCE_FRAGMENT] है। उन्‍होंने कहा
+  - [SENTENCE_FRAGMENT] है। श्री जायसवाल
+  - [SENTENCE_FRAGMENT] की। उन्‍होंने कहा
+  - [SENTENCE_FRAGMENT] हैं। श्री जायसवाल
+  - [SENTENCE_FRAGMENT] चाहिए। श्री जायसवाल
+  - [SENTENCE_FRAGMENT] हैं। उन्‍होंने कहा
+  - [SENTENCE_FRAGMENT] चाहिए। उन्‍होंने कहा
+  - [SENTENCE_FRAGMENT] कराया। उन्‍होंने कहा
+  - [SENTENCE_FRAGMENT] जाएगी। उन्‍होंने कहा
+  - [SENTENCE_FRAGMENT] हे। श्री जायसवाल
+
+FILTERED CANDIDATES:
+  - श्री जायसवाल
+  - सऊदी अरब
+
+E5 TOP RANKING:
+  0.8320 | श्री जायसवाल
+  0.7816 | सऊदी अरब
+
+--------------------------------------------------------------------------------
+ID: PMIndia_HI_060
+TITLE: प्रधानमंत्री ने प्रकृति के साथ सामंजस्य, शांति और सभी के कल्याण की प्रार्थना करते हुए संस्कृत सुभाषितम् साझा किया
+
+REMOVED CANDIDATES:
+  - [GRAMMATICAL_END] श्री नरेन्द्र मोदी
+  - [GRAMMATICAL_END] प्रार्थना करते हुए
+  - [GRAMMATICAL_END] सुभाषितम् साझा किया
+  - [GRAMMATICAL_END] साझा किया है
+  - [SENTENCE_FRAGMENT] वाली हो। सूर्य
+  - [SENTENCE_FRAGMENT] चमकें। उनकी गर्माहट
+
+FILTERED CANDIDATES:
+  - Narendra Modi
+  - वातः पवतां
+  - नस्तपतु सूर्यः
+  - कनिक्रदद् देवः
+  - देवः पर्जन्योऽभिवर्षतु
+  - साथ सामंजस्य
+  - वायु शांतिपूर्ण
+  - दिव्य वरुणदेव
+  - श्री नरेन्द्र
+  - कनिक्रदद् देवः पर्जन्योऽभिवर्षतु
+  - संस्कृत सुभाषितम् साझा
+  - प्रकाश हमें सुख
+
+E5 TOP RANKING:
+  0.8337 | संस्कृत सुभाषितम् साझा
+  0.8286 | Narendra Modi
+  0.8247 | नस्तपतु सूर्यः
+  0.8230 | श्री नरेन्द्र
+  0.8182 | कनिक्रदद् देवः पर्जन्योऽभिवर्षतु
+
+--------------------------------------------------------------------------------
+ID: 2308020
+TITLE: मुंबई में ग्लोबल फिनटेक फेस्ट (जीएफएफ) 2026 के उद्घाटन के दौरान प्रधानमंत्री के संबोधन का मूल पाठ
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] है
+  - [SENTENCE_FRAGMENT] है। साथियों
+  - [SENTENCE_FRAGMENT] है। Global
+  - [SINGLE_WORD] UPI
+  - [GRAMMATICAL_END] रहा है
+  - [SINGLE_WORD] भारत
+  - [SINGLE_WORD] साथियों
+  - [SINGLE_WORD] फिनटेक
+  - [SENTENCE_FRAGMENT] है। Global Fintech
+  - [SENTENCE_FRAGMENT] सज्जनों। Global Fintech
+  - [SENTENCE_FRAGMENT] जुड़ी है। Global
+
+FILTERED CANDIDATES:
+  - Fintech Fest
+  - Global Fintech
+  - Global Fintech Fest
+  - Third year है
+  - हैट्रिक लगी है
+  - Seven point eight
+
+E5 TOP RANKING:
+  0.8521 | Global Fintech Fest
+  0.8408 | Fintech Fest
+  0.8350 | Global Fintech
+  0.8003 | हैट्रिक लगी है
+  0.7925 | Third year है
+
+--------------------------------------------------------------------------------
+ID: PMIndia_HI_075
+TITLE: प्रधानमंत्री ने 9/11 हमलों के पीड़ितों को याद किया, आतंकवाद से निपटने के अटूट संकल्प को दोहराया
+
+REMOVED CANDIDATES:
+  - [SENTENCE_FRAGMENT] है। उन्होंने
+  - [GRAMMATICAL_END] रहा है
+  - [GRAMMATICAL_END] आगे रहा है
+  - [SENTENCE_FRAGMENT] रहा है। उन्होंने
+  - [SENTENCE_FRAGMENT] है। उन्होंने आगे
+
+FILTERED CANDIDATES:
+  - साथ एकजुटता
+  - बदल रहा
+  - आगे रहा
+  - पार आतंकवाद
+  - छीना है
+  - अटल है
+  - लगातार बदल
+  - एकजुटता व्यक्त
+  - साथ एकजुटता व्यक्त
+  - लगातार बदल रहा
+  - सबसे आगे रहा
+  - खतरा लगातार बदल
+  - सीमा पार आतंकवाद
+  - संकल्प अटल है
+  - मेमोरियल एंड म्यूजियम
+
+E5 TOP RANKING:
+  0.8258 | सीमा पार आतंकवाद
+  0.8256 | पार आतंकवाद
+  0.8127 | खतरा लगातार बदल
+  0.8106 | संकल्प अटल है
+  0.8093 | लगातार बदल
+
+--------------------------------------------------------------------------------
+ID: NewsOnAir_HI_047
+TITLE: प्रधानमंत्री मोदी ने देशवासियों को संवत्सरी की शुभकामनाएं दीं
+
+REMOVED CANDIDATES:
+  - [GRAMMATICAL_END] नरेन्‍द्र मोदी
+  - [GRAMMATICAL_END] शुभकामनाएं दीं
+  - [SENTENCE_FRAGMENT] दीं। सोशल
+  - [SENTENCE_FRAGMENT] शुभकामनाएं दीं। सोशल
+  - [SENTENCE_FRAGMENT] दीं। सोशल मीडिया
+  - [SENTENCE_FRAGMENT] बनाते हैं। उन्होंने
+  - [SENTENCE_FRAGMENT] हैं। उन्होंने आशा
+  - [GRAMMATICAL_END] प्रधानमंत्री नरेन्‍द्र मोदी
+
+FILTERED CANDIDATES:
+  - आकार देगी
+  - सोशल मीडिया
+  - मीडिया पोस्ट
+  - हमें याद
+  - याद दिलाती
+  - मजबूत बनाते
+  - बनाते हैं
+  - सोशल मीडिया पोस्ट
+  - हमें याद दिलाती
+  - मजबूत बनाते हैं
+  - उन्होंने आशा व्यक्त
+  - संवत्सरी हमें याद
+
+E5 TOP RANKING:
+  0.8071 | सोशल मीडिया पोस्ट
+  0.8069 | संवत्सरी हमें याद
+  0.7975 | सोशल मीडिया
+  0.7970 | मीडिया पोस्ट
+  0.7939 | उन्होंने आशा व्यक्त
+
+--------------------------------------------------------------------------------
+ID: 2307979
+TITLE: दो परतों वाले सिंगल-पीस डेंटल इम्प्लांट से सर्जिकल प्रक्रिया की आवश्यकता कम हुई
+
+REMOVED CANDIDATES:
+  - [SENTENCE_FRAGMENT] सकता है। ज़िरकोनिया
+  - [SENTENCE_FRAGMENT] करता है। साथ
+
+FILTERED CANDIDATES:
+  - करता है
+  - उपयोग करके
+  - मिश्र धातु
+  - टाइटेनियम मिश्र
+  - जैव अनुकूलता
+  - सकता है
+  - परतों वाले
+  - अधिक है
+  - परतों वाली
+  - वाली संरचना
+  - टाइटेनियम मिश्र धातु
+  - परतों वाली संरचना
+  - दंत चिकित्सा अनुप्रयोगों
+  - परतों वाले टीआई
+  - निर्माण करता है
+  - टेपर्ड ग्रेफाइट डाई
+  - उपयोग करके किए
+  - परतों वाले नमूने
+
+E5 TOP RANKING:
+  0.8553 | टाइटेनियम मिश्र धातु
+  0.8479 | टाइटेनियम मिश्र
+  0.8400 | मिश्र धातु
+  0.8353 | दंत चिकित्सा अनुप्रयोगों
+  0.8283 | परतों वाले टीआई
+
+--------------------------------------------------------------------------------
+ID: DDNews_HI_060
+TITLE: इटली की पीएम जियोर्जिया मेलोनी ने ‘मित्र’ प्रधानमंत्री मोदी को दी जन्मदिन की शुभकामनाएं
+
+REMOVED CANDIDATES:
+  - [GRAMMATICAL_END] नरेंद्र मोदी
+  - [GRAMMATICAL_END] करते हुए
+  - [GRAMMATICAL_END] पीएम मोदी
+  - [GRAMMATICAL_END] प्रधानमंत्री मोदी
+  - [GRAMMATICAL_END] पीएम नरेंद्र मोदी
+  - [GRAMMATICAL_END] प्रधानमंत्री नरेंद्र मोदी
+  - [GRAMMATICAL_END] उन्होंने नरेंद्र मोदी
+  - [GRAMMATICAL_END] कामना करते हुए
+  - [SENTENCE_FRAGMENT] शख्स हैं। भारत
+
+FILTERED CANDIDATES:
+  - पीएम नरेंद्र
+  - अच्छे स्वास्थ्य
+  - सोशल मीडिया
+  - सम्मानित शख्स
+  - हुए लिखा
+  - मजबूत करते
+  - मजबूत करते रहने
+  - दौरान उन्होंने नरेंद्र
+  - हुए उन्होंने भारत
+  - करते हुए उन्होंने
+  - करते हुए आगे
+
+E5 TOP RANKING:
+  0.8197 | पीएम नरेंद्र
+  0.8008 | हुए उन्होंने भारत
+  0.7983 | सोशल मीडिया
+  0.7965 | सम्मानित शख्स
+  0.7934 | अच्छे स्वास्थ्य
+
+--------------------------------------------------------------------------------
+ID: DDNews_HI_091
+TITLE: सेमीकॉन इंडिया 2026 का उद्घाटन करेंगे पीएम मोदी, सेमीकंडक्टर क्षेत्र में भारत की ताकत का होगा प्रदर्शन
+
+REMOVED CANDIDATES:
+  - [GRAMMATICAL_END] नरेंद्र मोदी
+  - [GRAMMATICAL_END] प्रधानमंत्री नरेंद्र मोदी
+
+FILTERED CANDIDATES:
+  - चिप डिजाइन
+  - उन्नत पैकेजिंग
+  - प्रधानमंत्री नरेंद्र
+  - कार्यबल विकास
+  - सेमीकॉन इंडिया
+  - सेमीकंडक्टर उद्योग
+  - सेमीकंडक्टर कंपनियों
+  - विकास पवेलियन
+  - चर्चा सम्मेलन
+  - कार्यबल विकास पवेलियन
+  - पवेलियन सेमीकॉन इंडिया
+  - वैश्विक सेमीकंडक्टर कंपनियों
+  - नरेंद्र मोदी गुरुवार
+  - लेकर उन्नत पैकेजिंग
+  - चर्चा सम्मेलन कार्यक्रम
+  - इलेक्ट्रॉनिक्स मूल्य श्रृंखला
+  - इंडिया सेमीकंडक्टर मिशन
+  - जबकि कार्यबल विकास
+
+E5 TOP RANKING:
+  0.8542 | सेमीकॉन इंडिया
+  0.8516 | पवेलियन सेमीकॉन इंडिया
+  0.8443 | इंडिया सेमीकंडक्टर मिशन
+  0.8380 | सेमीकंडक्टर उद्योग
+  0.8347 | सेमीकंडक्टर कंपनियों
+
+--------------------------------------------------------------------------------
+ID: Gov_004
+TITLE: राष्ट्रीय युवा कोर
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] निर्माण
+  - [SINGLE_WORD] राष्ट्र
+  - [SINGLE_WORD] चाहिए
+  - [SENTENCE_FRAGMENT] हैं। स्वयंसेवक राष्ट्र
+
+FILTERED CANDIDATES:
+  - राष्ट्र निर्माण
+  - स्वयंसेवक राष्ट्र
+  - निर्माण गतिविधियों
+  - काम करेंगे
+  - खेल मंत्रालय
+  - समर्पित युवाओं
+  - शामिल होने
+  - स्वयंसेवक राष्ट्र निर्माण
+  - राष्ट्र निर्माण गतिविधियों
+  - मासिक मानदेय मिलेगा
+  - खेल मंत्रालय द्वारा
+  - जिसके लिए उन्हें
+
+E5 TOP RANKING:
+  0.8297 | स्वयंसेवक राष्ट्र निर्माण
+  0.8281 | राष्ट्र निर्माण
+  0.8276 | राष्ट्र निर्माण गतिविधियों
+  0.8233 | स्वयंसेवक राष्ट्र
+  0.8212 | निर्माण गतिविधियों
+
+--------------------------------------------------------------------------------
+ID: DDNews_HI_034
+TITLE: पीएम मोदी 19 सितंबर को पर्यावरण और जलवायु पर केंद्रित अंतरराष्ट्रीय सम्मेलन का करेंगे उद्घाटन
+
+REMOVED CANDIDATES:
+  - [SENTENCE_FRAGMENT] होंगे। पर्यावरण
+  - [SENTENCE_FRAGMENT] होंगे। पर्यावरण शासन
+  - [SENTENCE_FRAGMENT] शामिल होंगे। पर्यावरण
+  - [SENTENCE_FRAGMENT] होंगे। पर्यावरण विशेषज्ञ
+  - [SENTENCE_FRAGMENT] एकत्र होंगे। पर्यावरण
+  - [SENTENCE_FRAGMENT] है। इसमें पर्यावरण
+
+FILTERED CANDIDATES:
+  - पर्यावरण शासन
+  - न्यायिक प्रतिनिधि
+  - शासन प्रणालियों
+  - मजबूत बनाने
+  - वैज्ञानिक ज्ञान
+  - जिला अदालतों
+  - पर्यावरण विशेषज्ञ
+  - पर्यावरण संबंधी
+  - साथ पर्यावरण
+  - साथ पर्यावरण शासन
+  - पर्यावरण शासन प्रणालियों
+  - वरिष्ठ सरकारी अधिकारी
+  - सम्मेलन न्यायिक दृष्टिकोण
+  - पर्यावरण प्रभाव मूल्यांकन
+
+E5 TOP RANKING:
+  0.8507 | पर्यावरण शासन
+  0.8496 | पर्यावरण संबंधी
+  0.8457 | पर्यावरण विशेषज्ञ
+  0.8444 | पर्यावरण शासन प्रणालियों
+  0.8397 | पर्यावरण प्रभाव मूल्यांकन
+
+--------------------------------------------------------------------------------
+ID: DDNews_HI_058
+TITLE: साउथ के सितारों ने दी जन्मदिन की बधाई, कहा-‘पीएम मोदी हमेशा भारत को सबसे पहले रखते हैं’
+
+REMOVED CANDIDATES:
+  - [GRAMMATICAL_END] नरेंद्र मोदी
+  - [SENTENCE_FRAGMENT] दी। उन्होंने
+  - [GRAMMATICAL_END] बधाई दी
+  - [SENTENCE_FRAGMENT] दी। उन्होंने लिखा
+  - [SENTENCE_FRAGMENT] बधाई दी। उन्होंने
+  - [GRAMMATICAL_END] प्रधानमंत्री नरेंद्र मोदी
+  - [SENTENCE_FRAGMENT] लिखा। उन्होंने लिखा
+  - [SENTENCE_FRAGMENT] दीं। उन्होंने लिखा
+  - [SENTENCE_FRAGMENT] शुभकामनाएं। आने वाला
+
+FILTERED CANDIDATES:
+  - उन्होंने लिखा
+  - सोशल मीडिया
+  - मीडिया पोस्ट
+  - मशहूर अभिनेता
+  - प्रधानमंत्री नरेंद्र
+  - आने वाला
+  - वाला साल
+  - सोशल मीडिया पोस्ट
+  - आने वाला साल
+  - सोशल मीडिया प्लेटफॉर्म
+
+E5 TOP RANKING:
+  0.8471 | प्रधानमंत्री नरेंद्र
+  0.8184 | सोशल मीडिया पोस्ट
+  0.8168 | मीडिया पोस्ट
+  0.8082 | सोशल मीडिया
+  0.8047 | मशहूर अभिनेता
+
+--------------------------------------------------------------------------------
+ID: 2305888
+TITLE: व्यापार पर भारत-अफगानिस्तान संयुक्त कार्य समूह ने वर्चुअल बैठक में द्विपक्षीय व्यापार और आर्थिक सहयोग को सुदृढ़ करने के उपायों की समीक्षा की
+
+REMOVED CANDIDATES:
+  - [SENTENCE_FRAGMENT] थे। दोनों
+  - [SENTENCE_FRAGMENT] शामिल थे। दोनों
+  - [SENTENCE_FRAGMENT] थे। दोनों पक्षों
+  - [SENTENCE_FRAGMENT] थे। दोनों पक्ष
+  - [SENTENCE_FRAGMENT] हुई। दोनों पक्षों
+
+FILTERED CANDIDATES:
+  - सीमा शुल्क
+  - दोनों पक्षों
+  - शामिल थे
+  - जिनमें सीमा
+  - जिनमें वाणिज्य
+  - निवेश संबंधों
+  - शुल्क सहयोग
+  - निवेश एवं
+  - टैरिफ रियायतें
+  - जिनमें सीमा शुल्क
+  - सीमा शुल्क सहयोग
+  - प्रतिनिधि शामिल थे
+  - मुद्दे शामिल थे
+  - संबंधित मुद्दे शामिल
+  - दोनों पक्ष संस्थागत
+
+E5 TOP RANKING:
+  0.8423 | सीमा शुल्क सहयोग
+  0.8402 | शुल्क सहयोग
+  0.8360 | निवेश संबंधों
+  0.8252 | सीमा शुल्क
+  0.8126 | जिनमें वाणिज्य
+
+================================================================================
+LANGUAGE: MR
+================================================================================
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_217
+TITLE: 19.03.2026: गुढीपाडव्यानिमित्त राज्यपालांनी उभारली गुढी
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] गुढी
+
+FILTERED CANDIDATES:
+  - गुढीपाडव्यानिमित्त राज्यपालांनी
+  - राज्यपालांनी उभारली
+  - नूतन वर्षानिमित्त
+  - वर्षानिमित्त राज्यपाल
+  - राज्यपाल जिष्णु
+  - जिष्णु देव
+  - देव वर्मा
+  - उभारली गुढी
+  - गुढी पाडवा
+  - गुढीपाडव्यानिमित्त राज्यपालांनी उभारली
+  - नूतन वर्षानिमित्त राज्यपाल
+  - वर्षानिमित्त राज्यपाल जिष्णु
+  - राज्यपाल जिष्णु देव
+  - जिष्णु देव वर्मा
+  - राज्यपालांनी उभारली गुढी
+  - पाडवा व नूतन
+
+E5 TOP RANKING:
+  0.8547 | गुढीपाडव्यानिमित्त राज्यपालांनी उभारली
+  0.8428 | राज्यपालांनी उभारली गुढी
+  0.8378 | राज्यपाल जिष्णु देव
+  0.8352 | गुढीपाडव्यानिमित्त राज्यपालांनी
+  0.8317 | वर्षानिमित्त राज्यपाल जिष्णु
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_175
+TITLE: 01.05.2026: महाराष्ट्र लोकभवन येथे महाराष्ट्र व गुजरात राज्य स्थापना दिन साजरा
+
+REMOVED CANDIDATES:
+  None
+
+FILTERED CANDIDATES:
+  - महाराष्ट्र लोकभवन
+  - राज्य स्थापना
+  - लोकभवन येथे
+  - लोकभवन दुमदुमले
+  - लोकभवन परिसर
+  - करण्यात आला
+  - वारकऱ्यांच्या दिंडीने
+  - दिंडीने लोकभवन
+  - गजराच्या सुरांनी
+  - परिसर दुमदुमला
+  - लोकभवन परिसर दुमदुमला
+  - दिंडीने लोकभवन दुमदुमले
+  - वारकऱ्यांच्या दिंडीने लोकभवन
+  - राज्यातील पदम पुरस्कार
+  - पदम पुरस्कार विजेते
+  - महाराष्ट्र लोकभवन येथे
+  - लोकभवन येथे महाराष्ट्र
+  - महाराष्ट्र लोकभवन परिसर
+  - बाल वारकऱ्यांच्या दिंडीने
+  - गुजरात राज्य स्थापना
+
+E5 TOP RANKING:
+  0.8354 | गुजरात राज्य स्थापना
+  0.8235 | महाराष्ट्र लोकभवन
+  0.8174 | लोकभवन येथे महाराष्ट्र
+  0.8173 | महाराष्ट्र लोकभवन येथे
+  0.8143 | महाराष्ट्र लोकभवन परिसर
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_143
+TITLE: 02.06.2026: म्यानमार राष्ट्राध्यक्षांचे मुंबई येथे आगमन
+
+REMOVED CANDIDATES:
+  None
+
+FILTERED CANDIDATES:
+  - आगमन झाले
+  - सध्या भारत
+  - भारत दौऱ्यावर
+  - दौऱ्यावर असलेले
+  - प्रजासत्ताकाचे राष्ट्राध्यक्ष
+  - मिन आँग
+  - आँग लॉन्ग
+  - लॉन्ग यांचे
+  - यांचे मंगळवारी
+  - येथील छत्रपती
+  - विमानतळावर आगमन झाले
+  - सध्या भारत दौऱ्यावर
+  - भारत दौऱ्यावर असलेले
+  - मिन आँग लॉन्ग
+  - आँग लॉन्ग यांचे
+  - लॉन्ग यांचे मंगळवारी
+  - येथील छत्रपती शिवाजी
+  - छत्रपती शिवाजी महाराज
+  - शिवाजी महाराज आंतरराष्ट्रीय
+  - महाराज आंतरराष्ट्रीय विमानतळावर
+
+E5 TOP RANKING:
+  0.8131 | महाराज आंतरराष्ट्रीय विमानतळावर
+  0.8126 | मिन आँग लॉन्ग
+  0.8066 | शिवाजी महाराज आंतरराष्ट्रीय
+  0.8064 | मिन आँग
+  0.8041 | आँग लॉन्ग
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_080
+TITLE: 03.08.2026: आर्यनचे माजी मुख्याध्यापक नीलकंठ नामजोशी यांचेकडून राज्यपालांना पुस्तक भेट
+
+REMOVED CANDIDATES:
+  None
+
+FILTERED CANDIDATES:
+  - मुख्याध्यापक नीलकंठ
+  - माजी मुख्याध्यापक
+  - सेवानिवृत्त मुख्याध्यापक
+  - नीलकंठ नामजोशी
+  - गिरगाव मुंबई
+  - मुंबई येथील
+  - मुंबई येथे
+  - आर्यनचे माजी
+  - यांची लोकभवन
+  - येथील आर्यन
+  - माजी मुख्याध्यापक नीलकंठ
+  - सेवानिवृत्त मुख्याध्यापक नीलकंठ
+  - आर्यनचे माजी मुख्याध्यापक
+  - मुख्याध्यापक नीलकंठ नामजोशी
+  - हायस्कुलचे सेवानिवृत्त मुख्याध्यापक
+  - गिरगाव मुंबई येथील
+  - मुंबई येथील आर्यन
+  - वर्मा यांची लोकभवन
+  - येथील आर्यन हायस्कुलचे
+
+E5 TOP RANKING:
+  0.8275 | मुख्याध्यापक नीलकंठ नामजोशी
+  0.8189 | सेवानिवृत्त मुख्याध्यापक नीलकंठ
+  0.8175 | मुख्याध्यापक नीलकंठ
+  0.8150 | नीलकंठ नामजोशी
+  0.8124 | माजी मुख्याध्यापक नीलकंठ
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_111
+TITLE: 08.07.2026: डॉ. बाबासाहेब आंबेडकर यांचे विचार समताधिष्ठित भारताच्या निर्मितीसाठी प्रेरणादायी – राज्यपाल जिष्णु देव वर्मा
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] आंबेडकर
+  - [SINGLE_WORD] बाबासाहेब
+  - [SINGLE_WORD] समाजातील
+
+FILTERED CANDIDATES:
+  - बाबासाहेब आंबेडकर
+  - आंबेडकर यांचे
+  - जिष्णु देव
+  - देव वर्मा
+  - यांचे विचार
+  - राज्यपाल जिष्णु
+  - भारताच्या निर्मितीसाठी
+  - आंबेडकर यांचे विचार
+  - बाबासाहेब आंबेडकर यांचे
+  - जिष्णु देव वर्मा
+  - राज्यपाल जिष्णु देव
+
+E5 TOP RANKING:
+  0.8205 | राज्यपाल जिष्णु देव
+  0.8196 | बाबासाहेब आंबेडकर
+  0.8175 | बाबासाहेब आंबेडकर यांचे
+  0.8121 | आंबेडकर यांचे विचार
+  0.8099 | राज्यपाल जिष्णु
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_173
+TITLE: 01.05.2026: उषा मंगेशकर, हरिहरन, संजीव कपूर, राही भिडे जीवन गौरव पुरस्काराने सन्मानित
+
+REMOVED CANDIDATES:
+  None
+
+FILTERED CANDIDATES:
+  - उषा मंगेशकर
+  - अभिनेत्री सुषमा
+  - सुषमा देशपांडे
+  - दत्ता बारगजे
+  - पार्श्वगायिका उषा
+  - पत्रकार राही
+  - राही भिडे
+  - बीड जिल्ह्यात
+  - जिल्ह्यात एचआयव्ही
+  - एचआयव्ही एड्सग्रस्त
+  - अभिनेत्री सुषमा देशपांडे
+  - पार्श्वगायिका उषा मंगेशकर
+  - पत्रकार राही भिडे
+  - बीड जिल्ह्यात एचआयव्ही
+  - जिल्ह्यात एचआयव्ही एड्सग्रस्त
+  - एचआयव्ही एड्सग्रस्त मुलांच्या
+  - एड्सग्रस्त मुलांच्या संगोपन
+  - ज्येष्ठ पार्श्वगायिका उषा
+  - ज्येष्ठ पत्रकार राही
+  - पुनर्वसनासाठी कार्य करीत
+
+E5 TOP RANKING:
+  0.8243 | पार्श्वगायिका उषा मंगेशकर
+  0.8168 | ज्येष्ठ पत्रकार राही
+  0.8148 | दत्ता बारगजे
+  0.8139 | एचआयव्ही एड्सग्रस्त
+  0.8131 | सुषमा देशपांडे
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_053
+TITLE: 25.08.2026: ईद ए मिलाद निमित्त राज्यपालांच्या शुभेच्छा
+
+REMOVED CANDIDATES:
+  - [GRAMMATICAL_END] दिल्या आहेत
+  - [SINGLE_WORD] मिलाद
+  - [SINGLE_WORD] निमित्त
+  - [GRAMMATICAL_END] शुभेच्छा दिल्या आहेत
+
+FILTERED CANDIDATES:
+  - मिलाद निमित्त
+  - निमित्त राज्यपालांच्या
+  - महाराष्ट्राचे राज्यपाल
+  - राज्यपाल ज‍िष्णु
+  - ज‍िष्णु देव
+  - देव वर्मा
+  - निमित्त राज्यातील
+  - महाराष्ट्राचे राज्यपाल ज‍िष्णु
+  - राज्यपाल ज‍िष्णु देव
+  - ज‍िष्णु देव वर्मा
+  - मिलाद निमित्त राज्यपालांच्या
+  - निमित्त राज्यातील जनतेला
+  - निमित्त राज्यपालांच्या शुभेच्छा
+  - मिलाद निमित्त राज्यातील
+  - राज्यपालांच्या शुभेच्छा महाराष्ट्राचे
+
+E5 TOP RANKING:
+  0.8581 | राज्यपालांच्या शुभेच्छा महाराष्ट्राचे
+  0.8459 | महाराष्ट्राचे राज्यपाल ज‍िष्णु
+  0.8402 | निमित्त राज्यपालांच्या शुभेच्छा
+  0.8376 | मिलाद निमित्त राज्यपालांच्या
+  0.8313 | राज्यपाल ज‍िष्णु देव
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_048
+TITLE: 31.08.2026: अखिल भारतीय स्थानिक स्वराज्य संस्थेने उत्कृष्टता केंद्र म्हणून विकसित व्हावे: राज्यपाल
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] स्वराज्य
+  - [SINGLE_WORD] स्थानिक
+
+FILTERED CANDIDATES:
+  - केंद्र म्हणून
+  - उत्कृष्टता केंद्र
+  - स्थानिक स्वराज्य
+  - अखिल भारतीय
+  - भारतीय स्थानिक
+  - क्षेत्रातील उत्कृष्टता
+  - स्वराज्य संस्था
+  - म्हणून विकसित
+  - उत्कृष्टता केंद्र म्हणून
+  - क्षेत्रातील उत्कृष्टता केंद्र
+  - केंद्र म्हणून विकसित
+  - अखिल भारतीय स्थानिक
+  - भारतीय स्थानिक स्वराज्य
+  - होण्याचे उद्दिष्ट ठेवावे
+  - संस्थेने उत्कृष्टता केंद्र
+
+E5 TOP RANKING:
+  0.8128 | भारतीय स्थानिक स्वराज्य
+  0.8075 | स्थानिक स्वराज्य
+  0.8042 | उत्कृष्टता केंद्र
+  0.8006 | संस्थेने उत्कृष्टता केंद्र
+  0.7984 | स्वराज्य संस्था
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_195
+TITLE: 14.04.2026: लोकभवन येथे भारतरत्न डॉ बाबासाहेब आंबेडकर यांना अभिवादन
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] भारतरत्न
+  - [SINGLE_WORD] लोकभवन
+  - [SINGLE_WORD] आंबेडकर
+
+FILTERED CANDIDATES:
+  - लोकभवन येथे
+  - शिल्पकार भारतरत्न
+  - भारतीय राज्यघटनेचे
+  - राज्यघटनेचे शिल्पकार
+  - बाबासाहेब आंबेडकर
+  - येथे भारतरत्न
+  - अभिवादन भारतीय
+  - राज्यघटनेचे शिल्पकार भारतरत्न
+  - भारतीय राज्यघटनेचे शिल्पकार
+  - लोकभवन येथे भारतरत्न
+  - अभिवादन भारतीय राज्यघटनेचे
+
+E5 TOP RANKING:
+  0.8378 | राज्यघटनेचे शिल्पकार भारतरत्न
+  0.8347 | लोकभवन येथे भारतरत्न
+  0.8257 | भारतीय राज्यघटनेचे शिल्पकार
+  0.8221 | राज्यघटनेचे शिल्पकार
+  0.8199 | अभिवादन भारतीय राज्यघटनेचे
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_050
+TITLE: 30.08.2026 विकासासोबत पर्यावरण संवर्धनाची सांगड घालणे काळाची गरज: राज्यपाल
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] आहे
+  - [SINGLE_WORD] पर्यावरण
+  - [SINGLE_WORD] त्यांनी
+  - [GRAMMATICAL_END] त्यांनी सांगितले
+  - [SINGLE_WORD] केले
+  - [SINGLE_WORD] सांगितले
+  - [GRAMMATICAL_END] गरज आहे
+  - [SINGLE_WORD] करणे
+  - [GRAMMATICAL_END] आवश्यक आहे
+  - [SINGLE_WORD] भामला
+  - [GRAMMATICAL_END] असल्याचे त्यांनी सांगितले
+
+FILTERED CANDIDATES:
+  - सांगड घालणे काळाची
+  - जिष्णु देव वर्मा
+  - राज्यपाल जिष्णु देव
+
+E5 TOP RANKING:
+  0.8213 | राज्यपाल जिष्णु देव
+  0.8139 | जिष्णु देव वर्मा
+  0.7802 | सांगड घालणे काळाची
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_184
+TITLE: 24.04.2026: कृत्रिम बुद्धिमत्तेला संवेदनशील बनवण्याबाबत चिंतन व्हावे: राज्यपाल जिष्णु देव वर्मा
+
+REMOVED CANDIDATES:
+  - [GRAMMATICAL_END] राज्यपालांनी सांगितले
+  - [SINGLE_WORD] राज्यपालांनी
+
+FILTERED CANDIDATES:
+  - घेण्याची राज्यपालांची
+  - राज्यपालांची सूचना
+  - सूचना आगामी
+  - मशीन लर्निंग
+  - लर्निंग विविध
+  - विविध क्षेत्रात
+  - क्षेत्रात मोठी
+  - संवेदनशील बनवण्याबाबत
+  - घेण्याची राज्यपालांची सूचना
+  - राज्यपालांची सूचना आगामी
+  - मशीन लर्निंग विविध
+  - लर्निंग विविध क्षेत्रात
+  - विविध क्षेत्रात मोठी
+  - संवेदनशील बनवण्याबाबत चिंतन
+  - सूचना आगामी काळात
+  - पुढाकार घेण्याची राज्यपालांची
+  - मोठी भूमिका बजावणार
+
+E5 TOP RANKING:
+  0.8153 | संवेदनशील बनवण्याबाबत चिंतन
+  0.8074 | संवेदनशील बनवण्याबाबत
+  0.8069 | राज्यपालांची सूचना
+  0.8054 | राज्यपालांची सूचना आगामी
+  0.7976 | घेण्याची राज्यपालांची सूचना
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_177
+TITLE: 01.05.2026: ६७ वा महाराष्ट्र राज्य स्थापना दिन: राज्यपालांची राष्ट्रध्वजाला मानवंदना
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] पोलीस
+  - [SINGLE_WORD] बृहन्मुंबई
+  - [SINGLE_WORD] ध्वज
+  - [SINGLE_WORD] महाराष्ट्र
+
+FILTERED CANDIDATES:
+  - राष्ट्रध्वजाला मानवंदना
+  - दिनानिमित्त राज्यपाल
+  - राज्यपाल जिष्णू
+  - राज्यपालांची राष्ट्रध्वजाला
+  - जिष्णू देव
+  - देव वर्मा
+  - दिनानिमित्त राज्यपाल जिष्णू
+  - राज्यपालांची राष्ट्रध्वजाला मानवंदना
+  - राज्यपाल जिष्णू देव
+  - व्या स्थापना दिनानिमित्त
+  - स्थापना दिनानिमित्त राज्यपाल
+  - मानवंदना महाराष्ट्र राज्याच्या
+
+E5 TOP RANKING:
+  0.8347 | राज्यपालांची राष्ट्रध्वजाला मानवंदना
+  0.8307 | राष्ट्रध्वजाला मानवंदना
+  0.8237 | मानवंदना महाराष्ट्र राज्याच्या
+  0.8236 | राज्यपालांची राष्ट्रध्वजाला
+  0.8166 | राज्यपाल जिष्णू देव
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_136
+TITLE: 09.06.2026: नवतंत्रज्ञानाचा जबाबदारीने स्वीकार करताना पत्रकारांनी सत्य पडताळणी आणि संपादकीय जबाबदारी अबाधित राखावी –राज्यपाल
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] पत्रकार
+  - [SINGLE_WORD] केले
+
+FILTERED CANDIDATES:
+  - जिष्णु देव
+  - देव वर्मा
+  - संपादकीय जबाबदारी
+  - सत्य पडताळणी
+  - वर्मा मुंबई
+  - –राज्यपाल जिष्णु
+  - राखावी –राज्यपाल
+  - जबाबदारी अबाधित
+  - जिष्णु देव वर्मा
+  - देव वर्मा मुंबई
+  - –राज्यपाल जिष्णु देव
+  - अबाधित राखावी –राज्यपाल
+  - राखावी –राज्यपाल जिष्णु
+  - संपादकीय जबाबदारी अबाधित
+  - जबाबदारी अबाधित राखावी
+  - नवतंत्रज्ञानाचा जबाबदारीने स्वीकार
+  - जबाबदारीने स्वीकार करताना
+
+E5 TOP RANKING:
+  0.8264 | नवतंत्रज्ञानाचा जबाबदारीने स्वीकार
+  0.8260 | अबाधित राखावी –राज्यपाल
+  0.8225 | –राज्यपाल जिष्णु देव
+  0.8208 | संपादकीय जबाबदारी
+  0.8184 | संपादकीय जबाबदारी अबाधित
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_023
+TITLE: 13.09.2026: राज्यपालांचे चक्रधर स्वामींच्या प्रतिमेला पुष्पांजली वाहून अभिवादन
+
+REMOVED CANDIDATES:
+  - [GRAMMATICAL_END] अभिवादन केले
+  - [SINGLE_WORD] स्वामींच्या
+  - [SINGLE_WORD] प्रतिमेला
+  - [GRAMMATICAL_END] वाहून अभिवादन केले
+
+FILTERED CANDIDATES:
+  - स्वामींच्या प्रतिमेला
+  - प्रतिमेला पुष्पांजली
+  - पुष्पांजली वाहून
+  - चक्रधर स्वामींच्या
+  - वाहून अभिवादन
+  - अभिवादन महानुभाव
+  - येथे चक्रधर
+  - स्वामींच्या प्रतिमेला पुष्पांजली
+  - प्रतिमेला पुष्पांजली वाहून
+  - चक्रधर स्वामींच्या प्रतिमेला
+  - पुष्पांजली वाहून अभिवादन
+  - येथे चक्रधर स्वामींच्या
+  - वाहून अभिवादन महानुभाव
+
+E5 TOP RANKING:
+  0.8341 | चक्रधर स्वामींच्या प्रतिमेला
+  0.8305 | पुष्पांजली वाहून अभिवादन
+  0.8228 | चक्रधर स्वामींच्या
+  0.8205 | स्वामींच्या प्रतिमेला पुष्पांजली
+  0.8202 | येथे चक्रधर स्वामींच्या
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_236
+TITLE: 25.02.2026: औषधी वनस्पतींचे संवर्धन ही लोकचळवळ व्हावी – राष्ट्रपती द्रौपदी मुर्मू
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] आयुष
+  - [SINGLE_WORD] आहे
+  - [SINGLE_WORD] आयुर्वेद
+  - [SINGLE_WORD] मुर्मू
+  - [SINGLE_WORD] राष्ट्रपती
+
+FILTERED CANDIDATES:
+  - द्रौपदी मुर्मू
+  - राष्ट्रपती द्रौपदी
+  - औषधी वनस्पतींचे
+  - मुर्मू बुलडाणा
+  - लोकचळवळ व्हावी
+  - राष्ट्रपतींच्या हस्ते शुभारंभ
+  - राष्ट्रपती द्रौपदी मुर्मू
+  - द्रौपदी मुर्मू बुलडाणा
+  - शुभारंभ औषधी वनस्पतींचे
+  - शेगाव येथे राष्ट्रीय
+
+E5 TOP RANKING:
+  0.8254 | शुभारंभ औषधी वनस्पतींचे
+  0.8227 | राष्ट्रपती द्रौपदी मुर्मू
+  0.8145 | राष्ट्रपती द्रौपदी
+  0.8098 | औषधी वनस्पतींचे
+  0.8082 | राष्ट्रपतींच्या हस्ते शुभारंभ
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_275
+TITLE: 02.01.2026: राज्यपाल आचार्य देवव्रत यांनी साधला विद्यार्थ्यांशी संवाद
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] देवव्रत
+  - [SINGLE_WORD] राज्यपाल
+  - [SINGLE_WORD] मुलांनो
+  - [SINGLE_WORD] व्हा
+  - [SINGLE_WORD] खूप
+
+FILTERED CANDIDATES:
+  - मेहनत करा
+  - शिका… मेहनत
+  - मोठे व्हा
+  - मुलांनो खूप
+  - खूप शिका…
+  - शिका… मेहनत करा
+  - खूप शिका… मेहनत
+  - खूप खूप शिका…
+  - शिकून मोठे व्हा
+
+E5 TOP RANKING:
+  0.8202 | खूप खूप शिका…
+  0.8201 | शिकून मोठे व्हा
+  0.8170 | खूप शिका…
+  0.8098 | खूप शिका… मेहनत
+  0.8097 | शिका… मेहनत करा
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_064
+TITLE: 16.08.2026 राज्यपाल जिष्णु देव वर्मा यांची सीओईपी तंत्रज्ञान विद्यापीठाच्‍या दीक्षांत समारंभाला उपस्थिती
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] आहे
+  - [SINGLE_WORD] संशोधन
+  - [SINGLE_WORD] तंत्रज्ञान
+  - [SINGLE_WORD] संस्था
+  - [SINGLE_WORD] उद्योग
+  - [SINGLE_WORD] म्हणाले
+  - [GRAMMATICAL_END] समारंभाला उपस्थिती अभियंत्यांनी
+
+FILTERED CANDIDATES:
+  - जिष्णु देव
+  - देव वर्मा
+  - सीओईपी तंत्रज्ञान
+  - समारंभाला उपस्थिती
+  - जिष्णु देव वर्मा
+  - कराव्यात- राज्यपाल पुणे
+  - देव वर्मा यांची
+  - राज्यपाल जिष्णु देव
+  - स्थापन कराव्यात- राज्यपाल
+  - विद्यापीठाच्‍या दीक्षांत समारंभाला
+  - दीक्षांत समारंभाला उपस्थिती
+  - वर्मा यांची सीओईपी
+  - यांची सीओईपी तंत्रज्ञान
+
+E5 TOP RANKING:
+  0.8403 | सीओईपी तंत्रज्ञान
+  0.8303 | यांची सीओईपी तंत्रज्ञान
+  0.8215 | वर्मा यांची सीओईपी
+  0.8178 | राज्यपाल जिष्णु देव
+  0.8054 | कराव्यात- राज्यपाल पुणे
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_194
+TITLE: 14.04.2026: राज्यपालांच्या हस्ते अग्निशमन सेवा सप्ताहाचे उदघाटन
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] अग्निशमन
+  - [SINGLE_WORD] अधिकारी
+  - [GRAMMATICAL_END] राज्यपालांनी सांगितले
+  - [SINGLE_WORD] आहे
+  - [SINGLE_WORD] सेवा
+
+FILTERED CANDIDATES:
+  - अग्निशमन अधिकारी
+  - अग्निशमन सेवा
+  - मुंबई अग्निशमन
+  - हस्ते अग्निशमन
+  - राज्यपालांच्या हस्ते
+  - सप्ताहाचे उदघाटन मुंबईतील
+  - जिष्णु देव वर्मा
+  - प्रमुख उपस्थितीत लोकभवन
+  - जवानांना राष्ट्रपती पदके
+  - राज्यपालांच्या हस्ते अग्निशमन
+  - राष्ट्रपती पदके प्रदान
+
+E5 TOP RANKING:
+  0.8299 | राज्यपालांच्या हस्ते अग्निशमन
+  0.8274 | अग्निशमन सेवा
+  0.8216 | अग्निशमन अधिकारी
+  0.8207 | मुंबई अग्निशमन
+  0.8116 | हस्ते अग्निशमन
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_041
+TITLE: 07.09.2026: लोकभवन येथे जन्माष्टमी निमित्त भजन संध्या
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] भजन
+
+FILTERED CANDIDATES:
+  - लोकभवन येथे
+  - न्हाऊन निघाला
+  - येथे जन्माष्टमी
+  - जन्माष्टमी निमित्त
+  - महाराष्ट्र लोकभवनातील
+  - लोकभवनातील दरबार
+  - दरबार हॉल
+  - भक्तिरसात न्हाऊन
+  - निमित्त भजन
+  - लोकभवन येथे जन्माष्टमी
+  - भक्तिरसात न्हाऊन निघाला
+  - येथे जन्माष्टमी निमित्त
+  - महाराष्ट्र लोकभवनातील दरबार
+  - लोकभवनातील दरबार हॉल
+  - जन्माष्टमी निमित्त भजन
+  - संध्या महाराष्ट्र लोकभवनातील
+
+E5 TOP RANKING:
+  0.8457 | जन्माष्टमी निमित्त भजन
+  0.8410 | लोकभवन येथे जन्माष्टमी
+  0.8363 | निमित्त भजन
+  0.8317 | संध्या महाराष्ट्र लोकभवनातील
+  0.8317 | महाराष्ट्र लोकभवनातील
+
+--------------------------------------------------------------------------------
+ID: MahaSamvad_MR_003
+TITLE: श्री संत रविदास महाराज यांच्या स्मारकासाठी राज्य शासन निधी उपलब्ध करून देणार – मुख्यमंत्री देवेंद्र फडणवीस
+
+REMOVED CANDIDATES:
+  - [SINGLE_WORD] चर्मकार
+  - [SINGLE_WORD] आहे
+  - [SINGLE_WORD] गडकरी
+
+FILTERED CANDIDATES:
+  - मंत्री नितीन
+  - नितीन गडकरी
+  - व्या जयंती
+  - संत रविदास
+  - श्री संत
+  - आयोजन नागपूर
+  - जयंती वर्षाचे
+  - व्या जयंती वर्षाचे
+  - जयंती वर्षाचे औचित्य
+  - औचित्य साधून राज्यभरात
+  - मंत्री नितीन गडकरी
+  - श्री संत रविदास
+  - वर्षाचे औचित्य साधून
+  - कार्यक्रमांचे आयोजन नागपूर
+  - महामार्ग मंत्री नितीन
+
+E5 TOP RANKING:
+  0.8146 | श्री संत रविदास
+  0.8132 | संत रविदास
+  0.8129 | मंत्री नितीन गडकरी
+  0.8100 | नितीन गडकरी
+  0.8034 | कार्यक्रमांचे आयोजन नागपूर

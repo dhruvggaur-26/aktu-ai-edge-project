@@ -1,0 +1,198 @@
+{
+  "original": [
+    {
+      "ID": "Gov_001",
+      "expected": "Economy & Finance",
+      "predicted": [
+        {
+          "concept": "Healthcare & Public Health",
+          "score": 0.8002
+        },
+        {
+          "concept": "Housing & Basic Services",
+          "score": 0.7966
+        }
+      ],
+      "top1_correct": false,
+      "top2_correct": false
+    },
+    {
+      "ID": "MYSCHEME_EN_005",
+      "expected": "Social Welfare & Inclusion",
+      "predicted": [
+        {
+          "concept": "Social Welfare & Inclusion",
+          "score": 0.8278
+        },
+        {
+          "concept": "Housing & Basic Services",
+          "score": 0.8151
+        }
+      ],
+      "top1_correct": true,
+      "top2_correct": true
+    },
+    {
+      "ID": "MYSCHEME_EN_007",
+      "expected": "Defence & Security",
+      "predicted": [
+        {
+          "concept": "Defence & Security",
+          "score": 0.8126
+        },
+        {
+          "concept": "Employment & Skill Development",
+          "score": 0.8115
+        }
+      ],
+      "top1_correct": true,
+      "top2_correct": true
+    },
+    {
+      "ID": "MYSCHEME_EN_011",
+      "expected": "Economy & Finance",
+      "predicted": [
+        {
+          "concept": "Housing & Basic Services",
+          "score": 0.8011
+        },
+        {
+          "concept": "Digital Transformation",
+          "score": 0.7979
+        }
+      ],
+      "top1_correct": false,
+      "top2_correct": false
+    },
+    {
+      "ID": "MYSCHEME_EN_020",
+      "expected": "Housing & Basic Services",
+      "predicted": [
+        {
+          "concept": "Housing & Basic Services",
+          "score": 0.8108
+        },
+        {
+          "concept": "Law & Justice",
+          "score": 0.8079
+        }
+      ],
+      "top1_correct": true,
+      "top2_correct": true
+    },
+    {
+      "ID": "MYSCHEME_EN_034",
+      "expected": "Employment & Skill Development",
+      "predicted": [
+        {
+          "concept": "Education",
+          "score": 0.8181
+        },
+        {
+          "concept": "Housing & Basic Services",
+          "score": 0.8154
+        }
+      ],
+      "top1_correct": false,
+      "top2_correct": false
+    }
+  ],
+  "updated": [
+    {
+      "ID": "Gov_001",
+      "expected": "Economy & Finance",
+      "predicted": [
+        {
+          "concept": "Healthcare & Public Health",
+          "score": 0.8002
+        },
+        {
+          "concept": "Housing & Basic Services",
+          "score": 0.7966
+        }
+      ],
+      "top1_correct": false,
+      "top2_correct": false
+    },
+    {
+      "ID": "MYSCHEME_EN_005",
+      "expected": "Social Welfare & Inclusion",
+      "predicted": [
+        {
+          "concept": "Social Welfare & Inclusion",
+          "score": 0.8278
+        },
+        {
+          "concept": "Housing & Basic Services",
+          "score": 0.8151
+        }
+      ],
+      "top1_correct": true,
+      "top2_correct": true
+    },
+    {
+      "ID": "MYSCHEME_EN_007",
+      "expected": "Defence & Security",
+      "predicted": [
+        {
+          "concept": "Defence & Security",
+          "score": 0.8126
+        },
+        {
+          "concept": "Employment & Skill Development",
+          "score": 0.8115
+        }
+      ],
+      "top1_correct": true,
+      "top2_correct": true
+    },
+    {
+      "ID": "MYSCHEME_EN_011",
+      "expected": "Economy & Finance",
+      "predicted": [
+        {
+          "concept": "Housing & Basic Services",
+          "score": 0.8011
+        },
+        {
+          "concept": "Digital Transformation",
+          "score": 0.7979
+        }
+      ],
+      "top1_correct": false,
+      "top2_correct": false
+    },
+    {
+      "ID": "MYSCHEME_EN_020",
+      "expected": "Housing & Basic Services",
+      "predicted": [
+        {
+          "concept": "Housing & Basic Services",
+          "score": 0.8108
+        },
+        {
+          "concept": "Law & Justice",
+          "score": 0.8079
+        }
+      ],
+      "top1_correct": true,
+      "top2_correct": true
+    },
+    {
+      "ID": "MYSCHEME_EN_034",
+      "expected": "Employment & Skill Development",
+      "predicted": [
+        {
+          "concept": "Education",
+          "score": 0.8181
+        },
+        {
+          "concept": "Housing & Basic Services",
+          "score": 0.8154
+        }
+      ],
+      "top1_correct": false,
+      "top2_correct": false
+    }
+  ]
+}

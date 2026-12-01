@@ -1,10 +1,18 @@
-﻿"""Run the SentiEdge AI NLP pipeline over a JSONL dataset."""
+"""Run the SentiEdge AI NLP pipeline over a JSONL dataset."""
 
 import argparse
 import json
 import sys
 import time
 from pathlib import Path
+
+# Ensure project root is on sys.path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent))
+
+if sys.stdout.encoding != "utf-8":
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+if sys.stderr.encoding != "utf-8":
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
 from src.nlp.pipeline import process_record
 

@@ -1,0 +1,9 @@
+{
+  "input_file": "data\\processed\\government_data_nlp.jsonl",
+  "output_file": "data\\processed\\government_data_nlp_final.jsonl",
+  "total_records": 1202,
+  "successful_records": 1202,
+  "errors_count": 0,
+  "failures": [],
+  "elapsed_seconds": 484.63
+}

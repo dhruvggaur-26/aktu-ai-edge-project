@@ -1,0 +1,1416 @@
+KEY PHRASE SEMANTIC AUDIT
+60 records | EN=20 | HI=20 | MR=20
+
+
+================================================================================
+LANGUAGE: EN
+================================================================================
+
+--------------------------------------------------------------------------------
+ID: NewsOnAir_EN_034
+TITLE: Defence Ministry Signs ₹586 Crore Contract for APUs for T-72 and T-90 Tanks
+
+TEXT:
+The Defence Ministry today signed a contract with Accurate Industrial Controls Private Limited in New Delhi to procure Auxiliary Power Units (APUs) for T-72 and T-90 Tanks at a cost of 586 crore rupees. The contract was signed in presence of Defence Secretary Rajesh Kumar Singh. The Ministry said that the APU is an alternate source for generation of electric power for fire control system, firing circuit, gun stabilisation system and other ancillaries of the tank. The induction of indigenously de
+
+FINAL CANDIDATES:
+01. Auxiliary Power Units
+02. Accurate Industrial Controls
+03. Industrial Controls Private
+04. Controls Private Limited
+05. procure Auxiliary Power
+06. Defence Ministry today
+07. Limited in New
+08. New Delhi
+09. crore rupees
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  Auxiliary Power Units -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: MYSCHEME_EN_058
+TITLE: Awarding Laptops To Meritorious Students Of Meghalaya
+
+TEXT:
+Brief Description: The aims to award laptops to meritorious students of Board Examination. Through this scheme, laptops are provided to eligible students who meet the published merit criteria. Detailed Description: The scheme "Awarding of Laptops to Meritorious Students of Meghalaya " has been implemented by the Directorate of Information Technology & Communications, Government of Meghalaya aims to award laptops to meritorious students who passed the Board Examination of MBOSE SSLC, MBOSE HSSLC,
+
+FINAL CANDIDATES:
+01. School Board Examinations
+02. Annual Board Examinations
+03. Annual School Board
+04. XII Annual Board
+05. meritorious students
+06. Board Examination
+07. applicant must
+08. Class XII
+09. applicant should
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  School Board Examinations -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: MYSCHEME_EN_013
+TITLE: Post Graduate Indira Gandhi Scholarship For Single Girl Child
+
+TEXT:
+Brief Description: A scholarship scheme by the University Grants Commission for Girl students who are admitted in the first year of PG courses in any designated university or a postgraduate college, and happen to be the only girl child in the family. The amount of fellowship is ₹ 36,200/- per annum. Detailed Description: A scholarship scheme by the University Grants Commission for Girl students who are admitted in the first year of PG courses in any designated university or a postgraduate colleg
+
+FINAL CANDIDATES:
+01. University Grants Commission
+02. only girl child
+03. any designated university
+04. Girl students
+05. Brief Description
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  University Grants Commission -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: NewsOnAir_EN_086
+TITLE: Union Minister Jitendra Singh addresses FICCI conference on digitalisation, AI and automation in mining
+
+TEXT:
+Science and Technology Minister Dr Jitendra Singh has said that digital technologies can provide greater visibility, prediction, coordination and operational efficiency. The Minister said this while addressing the third edition of FICCI Conference on Digitalisation, AI Automation and Technology Integration in Mining and Metals, Enhancing Competitiveness of the Sector in New Delhi today. Dr Singh added that process technologies can fundamentally transform the physical production systems through w
+
+FINAL CANDIDATES:
+01. provide greater visibility
+02. Singh has said
+03. technologies can provide
+04. New Delhi today
+05. coordination and operational
+06. Jitendra Singh
+07. operational efficiency
+08. Technology Minister
+09. Technology Integration
+10. Minister said
+11. FICCI Conference
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  provide greater visibility -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: PIB_EN_041
+TITLE: Vice President to visit Chhattisgarh on September 2
+
+TEXT:
+Vice President of India, Shri C. P. Radhakrishnan, will visit Raipur, Chhattisgarh, on September 2, 2026. During his visit, the Vice President will attend the 3rd Convocation of AIIMS Raipur. ***** PR/ASM/VMJ Vice President of India, Shri C. P. Radhakrishnan, will visit Raipur, Chhattisgarh, on September 2, 2026. During his visit, the Vice President will attend the 3rd Convocation of AIIMS Raipur. ***** PR/ASM/VMJ
+
+FINAL CANDIDATES:
+01. VMJ Vice President
+02. Convocation of AIIMS
+03. President of India
+04. AIIMS Raipur
+05. visit Raipur
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  VMJ Vice President -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: PIB_EN_026
+TITLE: Vice-President Shri C. P. Radhakrishnan visits Donyi-Polo Mission School for Specially Abled Children in Itanagar
+
+TEXT:
+Vice-President Shri C. P. Radhakrishnan today visited the Donyi-Polo Mission School for the Hearing, Visually and Intellectually Impaired at Chimpu, Itanagar, and interacted with students, teachers and staff. He visited various activity areas of the institution and addressed the students. Vice-President Shri C. P. Radhakrishnan visited the Donyi-Polo Mission School for the Hearing, Visually and Intellectually Impaired at Chimpu, Itanagar today, and interacted with students, teachers and staff. S
+
+FINAL CANDIDATES:
+01. Chief Minister Shri
+02. Minister Shri Pema
+03. Donyi-Polo Mission School
+04. Shri Pema Khandu
+05. Minister Shri Chowna
+06. Arunachal Pradesh
+07. Radhakrishnan said
+08. Vice-President Shri
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  Chief Minister Shri -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: PIB_EN_015
+TITLE: Vice-President calls for modernising tea industry, strengthening research and building Indian tea brands for global markets
+
+TEXT:
+Vice-President of India, Shri C. P. Radhakrishnan, today inaugurated the Centenary Conference of the UPASI (United Planters’ Association of Southern India) Tea Research Foundation at Coonoor, The Nilgiris, and called for greater research, modernisation, branding and value addition to make Indian tea more competitive in global markets. Vice-President Thiru C. P. Radhakrishnan graced the Centenary Conference of the UPASI (United Planters’ Association of Southern India) Tea Research Foundation at C
+
+FINAL CANDIDATES:
+01. Tea Research Foundation
+02. market Indian tea
+03. United Planters’ Association
+04. Radhakrishnan said India
+05. Southern India
+06. Centenary Conference
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  Tea Research Foundation -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: MYSCHEME_EN_072
+TITLE: Merit Cum Means Linked Financial Assistance Scheme
+
+TEXT:
+Brief Description: It is the policy of the Government of National Capital Territory of Delhi that students get access to high quality higher education provided by Delhi State Universities irrespective of their caste, creed, economic background, or gender. Detailed Description: Detailed Delhi Government wants to enhance access to high-quality higher education for meritorious economically disadvantaged sections of society. Many meritorious students from this section find it hard to bear the full t
+
+FINAL CANDIDATES:
+01. National Capital Territory
+02. Delhi Higher Education
+03. National Food Security
+04. Food Security Scheme
+05. Detailed Delhi Government
+06. Delhi State Universities
+07. Delhi State Public
+08. meritorious students
+09. tuition fee
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  National Capital Territory -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: NewsOnAir_EN_084
+TITLE: Month-long Seva Sankalp Abhiyaan begins marking PM Modi’s 25 yrs in public service
+
+TEXT:
+BJP’s month-long nationwide Seva Sankalp Abhiyaan has begun from today to mark the completion of 25 years of Prime Minister Narendra Modi’s public life and service. As part of the Seva Sankalp Abhiyaan which will continue till 17th of next month, the first day of the campaign is being observed as Seva Diwas, under which blood donation camps have been organised across the country. Party President Nitin Nabin inaugurated blood donation camp at the Party Headquarters in New Delhi. Mr Nabin along wi
+
+FINAL CANDIDATES:
+01. Seva Sankalp Abhiyaan
+02. nationwide Seva Sankalp
+03. Prime Minister Narendra
+04. month-long nationwide Seva
+05. Minister Narendra Modi
+06. Prime Minister Modi
+07. Seva Diwas
+08. blood donation
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  Seva Sankalp Abhiyaan -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: MYSCHEME_EN_053
+TITLE: Passenger Auto Rickshaw Loan Scheme (DAADC)
+
+TEXT:
+Brief Description: The "Passenger Auto Rickshaw Loan Scheme" introduced by the Social Justice and Empowerment Department offers financial assistance in the form of loans to Scheduled Caste individuals from Antyodaya families to purchase passenger auto rickshaws and enhance their livelihood opportunities. Detailed Description: The "Passenger Auto Rickshaw Loan Scheme" introduced by the Social Justice and Empowerment Department, Gujarat, aims to provide financial assistance in the form of loans to
+
+FINAL CANDIDATES:
+01. Passenger Auto Rickshaw
+02. passenger auto rickshaws
+03. Auto Rickshaw Loan
+04. purchase passenger auto
+05. Rickshaw Loan Scheme
+06. Scheduled Caste individuals
+07. Empowerment Department offers
+08. Social Justice
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  Passenger Auto Rickshaw -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: NewsOnAir_EN_053
+TITLE: SEMICON India 2026 concludes successfully at Yashobhoomi in New Delhi
+
+TEXT:
+SEMICON India 2026, the fifth edition of India’s flagship semiconductor conference, concluded successfully at Yashobhoomi in New Delhi yesterday. The three-day conference under the theme “Silicon to Systems: Building the Ecosystem” featured over 600 exhibitors. These included around 300 international participants, representatives from 52 countries, and over 150 speakers. Six Country Pavilions representing Japan, South Korea, Malaysia, the Netherlands, Singapore and Sweden, along with 12 State Pa
+
+FINAL CANDIDATES:
+01. New Delhi yesterday
+02. Yashobhoomi in New
+03. successfully at Yashobhoomi
+04. flagship semiconductor conference
+05. Silicon to Systems
+06. concluded successfully
+07. fifth edition
+08. SEMICON India
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  New Delhi yesterday -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: PMIndia_EN_086
+TITLE: PM meets with the President of Iran on the sidelines of BRICS Summit
+
+TEXT:
+Prime Minister Shri Narendra Modi today met with the President of the Islamic Republic of Iran, H.E. Dr. Masoud Pezeshkian, on the sidelines of the BRICS Summit in New Delhi. This was the second meeting between the two leaders in under two weeks. They had met earlier on the sidelines of the SCO Summit in Bishkek on 31 August. The two leaders discussed various aspects of the bilateral relationship. Prime Minister thanked Iran for its regular, high-level participation in BRICS-related meetings des
+
+FINAL CANDIDATES:
+01. Shri Narendra Modi
+02. Narendra Modi today
+03. Minister Shri Narendra
+04. Modi today met
+05. Prime Minister Shri
+06. Summit in New
+07. New Delhi
+08. Islamic Republic
+09. Masoud Pezeshkian
+10. two leaders
+11. BRICS Summit
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  Shri Narendra Modi -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: MYSCHEME_EN_045
+TITLE: Stipends to Students of Economically Backward Class for Technical and Vocational Courses after SSC
+
+TEXT:
+Brief Description: The scheme “Stipends to Students of Economically Backward Class for Technical and Vocational Courses after SSC” by the Social Justice and Empowerment Department, Government of Gujarat, supports education for backward class students by providing a monthly stipend for one year. Detailed Description: The scheme “Stipends to Students of Economically Backward Class for Technical and Vocational Courses after SSC” by the Social Justice and Empowerment Department, Government of Gujara
+
+FINAL CANDIDATES:
+01. Economically Backward Class
+02. Courses after SSC
+03. Vocational Courses after
+04. backward class students
+05. Technical and Vocational
+06. Justice and Empowerment
+07. education after SSC
+08. vocational education after
+09. Social Justice
+10. Empowerment Department
+11. Brief Description
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  Economically Backward Class -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: NewsOnAir_EN_009
+TITLE: Union Minister H.D Kumaraswamy Calls for Stronger India-EU Cooperation in Clean Energy, E-Mobility and Industrial Decarbonisation
+
+TEXT:
+Union Minister of Heavy Industries H.D. Kumaraswamy today said that India and the European Union can combine their strengths to accelerate the clean energy transition and advance sustainable transport through innovative e-mobility solutions. The Minister held discussions with a delegation of the Committee on Industry, Research and Energy (ITRE) of the European Parliament in New Delhi. The discussions were focused on strengthening India-EU cooperation in industrial development, clean energy, elec
+
+FINAL CANDIDATES:
+01. Union can combine
+02. Minister of Heavy
+03. Minister highlighted India
+04. Heavy Industries
+05. European Union
+06. Union Minister
+07. European Parliament
+08. clean energy
+09. energy transition
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  Union can combine -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: PMIndia_EN_023
+TITLE: Under 20th Rozgar Mela, PM to distribute more than 51,000 appointment letters to the newly appointed youth in Government on 19 September
+
+TEXT:
+Prime Minister Shri Narendra Modi will distribute more than 51,000 appointment letters to newly appointed youth in various Government Organisations at the 20th Rozgar Mela on 19 September 2026 at 12:30 PM via video conferencing. He will also address the newly selected candidates on the occasion. This Rozgar Mela will be held at 45 locations across the country. The newly recruited candidates will be joining various Ministries and Departments of the Government of India including Department of Reve
+
+FINAL CANDIDATES:
+01. Minister Shri Narendra
+02. Shri Narendra Modi
+03. Prime Minister Shri
+04. Modi will distribute
+05. distribute more than
+06. via video conferencing
+07. Rozgar Mela
+08. Government Organisations
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  Minister Shri Narendra -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: MYSCHEME_EN_017
+TITLE: Coffee Development Programme in North Eastern Region: Expansion of Coffee
+
+TEXT:
+Brief Description: The scheme "Coffee Development Programme in North Eastern Region: Expansion of Coffee" by the Coffee Board, Department of Commerce, Ministry of Commerce and Industry, aims to facilitate afforestation in the Jhum lands and help settle the tribals on a permanent footing. Detailed Description: The scheme "Coffee Development Programme in North Eastern Region: Expansion of Coffee" is a Sub-Component of the Scheme "Integrated Coffee Development Project During the Medium Term Framewo
+
+FINAL CANDIDATES:
+01. Coffee Development Programme
+02. North Eastern Region
+03. Integrated Coffee Development
+04. Coffee Development Project
+05. Department of Commerce
+06. Ministry of Commerce
+07. Coffee Board
+08. Development Support
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  Coffee Development Programme -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: MYSCHEME_EN_016
+TITLE: Scheme For Grant Of Rewards To The Children Of Salt Labourers
+
+TEXT:
+Brief Description: The scheme “Scheme for Grant of Rewards to the Children of Salt Labourers” was launched by Department for Promotion of Industry and Internal Trade (DPIIT), Ministry of Commerce and Industry in the year 1985. Detailed Description: The scheme “Scheme for Grant of Rewards to the Children of Salt Labourers” was launched by Department for Promotion of Industry and Internal Trade (DPIIT), Ministry of Commerce and Industry in the year 1985. Initially, the scheme known as “Scheme for 
+
+FINAL CANDIDATES:
+01. Regional Officer shall
+02. Ministry of Commerce
+03. Department for Promotion
+04. Salt Commissioner
+05. salt worker
+06. Internal Trade
+07. Salt Factory
+08. salt workers
+09. Salt Labourers
+10. Salt Industry
+11. rewards shall
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  Regional Officer shall -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: MYSCHEME_EN_048
+TITLE: Tuition Sahay Yojana (Unreserved Category)
+
+TEXT:
+Brief Description: The scheme "Tution Sahay Yojana (Unreserved Category)" by the Department of Social Justice and Empowerment, Gujarat, aims to provide financial assistance of ₹15,000/- annually to unreserved category students in the science stream of Class 11th and 12th. Detailed Description: The scheme "Tution Sahay Yojana (Unreserved Category)" by the Department of Social Justice and Empowerment, Government of Gujarat aims to support meritorious students from the unreserved category pursuing 
+
+FINAL CANDIDATES:
+01. Tution Sahay Yojana
+02. Justice and Empowerment
+03. Tuition Sahay Yojana
+04. Gujarat Unreserved Educational
+05. unreserved category students
+06. Department of Social
+07. Social Justice
+08. Brief Description
+09. applicant must
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  Tution Sahay Yojana -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: PIB_EN_012
+TITLE: PRESIDENT OF INDIA’S GREETINGS ON THE EVE OF TEACHERS’ DAY
+
+TEXT:
+The President of India, Smt. Droupadi Murmu has greeted teachers across the country on the eve of Teachers’ Day. In a message, the President has said, “On the occasion of Teachers’ Day, I extend my heartfelt greetings to all our teachers across the country. Teachers’ Day is observed to mark the birth anniversary of the former President of India, Dr. Sarvepalli Radhakrishnan who was a great author and philosopher. He was also an extraordinary teacher. On this occasion, I pay my humble tributes to
+
+FINAL CANDIDATES:
+01. President of India
+02. Teachers’ Day
+03. teachers across
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  President of India -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: PIB_EN_020
+TITLE: Vice-President Shri C. P. Radhakrishnan participates in Hyderabad Liberation Day celebrations in Telangana
+
+TEXT:
+Vice-President of India, Shri C. P. Radhakrishnan, today participated as the Chief Guest at the 79th Hyderabad Liberation Day celebrations held at Parade Ground, Secunderabad, Telangana. Vice-President Shri C. P. Radhakrishnan participated as Chief Guest at the 79th Hyderabad Liberation Day celebrations at Parade Ground, Secunderabad, Telangana today. He described Hyderabad Liberation as a decisive chapter in the history of independent Bharat and paid homage to the countless patriots who display
+
+FINAL CANDIDATES:
+01. Hyderabad Liberation Day
+02. Liberation Day celebrations
+03. Parade Ground
+04. Vice-President Shri
+05. Sardar Patel
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  Hyderabad Liberation Day -> USEFUL
+
+================================================================================
+LANGUAGE: HI
+================================================================================
+
+--------------------------------------------------------------------------------
+ID: NewsOnAir_HI_004
+TITLE: जल शक्ति मंत्री सी आर पाटिल ने स्वच्छ सेवा आकलन का किया शुभारंभ
+
+TEXT:
+जल शक्ति मंत्री सी आर पाटिल ने राज्यों और केंद्र शासित प्रदेशों के साथ वर्चुअल बैठक के दौरान स्वच्छ सेवा आकलन (एसएसए) का शुभारंभ किया। मंत्रालय ने कहा कि एसएसए ग्राम पंचायत स्तर का वार्षिक डिजिटल स्व-मूल्यांकन ढांचा है, जिसे ग्रामीण क्षेत्रों में स्वच्छता सेवा वितरण के आकलन और निगरानी के लिए विकसित किया गया है। इसे स्वच्छ भारत मिशन – ग्रामीण के दूसरे चरण के अंतर्गत पेयजल और स्वच्छता विभाग ने विकसित किया है। मंत्रालय ने कहा कि बहु-स्तरीय मूल्यांकन ढांचे में जमीनी स्तर पर स्वच्छता सेवा वितरण को मज
+
+FINAL CANDIDATES:
+01. स्वच्छता सेवा वितरण
+02. स्वच्छ सेवा आकलन
+03. इससे ग्राम पंचायतों
+04. केंद्र शासित प्रदेशों
+05. विकसित किया गया
+06. केंद्र शासित प्रदेश
+07. ग्राम सभाओं
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  स्वच्छता सेवा वितरण -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: NewsOnAir_HI_054
+TITLE: राम जेठमलानी स्मृति व्याख्यान में बोले सीजेआई सूर्यकांत, न्यायपालिका में निरंतर सुधार और अधिक पारदर्शिता की जरुरत
+
+TEXT:
+भारत के मुख्य न्यायाधीश (सीजेआई) सूर्यकांत ने न्यायाधीशों के विरुद्ध शिकायतों के निवारण हेतु सर्वोच्च न्यायालय और उच्च न्यायालयों द्वारा विकसित तंत्र को सुदृढ़, सक्रिय और समयबद्ध बताया है। उन्होंने न्यायपालिका में निरंतर सुधार और अधिक पारदर्शिता की आवश्यकता पर बल दिया। नई दिल्ली में कल आयोजित राम जेठमलानी स्मृति व्याख्यान के छठे संस्करण, जिसका विषय था “न्याय का क्रियान्वयन: पारदर्शिता और जनविश्वास कानूनी व्यवस्था के स्तंभ”, में मुख्य भाषण देते हुए मुख्य न्यायाधीश ने कहा कि सुधार एक मानक प्रक्रिय
+
+FINAL CANDIDATES:
+01. हेतु सर्वोच्च न्यायालय
+02. मुख्य न्यायाधीश
+03. आगे कहा
+04. इसे जांच-पड़ताल
+05. छठे संस्करण
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  हेतु सर्वोच्च न्यायालय -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: 2305582
+TITLE: ​मोदी सरकार का किसान कल्याण संकल्प: श्री शिवराज सिंह चौहान द्वारा 5 राज्यों को कृषि विकास के लिए 1,183 करोड़ रु. से अधिक की दूसरी 'मदर सैंक्शन' जारी
+
+TEXT:
+प्रधानमंत्री श्री नरेंद्र मोदी के 'आत्मनिर्भर और समृद्ध किसान' के विजन को धरातल पर तेजी से उतारते हुए केंद्रीय कृषि एवं किसान कल्याण और ग्रामीण विकास मंत्री श्री शिवराज सिंह चौहान ने आज पांच राज्यों- उत्तराखंड, आंध्र प्रदेश, ओडिशा, तमिलनाडु और त्रिपुरा के कृषि मंत्रियों और वरिष्ठ अधिकारियों के साथ एक उच्चस्तरीय समीक्षा बैठक की। बैठक के दौरान केंद्रीय मंत्री श्री शिवराज सिंह ने किसानों की आय बढ़ाने, खेती की लागत घटाने और कृषि में आधुनिक तकनीकों के विस्तार के लिए 'प्रधानमंत्री राष्ट्रीय कृषि विकास
+
+FINAL CANDIDATES:
+01. एवं किसान कल्याण
+02. कृषि एवं किसान
+03. मंत्री श्री शिवराज
+04. द्वितीय मदर सैंक्शन
+05. श्री शिवराज सिंह
+06. केंद्रीय मंत्री श्री
+07. किसान कल्याण मंत्री
+08. किसान कल्याण विभाग
+09. करोड़ रुपए
+10. आंध्र प्रदेश
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  एवं किसान कल्याण -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: NewsOnAir_HI_033
+TITLE: सर्वोच्च न्यायालय ने स्कूल शिक्षा सचिव से अवमानना याचिका पर चार सप्ताह में मांगा जवाब
+
+TEXT:
+सर्वोच्च न्यायालय ने आज एक अवमानना याचिका पर शिक्षा मंत्रालय के स्कूल शिक्षा सचिव से जवाब मांगा। याचिका में कहा गया है कि स्कूल शिक्षा सचिव ने 14 वर्ष से कम आयु के बच्चों को शिक्षा या धार्मिक शिक्षा प्रदान करने वाले सभी संस्थानों को विनियमित करने के निर्देश देने वाली याचिका पर विचार करने के न्यायालय के आदेश का पालन नहीं किया। शीर्ष न्यायालय ने चार सप्ताह के भीतर जवाब दाखिल करने को कहा है। याचिका में 14 वर्ष तक के बच्चों को धर्मनिरपेक्ष शिक्षा प्रदान करने वाले सभी संस्थानों को पंजीकृत, मान्यता प्
+
+FINAL CANDIDATES:
+01. वाले सभी संस्थानों
+02. स्कूल शिक्षा सचिव
+03. निर्देश देने वाली
+04. धार्मिक शिक्षा प्रदान
+05. धर्मनिरपेक्ष शिक्षा प्रदान
+06. देने वाली याचिका
+07. पालन नहीं किया
+08. उचित कदम उठाने
+09. मान्यता प्राप्त
+10. सर्वोच्च न्यायालय
+11. अवमानना याचिका
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  वाले सभी संस्थानों -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: 2306119
+TITLE: सीवर सफाई कर्मी से स्वच्छता उद्यमी तक: नमस्ते-सुय (NAMASTE-SUY) योजना ने कैसे किया कैलाश चंद्र का सशक्तिकरण
+
+TEXT:
+सामाजिक और आर्थिक रूप से वंचित पृष्ठभूमि से आने वाले सफाई कर्मचारियों के लिए सीमित शिक्षा, अनियमित आय और अत्यधिक शारीरिक श्रम पर निर्भरता के कारण वित्तीय सुरक्षा हासिल करना कठिन हो सकता है। मैकेनाइज्ड स्वच्छता सेवाओं के लिए समय पर मिलने वाला सहयोग अधिक सुरक्षित कार्य, स्व-रोजगार और गरिमापूर्ण जीवन का मार्ग प्रशस्त कर सकता है। नमस्ते योजना के तहत्र ' स्वच्छता उद्यमी योजना ' (SUY) के प्रभाव को दर्शाते हुए, राजस्थान के झुंझुनूं जिले के अनुसूचित जाति-वाल्मीकि समुदाय के 63 वर्षीय सफाई कर्मचारी कैलाश 
+
+FINAL CANDIDATES:
+01. अत्यधिक शारीरिक श्रम
+02. शारीरिक श्रम वाले
+03. स्वच्छता उद्यमी योजना
+04. श्रम वाले सीवर
+05. वाले सीवर सफाई
+06. स्वच्छता सेवाएं प्रदान
+07. मैकेनाइज्ड स्वच्छता सेवाओं
+08. सीवर सफाई कर्मी
+09. चंद्र अत्यधिक शारीरिक
+10. वित्तीय सहायता स्वच्छता
+11. कैलाश चंद्र
+12. सहायता प्राप्त
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  अत्यधिक शारीरिक श्रम -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: DDNews_HI_012
+TITLE: केंद्र सरकार का पराली जलाने वाले खेतों को ‘खतरनाक श्रेणी’ में रखने का प्रस्ताव
+
+TEXT:
+पर्यावरण मंत्रालय ने दिल्ली सहित पंजाब, हरियाणा, राजस्थान और उत्तर प्रदेश जैसे राज्यों में पराली जलाने की घटनाओं पर रोक के लिए नए नियमों का प्रस्ताव दिया है। प्रस्तावित नियमों के तहत, जिस खेत में पराली जलाने की घटना होगी, उसे घटना की तारीख से 15 महीने के लिए खतरनाक श्रेणी (रेड कैटेगरी) में रखा जाएगा। हालांकि, इस श्रेणी में रखे जाने के बाद क्या कानूनी/व्यावहारिक परिणाम होंगे, यह अभी स्पष्ट नहीं किया गया है। बुधवार को जारी मसौदा नियमों के अनुसार, ‘‘ यदि संबंधित भूमि पर पराली जलाने की कोई अगली घटना
+
+FINAL CANDIDATES:
+01. जारी मसौदा नियमों
+02. नहीं किया गया
+03. खतरनाक श्रेणी अगले
+04. तहत लगाया गया
+05. पराली जलाने
+06. पांच एकड़
+07. पर्यावरण मुआवजे
+08. प्रस्तावित नियमों
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  जारी मसौदा नियमों -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: NewsOnAir_HI_078
+TITLE: गुजरात ने कच्छ में 27 हजार हेक्टेयर में मैंग्रोव पौधे लगाकर हासिल की महत्वपूर्ण उपलब्धि: पर्यावरण मंत्री
+
+TEXT:
+पर्यावरण, वन और जलवायु परिवर्तन मंत्री भूपेंद्र यादव ने कहा कि गुजरात ने ‘मिष्टी’ योजना के अंतर्गत कच्छ में 27 हजार हेक्टेयर में मैंग्रोव पौधे लगाकर महत्वपूर्ण उपलब्धि हासिल की है। पर्यावरण मंत्री ने जाखौ स्थित वैज्ञानिक नर्सरी का भी दौरा किया। श्री यादव ने संवाददाताओं को गुजरात में तटीय जैव विविधता के संरक्षण और लुप्तप्राय वन्यजीवों की रक्षा के लिए किए गए प्रमुख प्रयासों की जानकारी दी। इस अवसर पर वन्यजीव संरक्षण और चीता परियोजना के अंतर्गत, वन विभाग के लिए 33 निगरानी और बचाव वाहनों को झंडी दिखा
+
+FINAL CANDIDATES:
+01. मंत्री भूपेंद्र यादव
+02. जलवायु परिवर्तन मंत्री
+03. परिवर्तन मंत्री भूपेंद्र
+04. लगाकर महत्वपूर्ण उपलब्धि
+05. महत्वपूर्ण उपलब्धि हासिल
+06. जाखौ स्थित वैज्ञानिक
+07. हजार हेक्टेयर
+08. केंद्रीय मंत्री
+09. इसके अतिरिक्त
+10. अंतर्गत कच्छ
+11. अंतर्गत ‘सायरा
+12. श्री यादव
+13. वन्यजीव संरक्षण
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  मंत्री भूपेंद्र यादव -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: DDNews_HI_005
+TITLE: भारत में जन्मी चीता केजीपी 12 ने चार नए शावकों को जन्म दिया, देश में चीतों की संख्या बढ़कर 56 हुई
+
+TEXT:
+प्रोजेक्ट चीता के चार साल पूरे होने के मौके पर श्योपुर जिले के कूनो नेशनल पार्क से बड़ी खुशखबरी सामने आई है। भारत में जन्मी मादा चीता केजीपी 12 ने चार नए शावकों को जन्म दिया है। नए शावकों के जन्म के साथ ही देश में चीतों की संख्या बढ़कर 56 हो गई है। नए मेहमानों के आने से कूनो में एक बार फिर चीता कुनबे के विस्तार की उम्मीद मजबूत हुई है। केंद्रीय पर्यावरण मंत्री भूपेंद्र यादव ने सोशल मीडिया प्लेटफॉर्म ‘एक्स’ पर इसकी जानकारी साझा करते हुए प्रोजेक्ट चीता और कूनो नेशनल पार्क की पूरी टीम को बधाई और शुभ
+
+FINAL CANDIDATES:
+01. मीडिया प्लेटफॉर्म ‘एक्स
+02. सोशल मीडिया प्लेटफॉर्म
+03. कूनो नेशनल पार्क
+04. मंत्री भूपेंद्र यादव
+05. मादा चीता केजीपी
+06. जन्मी मादा चीता
+07. चार साल पूरे
+08. प्रोजेक्ट चीता
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  मीडिया प्लेटफॉर्म ‘एक्स -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: NewsOnAir_HI_025
+TITLE: विदेश मंत्रालय: चीन के साथ मुख्‍य चिंताओं को दूर करने में आपसी सम्मान और संवेदनशीलता मार्गदर्शक सिद्धांत होना चाहिए
+
+TEXT:
+विदेश मंत्रालय ने कहा है कि नई दिल्‍ली में 18वें ब्रिक्‍स शिखर सम्‍मेलन से इतर प्रधानमंत्री नरेन्‍द्र मोदी और चीन के राष्‍ट्रपति षी चिंनफिंग की बैठक के दौरान कई मुद्दों पर चर्चा हुई। विदेश मंत्रालय के प्रवक्‍ता रणधीर जायसवाल ने आज शाम नई दिल्‍ली में संवाददाताओं को बताया कि बैठक में प्रधानमंत्री ने चीन के राष्‍ट्रपति को भारत की चिंताओं से अवगत कराया। उन्‍होंने कहा कि दोनों देशों को एक-दूसरे की मुख्‍य चिंताओं पर संवेदनशीलता दिखानी चाहिए। श्री जायसवाल ने कहा कि इस तरह की चिंताओं को आपसी सम्‍मान, हि
+
+FINAL CANDIDATES:
+01. श्री जायसवाल
+02. उन्‍होंने कहा
+03. सऊदी अरब
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  श्री जायसवाल -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: PMIndia_HI_060
+TITLE: प्रधानमंत्री ने प्रकृति के साथ सामंजस्य, शांति और सभी के कल्याण की प्रार्थना करते हुए संस्कृत सुभाषितम् साझा किया
+
+TEXT:
+प्रधानमंत्री श्री नरेन्द्र मोदी ने प्रकृति के साथ सामंजस्य, शांति और सभी के कल्याण की प्रार्थना करते हुए एक संस्कृत सुभाषितम् साझा किया है। प्रधानमंत्री ने एक्‍स पर लिखा: “शं नो वातः पवतां शं नस्तपतु सूर्यः। शं नः कनिक्रदद् देवः पर्जन्योऽभिवर्षतु॥” हमारे लिए वायु शांतिपूर्ण, सुखदायक और पवित्र करने वाली हो। सूर्य की किरणें हमारे कल्याण और आशीर्वाद का स्रोत बनकर हम पर चमकें। उनकी गर्माहट और प्रकाश हमें सुख और आनंद प्रदान करें और दिव्य वरुणदेव, पर्जन्य, हम पर जीवनदायी जल की वर्षा करें। शं नो वातः प
+
+FINAL CANDIDATES:
+01. कनिक्रदद् देवः पर्जन्योऽभिवर्षतु
+02. श्री नरेन्द्र मोदी
+03. प्रार्थना करते हुए
+04. संस्कृत सुभाषितम् साझा
+05. सुभाषितम् साझा किया
+06. प्रकाश हमें सुख
+07. Narendra Modi
+08. वातः पवतां
+09. नस्तपतु सूर्यः
+10. साथ सामंजस्य
+11. वायु शांतिपूर्ण
+12. दिव्य वरुणदेव
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  कनिक्रदद् देवः पर्जन्योऽभिवर्षतु -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: 2308020
+TITLE: मुंबई में ग्लोबल फिनटेक फेस्ट (जीएफएफ) 2026 के उद्घाटन के दौरान प्रधानमंत्री के संबोधन का मूल पाठ
+
+TEXT:
+आरबीआई के गर्वनर श्री संजय मल्होत्रा जी, ग्लोबल फिनटेक फेस्ट के चेयरमैन क्रिस गोपाल कृष्णन जी, फिनटेक वर्ल्ड के सभी innovators, leaders and investors, देवियों और सज्जनों। Global Fintech Fest में देश विदेश से आए सभी Guests और Delegates का मैं अभिनंदन करता हूं। मुझे खुशी है कि आज यहां एक और हैट्रिक लगी है। एक हैट्रिक तो 2024 में तीसरी बार सरकार बनने से लगी थी, और एक हैट्रिक आप सभी के बीच आने से जुड़ी है। Global Fintech Fest में लगातार ये मेरा Third year है। ये हैट्रिक बताती है कि विकसित भारत के लि
+
+FINAL CANDIDATES:
+01. Global Fintech Fest
+02. Seven point eight
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  Global Fintech Fest -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: PMIndia_HI_075
+TITLE: प्रधानमंत्री ने 9/11 हमलों के पीड़ितों को याद किया, आतंकवाद से निपटने के अटूट संकल्प को दोहराया
+
+TEXT:
+प्रधानमंत्री श्री नरेन्द्र मोदी ने 9/11 के दर्दनाक हमलों की 25वीं बरसी पर पीड़ितों को याद करते हुए उन्हें श्रद्धांजलि अर्पित की है और उन परिवारों के साथ एकजुटता व्यक्त की है जिनकी जिंदगी इन भयानक हमलों से हमेशा के लिए बदल गई। श्री मोदी ने कहा कि आतंकवाद ने दुनिया भर में अनगिनत जिंदगियों को छीना है। उन्होंने इस बात पर भी जोर दिया कि सीमा पार आतंकवाद का शिकार होने के कारण, भारत पिछले कई दशकों से आतंकवाद के खिलाफ लड़ाई में सबसे आगे रहा है। उन्होंने आगे कहा कि भले ही आतंकवाद का खतरा लगातार बदल रहा ह
+
+FINAL CANDIDATES:
+01. साथ एकजुटता व्यक्त
+02. लगातार बदल रहा
+03. सबसे आगे रहा
+04. खतरा लगातार बदल
+05. सीमा पार आतंकवाद
+06. मेमोरियल एंड म्यूजियम
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  साथ एकजुटता व्यक्त -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: NewsOnAir_HI_047
+TITLE: प्रधानमंत्री मोदी ने देशवासियों को संवत्सरी की शुभकामनाएं दीं
+
+TEXT:
+प्रधानमंत्री नरेन्‍द्र मोदी ने आज संवत्सरी के अवसर पर जनता को शुभकामनाएं दीं। सोशल मीडिया पोस्ट में प्रधानमंत्री ने कहा कि संवत्सरी हमें याद दिलाती है कि क्षमा और करुणा हर रिश्ते को मजबूत बनाते हैं। उन्होंने आशा व्यक्त की कि इस पवित्र अवसर पर विनम्रता लोगों का मार्गदर्शन करेगी तथा दया और सद्भावना हर कार्य को आकार देगी।
+
+FINAL CANDIDATES:
+01. सोशल मीडिया पोस्ट
+02. हमें याद दिलाती
+03. प्रधानमंत्री नरेन्‍द्र मोदी
+04. संवत्सरी हमें याद
+05. आकार देगी
+06. शुभकामनाएं दीं
+07. मजबूत बनाते
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  सोशल मीडिया पोस्ट -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: 2307979
+TITLE: दो परतों वाले सिंगल-पीस डेंटल इम्प्लांट से सर्जिकल प्रक्रिया की आवश्यकता कम हुई
+
+TEXT:
+शोधकर्ताओं ने दंत चिकित्सा अनुप्रयोगों के लिए टाइटेनियम मिश्र धातु और ज़िरकोनिया घटकों को एकीकृत करने वाली दो परतों की एक संरचना विकसित की है जो शल्य चिकित्सा की जटिलता को कम करते हुए स्थायित्व, इंटरफेसियल स्थिरता और जैव अनुकूलता बढ़ाती है। परंपरागत डेंटल इम्प्लांट में तीन घटक होते हैं: जबड़े की हड्डी में लगाया जाने वाला एक फिक्स्चर, फिक्स्चर और क्राउन को जोड़ने वाला एक एबटमेंट और स्वयं क्राउन। ये बहु-घटक संरचनाएं एबटमेंट इंटरफ़ेस पर सूक्ष्म हलचल के प्रति संवेदनशील होती हैं, जिससे अस्थि एकीकरण प
+
+FINAL CANDIDATES:
+01. टाइटेनियम मिश्र धातु
+02. परतों वाली संरचना
+03. दंत चिकित्सा अनुप्रयोगों
+04. परतों वाले टीआई
+05. टेपर्ड ग्रेफाइट डाई
+06. उपयोग करके किए
+07. परतों वाले नमूने
+08. जैव अनुकूलता
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  टाइटेनियम मिश्र धातु -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: DDNews_HI_060
+TITLE: इटली की पीएम जियोर्जिया मेलोनी ने ‘मित्र’ प्रधानमंत्री मोदी को दी जन्मदिन की शुभकामनाएं
+
+TEXT:
+इटली की प्रधानमंत्री जियोर्जिया मेलोनी ने भारत के पीएम नरेंद्र मोदी को उनके 76वें जन्मदिन की हार्दिक शुभकामनाएं दी हैं। उन्होंने अपने संदेश में प्रधानमंत्री के अच्छे स्वास्थ्य और सफलता की कामना की। सोशल मीडिया प्लेटफॉर्म एक्स पर प्रधानमंत्री को ‘मित्र’ कहकर संबोधित किया। उन्होंने लिखा, “मैं ‘अपने मित्र’ पीएम नरेंद्र मोदी को जन्मदिन की शुभकामनाएं देती हूं।” उनके अच्छे स्वास्थ्य, ऊर्जा संपन्न और सफल बने रहने की कामना करते हुए उन्होंने भारत और इटली के बीच गहरी दोस्ती और आपसी सहयोग को आगे भी मजबूत क
+
+FINAL CANDIDATES:
+01. पीएम नरेंद्र मोदी
+02. प्रधानमंत्री नरेंद्र मोदी
+03. मजबूत करते रहने
+04. दौरान उन्होंने नरेंद्र
+05. कामना करते हुए
+06. हुए उन्होंने भारत
+07. करते हुए आगे
+08. अच्छे स्वास्थ्य
+09. सोशल मीडिया
+10. सम्मानित शख्स
+11. हुए लिखा
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  पीएम नरेंद्र मोदी -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: DDNews_HI_091
+TITLE: सेमीकॉन इंडिया 2026 का उद्घाटन करेंगे पीएम मोदी, सेमीकंडक्टर क्षेत्र में भारत की ताकत का होगा प्रदर्शन
+
+TEXT:
+प्रधानमंत्री नरेंद्र मोदी गुरुवार को नई दिल्ली स्थित यशोभूमि में सेमीकॉन इंडिया 2026 के पांचवें संस्करण का उद्घाटन करेंगे। यह तीन दिवसीय वैश्विक सम्मेलन और प्रदर्शनी गुरुवार से शुरू होकर 19 सितंबर (शनिवार) तक चलेगा। आयोजन का उद्देश्य सेमीकंडक्टर और इलेक्ट्रॉनिक्स मूल्य श्रृंखला में भारत की बढ़ती क्षमताओं को दुनिया के सामने प्रदर्शित करना है। यह कार्यक्रम इंडिया सेमीकंडक्टर मिशन (आईएसएम), इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (एमईआईटीवाई) तथा वैश्विक उद्योग संघ एसईएमआई के संयुक्त तत्वावधा
+
+FINAL CANDIDATES:
+01. प्रधानमंत्री नरेंद्र मोदी
+02. कार्यबल विकास पवेलियन
+03. पवेलियन सेमीकॉन इंडिया
+04. वैश्विक सेमीकंडक्टर कंपनियों
+05. नरेंद्र मोदी गुरुवार
+06. लेकर उन्नत पैकेजिंग
+07. चर्चा सम्मेलन कार्यक्रम
+08. इलेक्ट्रॉनिक्स मूल्य श्रृंखला
+09. इंडिया सेमीकंडक्टर मिशन
+10. जबकि कार्यबल विकास
+11. चिप डिजाइन
+12. सेमीकंडक्टर उद्योग
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  प्रधानमंत्री नरेंद्र मोदी -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: Gov_004
+TITLE: राष्ट्रीय युवा कोर
+
+TEXT:
+युवा मामले और खेल मंत्रालय द्वारा 18 से 29 वर्ष की आयु वर्ग के अनुशासित और समर्पित युवाओं की क्षमता का दोहन करने के लिए एक स्वयंसेवी योजना, जो राष्ट्र निर्माण गतिविधियों में शामिल होने के लिए झुकाव और भावना रखते हैं। स्वयंसेवक राष्ट्र निर्माण गतिविधियों में दो साल तक काम करेंगे, जिसके लिए उन्हें 5000 रुपये का मासिक मानदेय मिलेगा। प्रत्येक एन. वाई. वी. का आई. टी. जानकार होना आवश्यक है। इसके अलावा एन. वाई. वी. में युवा कार्यक्रम की रिपोर्ट/प्रलेखन तैयार करने और ऑनलाइन अपलोड करने की क्षमता होनी चाह
+
+FINAL CANDIDATES:
+01. स्वयंसेवक राष्ट्र निर्माण
+02. राष्ट्र निर्माण गतिविधियों
+03. मासिक मानदेय मिलेगा
+04. खेल मंत्रालय द्वारा
+05. जिसके लिए उन्हें
+06. काम करेंगे
+07. समर्पित युवाओं
+08. शामिल होने
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  स्वयंसेवक राष्ट्र निर्माण -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: DDNews_HI_034
+TITLE: पीएम मोदी 19 सितंबर को पर्यावरण और जलवायु पर केंद्रित अंतरराष्ट्रीय सम्मेलन का करेंगे उद्घाटन
+
+TEXT:
+प्रधानमंत्री नरेंद्र मोदी शनिवार को सुबह करीब 10 बजे नई दिल्ली स्थित विज्ञान भवन में “पर्यावरण और जलवायु गतिकी का भविष्य” विषय पर आयोजित अंतरराष्ट्रीय सम्मेलन का उद्घाटन करेंगे। यह दो दिवसीय सम्मेलन 19 और 20 सितंबर को राष्ट्रीय हरित अधिकरण (एनजीटी) द्वारा आयोजित किया जा रहा है। इसमें पर्यावरण संबंधी गंभीर चुनौतियों पर चर्चा के साथ पर्यावरण शासन को मजबूत करने के उपायों पर विचार किया जाएगा। 17 देशों के न्यायिक प्रतिनिधि होंगे शामिल सम्मेलन में भारत के सर्वोच्च न्यायालय और उच्च न्यायालयों के न्याया
+
+FINAL CANDIDATES:
+01. साथ पर्यावरण शासन
+02. पर्यावरण शासन प्रणालियों
+03. वरिष्ठ सरकारी अधिकारी
+04. सम्मेलन न्यायिक दृष्टिकोण
+05. पर्यावरण प्रभाव मूल्यांकन
+06. न्यायिक प्रतिनिधि
+07. मजबूत बनाने
+08. वैज्ञानिक ज्ञान
+09. जिला अदालतों
+10. पर्यावरण विशेषज्ञ
+11. पर्यावरण संबंधी
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  साथ पर्यावरण शासन -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: DDNews_HI_058
+TITLE: साउथ के सितारों ने दी जन्मदिन की बधाई, कहा-‘पीएम मोदी हमेशा भारत को सबसे पहले रखते हैं’
+
+TEXT:
+प्रधानमंत्री नरेंद्र मोदी के 76वें जन्मदिन पर देशभर से उन्हें बधाइयां मिल रही हैं। बॉलीवुड के कई कलाकारों के साथ-साथ साउथ इंडियन सिनेमा के बड़े नाम भी प्रधानमंत्री को जन्मदिन की बधाई दे रहे हैं। मलयालम सिनेमा के मशहूर अभिनेता मोहनलाल ने प्रधानमंत्री को जन्मदिन की बधाई देते हुए सोशल मीडिया प्लेटफॉर्म एक्स पर एक लंबा संदेश लिखा। उन्होंने लिखा, ”देश की प्रगति के लिए प्रधानमंत्री की लगातार मेहनत और प्रतिबद्धता लाखों लोगों को प्रेरित करती है। मैं पीएम मोदी के लिए अच्छे स्वास्थ्य, ताकत और देश की सेवा 
+
+FINAL CANDIDATES:
+01. सोशल मीडिया पोस्ट
+02. आने वाला साल
+03. प्रधानमंत्री नरेंद्र मोदी
+04. सोशल मीडिया प्लेटफॉर्म
+05. मशहूर अभिनेता
+06. बधाई दी
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  सोशल मीडिया पोस्ट -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: 2305888
+TITLE: व्यापार पर भारत-अफगानिस्तान संयुक्त कार्य समूह ने वर्चुअल बैठक में द्विपक्षीय व्यापार और आर्थिक सहयोग को सुदृढ़ करने के उपायों की समीक्षा की
+
+TEXT:
+व्यापार, वाणिज्य और निवेश पर भारत-अफगानिस्तान संयुक्त कार्य समूह (जेडब्ल्यूजी) की बैठक एक सितंबर, 2026 को वर्चुअल माध्यम से आयोजित की गई। इस बैठक में भारत और अफगानिस्तान के अधिकारियों ने भाग लिया, जिनमें वाणिज्य, उद्योग, सीमा शुल्क, नियामक प्राधिकरणों और राजनयिक मिशनों के प्रतिनिधि शामिल थे। दोनों पक्षों ने द्विपक्षीय व्यापार और आर्थिक सहयोग से संबंधित विभिन्न मुद्दों की समीक्षा की और व्यापार को पहले से अधिक सुविधाजनक बनाने तथा दोनों देशों के बीच वाणिज्यिक संबंधों को मजबूत करने के उपायों पर चर्च
+
+FINAL CANDIDATES:
+01. जिनमें सीमा शुल्क
+02. सीमा शुल्क सहयोग
+03. संबंधित मुद्दे शामिल
+04. दोनों पक्ष संस्थागत
+05. दोनों पक्षों
+06. जिनमें वाणिज्य
+07. निवेश संबंधों
+08. निवेश एवं
+09. टैरिफ रियायतें
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  जिनमें सीमा शुल्क -> USEFUL
+
+================================================================================
+LANGUAGE: MR
+================================================================================
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_217
+TITLE: 19.03.2026: गुढीपाडव्यानिमित्त राज्यपालांनी उभारली गुढी
+
+TEXT:
+गुढीपाडव्यानिमित्त राज्यपालांनी उभारली गुढी गुढी पाडवा व नूतन वर्षानिमित्त राज्यपाल जिष्णु देव वर्मा यांनी गुरुवारी (दि. १९ मार्च) आपल्या लोकभवन येथील निवासस्थानी गुढी उभारुन पूजा व आरती केली. यावेळी लोकभवनातील अधिकारी व सहकारी उपस्थित होते. *****
+
+FINAL CANDIDATES:
+01. गुढीपाडव्यानिमित्त राज्यपालांनी उभारली
+02. नूतन वर्षानिमित्त राज्यपाल
+03. वर्षानिमित्त राज्यपाल जिष्णु
+04. राज्यपाल जिष्णु देव
+05. जिष्णु देव वर्मा
+06. राज्यपालांनी उभारली गुढी
+07. पाडवा व नूतन
+08. गुढी पाडवा
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  गुढीपाडव्यानिमित्त राज्यपालांनी उभारली -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_175
+TITLE: 01.05.2026: महाराष्ट्र लोकभवन येथे महाराष्ट्र व गुजरात राज्य स्थापना दिन साजरा
+
+TEXT:
+महाराष्ट्र लोकभवन येथे महाराष्ट्र व गुजरात राज्य स्थापना दिन साजरा बाल वारकऱ्यांच्या दिंडीने लोकभवन दुमदुमले राज्यपालांच्या हस्ते राज्यातील पदम पुरस्कार विजेते सन्मानित बाल वारकऱ्यांनी केलेल्या ‘ज्ञानदेव – तुकाराम’ गजराच्या सुरांनी आज महाराष्ट्र लोकभवन परिसर दुमदुमला. राज्यपाल जिष्णु देव वर्मा व त्यांच्या पत्नी सुधा देव वर्मा यांच्या उपस्थितीत आज महाराष्ट्र राज्य स्थापना दिवस साजरा करण्यात आला, त्यावेळी राज्यपालांचे स्वागत बाल वारकऱ्यांच्या दिंडीने व नामगजरात करण्यात आले. एक भारत श्रेष्ठ भारत उप
+
+FINAL CANDIDATES:
+01. लोकभवन परिसर दुमदुमला
+02. दिंडीने लोकभवन दुमदुमले
+03. वारकऱ्यांच्या दिंडीने लोकभवन
+04. राज्यातील पदम पुरस्कार
+05. पदम पुरस्कार विजेते
+06. महाराष्ट्र लोकभवन येथे
+07. लोकभवन येथे महाराष्ट्र
+08. महाराष्ट्र लोकभवन परिसर
+09. बाल वारकऱ्यांच्या दिंडीने
+10. गुजरात राज्य स्थापना
+11. गजराच्या सुरांनी
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  लोकभवन परिसर दुमदुमला -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_143
+TITLE: 02.06.2026: म्यानमार राष्ट्राध्यक्षांचे मुंबई येथे आगमन
+
+TEXT:
+म्यानमार राष्ट्राध्यक्षांचे मुंबई येथे आगमन सध्या भारत दौऱ्यावर असलेले म्यानमार प्रजासत्ताकाचे राष्ट्राध्यक्ष उ मिन आँग लॉन्ग यांचे मंगळवारी मुंबई येथील छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळावर आगमन झाले. राज्यपाल जिष्णु देव वर्मा यांनी त्यांचे स्वागत केले. यावेळी राज्याचे राजशिष्टाचार मंत्री जयकुमार रावल हे देखील उपस्थित होते. म्यानमारच्या राष्ट्राध्याक्ष्यांच्या सन्मानार्थ राज्यपालांनी आज संध्याकाळी लोकभवन येथे स्वागत समारंभाचे आयोजन केले आहे.
+
+FINAL CANDIDATES:
+01. विमानतळावर आगमन झाले
+02. सध्या भारत दौऱ्यावर
+03. भारत दौऱ्यावर असलेले
+04. मिन आँग लॉन्ग
+05. आँग लॉन्ग यांचे
+06. लॉन्ग यांचे मंगळवारी
+07. येथील छत्रपती शिवाजी
+08. छत्रपती शिवाजी महाराज
+09. शिवाजी महाराज आंतरराष्ट्रीय
+10. महाराज आंतरराष्ट्रीय विमानतळावर
+11. प्रजासत्ताकाचे राष्ट्राध्यक्ष
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  विमानतळावर आगमन झाले -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_080
+TITLE: 03.08.2026: आर्यनचे माजी मुख्याध्यापक नीलकंठ नामजोशी यांचेकडून राज्यपालांना पुस्तक भेट
+
+TEXT:
+आर्यनचे माजी मुख्याध्यापक नीलकंठ नामजोशी यांचेकडून राज्यपालांना पुस्तक भेट पारंपरिक पद्धतीने पुस्तक वाचनाचा आनंद हरवू नये: राज्यपाल गिरगाव मुंबई येथील आर्यन हायस्कुलचे सेवानिवृत्त मुख्याध्यापक नीलकंठ नामजोशी यांनी आज राज्यपाल जिष्णु देव वर्मा यांची लोकभवन, मुंबई येथे भेट घेऊन त्यांना आपण लिहिलेल्या तीन पुस्तकांचा संच भेट दिला. लेखकांचे अभिनंदन करताना राज्यपाल म्हणाले की, जेव्हा लेखक पुस्तक लिहितो, तेव्हा तो आपल्या विचारांना पंख देतो व जगाच्या ज्ञानात भर घालतो. पुस्तक कधीही मरत नाही. लेखक समाजाला
+
+FINAL CANDIDATES:
+01. माजी मुख्याध्यापक नीलकंठ
+02. सेवानिवृत्त मुख्याध्यापक नीलकंठ
+03. आर्यनचे माजी मुख्याध्यापक
+04. मुख्याध्यापक नीलकंठ नामजोशी
+05. हायस्कुलचे सेवानिवृत्त मुख्याध्यापक
+06. गिरगाव मुंबई येथील
+07. मुंबई येथील आर्यन
+08. वर्मा यांची लोकभवन
+09. येथील आर्यन हायस्कुलचे
+10. मुंबई येथे
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  माजी मुख्याध्यापक नीलकंठ -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_111
+TITLE: 08.07.2026: डॉ. बाबासाहेब आंबेडकर यांचे विचार समताधिष्ठित भारताच्या निर्मितीसाठी प्रेरणादायी – राज्यपाल जिष्णु देव वर्मा
+
+TEXT:
+डॉ. बाबासाहेब आंबेडकर यांचे विचार समताधिष्ठित भारताच्या निर्मितीसाठी प्रेरणादायी – राज्यपाल जिष्णु देव वर्मा राज्यघटनेचे शिल्पकार भारतरत्न डॉ. बाबासाहेब आंबेडकर यांनी सामाजिक न्याय, समता आणि वंचित घटकांच्या उत्थानासाठी आयुष्यभर संघर्ष केला. समाजातील वंचित आणि उपेक्षित घटकांना शिक्षण, सन्मान, समान संधी आणि न्याय मिळावा यासाठी त्यांनी आपले संपूर्ण आयुष्य वेचले. डॉ आंबेडकर यांचे विचार समताधिष्टीत भारताच्या निर्मितीसाठी मार्गदर्शक आहेत, असे प्रतिपादन राज्यपाल जिष्णु देव वर्मा यांनी आज येथे केले. डॉ 
+
+FINAL CANDIDATES:
+01. आंबेडकर यांचे विचार
+02. बाबासाहेब आंबेडकर यांचे
+03. जिष्णु देव वर्मा
+04. राज्यपाल जिष्णु देव
+05. भारताच्या निर्मितीसाठी
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  आंबेडकर यांचे विचार -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_173
+TITLE: 01.05.2026: उषा मंगेशकर, हरिहरन, संजीव कपूर, राही भिडे जीवन गौरव पुरस्काराने सन्मानित
+
+TEXT:
+ज्येष्ठ पार्श्वगायिका उषा मंगेशकर, गझल तसेच पार्श्वगायक हरिहरन, सेलेब्रिटी शेफ संजीव कपूर, अभिनेत्री सुषमा देशपांडे, ज्येष्ठ पत्रकार राही भिडे व बीड जिल्ह्यात एचआयव्ही एड्सग्रस्त मुलांच्या संगोपन व पुनर्वसनासाठी कार्य करीत असलेले दत्ता बारगजे व संध्या बारगजे यांना आज जीवन गौरव पुरस्काराने सन्मानित करण्यात आले. राज्यपाल जिष्णु देव वर्मा यांच्या हस्ते शुक्रवारी (दि. १ मे) मुंबई येथे जीवन गौरव पुरस्कार प्रदान करण्यात आले. आफ्टरनून व्हॉइस माध्यमातर्फे आयोजित ‘१८ व्या न्यूजमेकर्स अचिव्हर्स’ पुरस्कार 
+
+FINAL CANDIDATES:
+01. अभिनेत्री सुषमा देशपांडे
+02. पार्श्वगायिका उषा मंगेशकर
+03. पत्रकार राही भिडे
+04. बीड जिल्ह्यात एचआयव्ही
+05. जिल्ह्यात एचआयव्ही एड्सग्रस्त
+06. एचआयव्ही एड्सग्रस्त मुलांच्या
+07. एड्सग्रस्त मुलांच्या संगोपन
+08. ज्येष्ठ पार्श्वगायिका उषा
+09. ज्येष्ठ पत्रकार राही
+10. पुनर्वसनासाठी कार्य करीत
+11. दत्ता बारगजे
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  अभिनेत्री सुषमा देशपांडे -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_053
+TITLE: 25.08.2026: ईद ए मिलाद निमित्त राज्यपालांच्या शुभेच्छा
+
+TEXT:
+ईद ए मिलाद निमित्त राज्यपालांच्या शुभेच्छा महाराष्ट्राचे राज्यपाल ज‍िष्णु देव वर्मा यांनी ईद ए मिलाद निमित्त राज्यातील जनतेला शुभेच्छा दिल्या आहेत. प्रेषित मोहम्मद पैगंबर यांचा जन्मदिवस असलेला ईद ए मिलाद हा सण त्यांच्या प्रेम, दया व त्यागाच्या शिकवणीचे स्मरण करुन देतो. ईद ए मिलादच्या मंगल पर्वावर मी राज्यातील सर्व लोकांना, विशेषतः मुस्लिम बंधु – भगिनींना हार्दिक शुभेच्छा देतो, असे राज्यपालांनी आपल्या संदेशात म्हटले आहे.
+
+FINAL CANDIDATES:
+01. महाराष्ट्राचे राज्यपाल ज‍िष्णु
+02. राज्यपाल ज‍िष्णु देव
+03. ज‍िष्णु देव वर्मा
+04. मिलाद निमित्त राज्यपालांच्या
+05. निमित्त राज्यातील जनतेला
+06. निमित्त राज्यपालांच्या शुभेच्छा
+07. मिलाद निमित्त राज्यातील
+08. राज्यपालांच्या शुभेच्छा महाराष्ट्राचे
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  महाराष्ट्राचे राज्यपाल ज‍िष्णु -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_048
+TITLE: 31.08.2026: अखिल भारतीय स्थानिक स्वराज्य संस्थेने उत्कृष्टता केंद्र म्हणून विकसित व्हावे: राज्यपाल
+
+TEXT:
+मुंबईत जागतिक महापौर परिषद होणार अखिल भारतीय स्थानिक स्वराज्य संस्थेने उत्कृष्टता केंद्र म्हणून विकसित व्हावे: राज्यपाल देशात झपाट्याने होत असलेल्या नागरीकरणामुळे निर्माण होणाऱ्या विविध आव्हानांना सामोरे जाण्यासाठी अखिल भारतीय स्थानिक स्वराज्य संस्थेने भविष्यातील नागरी प्रशासन क्षेत्रातील उत्कृष्टता केंद्र म्हणून विकसित होण्याचे उद्दिष्ट ठेवावे, असे आवाहन राज्यपाल जिष्णु देव वर्मा यांनी आज केले. आपल्या स्थापनेचे शताब्दी वर्ष साजरे करीत असलेल्या अखिल भारतीय स्थानिक स्वराज्य संस्थेच्या अंधेरी, मुं
+
+FINAL CANDIDATES:
+01. उत्कृष्टता केंद्र म्हणून
+02. क्षेत्रातील उत्कृष्टता केंद्र
+03. केंद्र म्हणून विकसित
+04. अखिल भारतीय स्थानिक
+05. भारतीय स्थानिक स्वराज्य
+06. होण्याचे उद्दिष्ट ठेवावे
+07. संस्थेने उत्कृष्टता केंद्र
+08. स्वराज्य संस्था
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  उत्कृष्टता केंद्र म्हणून -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_195
+TITLE: 14.04.2026: लोकभवन येथे भारतरत्न डॉ बाबासाहेब आंबेडकर यांना अभिवादन
+
+TEXT:
+लोकभवन येथे भारतरत्न डॉ बाबासाहेब आंबेडकर यांना अभिवादन भारतीय राज्यघटनेचे शिल्पकार भारतरत्न डॉ. बाबासाहेब आंबेडकर यांच्या १३५ व्या जयंतीनिमित्त राज्यपाल जिष्णु देव वर्मा यांनी मंगळवारी (दि. १४) लोकभवन येथे डॉ. आंबेडकर यांच्या अर्धाकृती पुतळ्याला पुष्पांजली अर्पण करुन अभिवादन केले. यावेळी राज्यपालांचे सचिव डॉ. प्रशांत नारनवरे तसेच लोकभवनातील अधिकारी, कर्मचारी व पोलीस अधिकारी व कर्मचारी उपस्थित होते.
+
+FINAL CANDIDATES:
+01. राज्यघटनेचे शिल्पकार भारतरत्न
+02. भारतीय राज्यघटनेचे शिल्पकार
+03. लोकभवन येथे भारतरत्न
+04. अभिवादन भारतीय राज्यघटनेचे
+05. बाबासाहेब आंबेडकर
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  राज्यघटनेचे शिल्पकार भारतरत्न -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_050
+TITLE: 30.08.2026 विकासासोबत पर्यावरण संवर्धनाची सांगड घालणे काळाची गरज: राज्यपाल
+
+TEXT:
+विकासासोबत पर्यावरण संवर्धनाची सांगड घालणे काळाची गरज: राज्यपाल जिष्णु देव वर्मा ‘ग्रीन क्रुसेडर्स आणि अचिव्हर्स पुरस्कार’ प्रदान सोहळा पुणे, दि. ३०: विकास आणि पर्यावरण यांच्यात संघर्ष नसून, दोन्हींची सांगड घालून शाश्वत विकास साधणे ही काळाची गरज आहे. निसर्गाचे संवर्धन करणे हे प्रत्येक नागरिकाचे मूलभूत कर्तव्य असून, येणाऱ्या पिढ्यांसाठी सुरक्षित पर्यावरणाचा वारसा सोपविणे ही आपली सामूहिक जबाबदारी आहे, असे प्रतिपादन राज्यपाल जिष्णु देव वर्मा यांनी केले. भामला फाउंडेशन आणि पंचशील रिअ‍ॅलिटी यांच्या स
+
+FINAL CANDIDATES:
+01. सांगड घालणे काळाची
+02. जिष्णु देव वर्मा
+03. राज्यपाल जिष्णु देव
+04. असल्याचे त्यांनी सांगितले
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  सांगड घालणे काळाची -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_184
+TITLE: 24.04.2026: कृत्रिम बुद्धिमत्तेला संवेदनशील बनवण्याबाबत चिंतन व्हावे: राज्यपाल जिष्णु देव वर्मा
+
+TEXT:
+कृत्रिम बुद्धिमत्तेला संवेदनशील बनवण्याबाबत चिंतन व्हावे: राज्यपाल जिष्णु देव वर्मा नामशेष होत असलेल्या कलांचे जतन करण्यासाठी विद्यापीठांनी पुढाकार घेण्याची राज्यपालांची सूचना आगामी काळात कृत्रिम बुद्धिमत्ता व मशीन लर्निंग विविध क्षेत्रात मोठी भूमिका बजावणार आहे. त्याचे लाभ जसे अनेक आहेत तसेच त्यातून अनेक समस्या देखील निर्माण होऊ शकतात. त्यामुळे कृत्रिम बुद्धिमत्तेला अधिक संवेदनशील बनवण्याबाबत चिंतन झाले पाहिजे. कृत्रिम बुद्धिमत्तेची व्याप्ती वाढवून समाजाच्या शेवटच्या घटकातील लोकांना घेऊन समावेश
+
+FINAL CANDIDATES:
+01. घेण्याची राज्यपालांची सूचना
+02. राज्यपालांची सूचना आगामी
+03. मशीन लर्निंग विविध
+04. लर्निंग विविध क्षेत्रात
+05. विविध क्षेत्रात मोठी
+06. संवेदनशील बनवण्याबाबत चिंतन
+07. सूचना आगामी काळात
+08. पुढाकार घेण्याची राज्यपालांची
+09. मोठी भूमिका बजावणार
+10. राज्यपालांनी सांगितले
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  घेण्याची राज्यपालांची सूचना -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_177
+TITLE: 01.05.2026: ६७ वा महाराष्ट्र राज्य स्थापना दिन: राज्यपालांची राष्ट्रध्वजाला मानवंदना
+
+TEXT:
+६७ वा महाराष्ट्र राज्य स्थापना दिन: राज्यपालांची राष्ट्रध्वजाला मानवंदना महाराष्ट्र राज्याच्या ६७ व्या स्थापना दिनानिमित्त राज्यपाल जिष्णू देव वर्मा यांनी शुक्रवारी (दि. १ मे) छत्रपती शिवाजी महाराज उद्यान मुंबई येथे झालेल्या मुख्य शासकीय सोहळ्यात राष्ट्रध्वज फडकावला, राष्ट्रध्वजाला मानवंदना दिली व उपस्थितांना संबोधित केले. यावेळी राज्यपालांनी समारंभीय संचलनाचे निरीक्षण केले तसेच संचलनाकडून मानवंदना स्वीकारली. मुख्य शासकीय सोहळ्याला राज्यपालांच्या पत्नी सुधा देव वर्मा, मुख्यमंत्री देवेंद्र फडणवीस
+
+FINAL CANDIDATES:
+01. दिनानिमित्त राज्यपाल जिष्णू
+02. राज्यपालांची राष्ट्रध्वजाला मानवंदना
+03. राज्यपाल जिष्णू देव
+04. व्या स्थापना दिनानिमित्त
+05. स्थापना दिनानिमित्त राज्यपाल
+06. मानवंदना महाराष्ट्र राज्याच्या
+07. देव वर्मा
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  दिनानिमित्त राज्यपाल जिष्णू -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_136
+TITLE: 09.06.2026: नवतंत्रज्ञानाचा जबाबदारीने स्वीकार करताना पत्रकारांनी सत्य पडताळणी आणि संपादकीय जबाबदारी अबाधित राखावी –राज्यपाल
+
+TEXT:
+नवतंत्रज्ञानाचा जबाबदारीने स्वीकार करताना पत्रकारांनी सत्य पडताळणी आणि संपादकीय जबाबदारी अबाधित राखावी –राज्यपाल जिष्णु देव वर्मा मुंबई, दि. ९: पत्रकारांनी सर्वसामान्य नागरिकांच्या समस्या सातत्याने समाजासमोर मांडाव्यात. समाजातील दुर्लक्षित घटकांच्या प्रश्नांना प्राधान्य द्यावे. कृत्रिम बुद्धिमत्ता हे भविष्यातील महत्त्वाचे साधन असले तरी भविष्य केवळ एआय वर अवलंबून नसून त्याच्या वापराला दिशा देणारी मानवी बुद्धिमत्ता, विवेक, सद्सद्विवेकबुद्धी आणि मूल्ये यावरच ते अवलंबून आहे. पत्रकारांनी नवतंत्रज्ञान
+
+FINAL CANDIDATES:
+01. जिष्णु देव वर्मा
+02. देव वर्मा मुंबई
+03. –राज्यपाल जिष्णु देव
+04. अबाधित राखावी –राज्यपाल
+05. राखावी –राज्यपाल जिष्णु
+06. संपादकीय जबाबदारी अबाधित
+07. जबाबदारी अबाधित राखावी
+08. नवतंत्रज्ञानाचा जबाबदारीने स्वीकार
+09. जबाबदारीने स्वीकार करताना
+10. सत्य पडताळणी
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  जिष्णु देव वर्मा -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_023
+TITLE: 13.09.2026: राज्यपालांचे चक्रधर स्वामींच्या प्रतिमेला पुष्पांजली वाहून अभिवादन
+
+TEXT:
+राज्यपालांचे चक्रधर स्वामींच्या प्रतिमेला पुष्पांजली वाहून अभिवादन महानुभाव संप्रदायाचे संस्थापक भगवान सर्वज्ञ श्रीचक्रधर स्वामी यांच्या जयंतीनिमित्त राज्यपाल ज‍िष्णु देव वर्मा यांनी आज लोकभवन येथे चक्रधर स्वामींच्या प्रतिमेला पुष्पांजली वाहून अभिवादन केले. यावेळी राज्यपालांचे सचिव डॉ. प्रशांत नारनवरे, सहसचिव एस. राममूर्ती तसेच लोकभवनातील अधिकारी, कर्मचारी तसेच पोलीस दलातील अधिकारी व जवान उपस्थित होते.
+
+FINAL CANDIDATES:
+01. स्वामींच्या प्रतिमेला पुष्पांजली
+02. प्रतिमेला पुष्पांजली वाहून
+03. चक्रधर स्वामींच्या प्रतिमेला
+04. पुष्पांजली वाहून अभिवादन
+05. येथे चक्रधर स्वामींच्या
+06. वाहून अभिवादन महानुभाव
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  स्वामींच्या प्रतिमेला पुष्पांजली -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_236
+TITLE: 25.02.2026: औषधी वनस्पतींचे संवर्धन ही लोकचळवळ व्हावी – राष्ट्रपती द्रौपदी मुर्मू
+
+TEXT:
+शेगाव येथे राष्ट्रीय आरोग्य मेळावा; राष्ट्रपतींच्या हस्ते शुभारंभ औषधी वनस्पतींचे संवर्धन ही लोकचळवळ व्हावी – राष्ट्रपती द्रौपदी मुर्मू बुलडाणा, दि. २५: आयुर्वेद व योगशास्त्र ही भारतीय ज्ञान परंपरा जगाला स्वस्थ भविष्या’ची ग्वाही देणारी आहे. त्याचा अवलंब व प्रसार होत असतानाच, औषधी वनस्पतींचे संवर्धनही होणे आवश्यक आहे. हा केवळ शासन–प्रशासनाचा उपक्रम न राहता लोकचळवळ व्हावी, असे प्रतिपादन राष्ट्रपती द्रौपदी मुर्मू यांनी आज केले. केंद्र शासनाचे आयुष मंत्रालय व अखिल भारतीय आयुर्वेद महासंमेलन यांच्यातर
+
+FINAL CANDIDATES:
+01. राष्ट्रपतींच्या हस्ते शुभारंभ
+02. राष्ट्रपती द्रौपदी मुर्मू
+03. द्रौपदी मुर्मू बुलडाणा
+04. शुभारंभ औषधी वनस्पतींचे
+05. शेगाव येथे राष्ट्रीय
+06. लोकचळवळ व्हावी
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  राष्ट्रपतींच्या हस्ते शुभारंभ -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_275
+TITLE: 02.01.2026: राज्यपाल आचार्य देवव्रत यांनी साधला विद्यार्थ्यांशी संवाद
+
+TEXT:
+मुलांनो खूप खूप शिका… मेहनत करा, मोठे व्हा! राज्यपाल आचार्य देवव्रत यांनी साधला विद्यार्थ्यांशी संवाद नाशिक, दि. २ (जिमाका वृत्तसेवा): मुलांनो खूप शिकून मोठे व्हा. त्यासाठी परिश्रम घ्या, असे आवाहन राज्यपाल आचार्य देवव्रत यांनी केले. पिंपरखेड, ता. दिंडोरी येथील आदिवासी विकास विभागाच्या शासकीय निवासी आश्रमशाळेतील विद्यार्थ्यांशी सकाळच्या नाश्त्याच्यावेळी त्यांनी संवाद साधला. यावेळी अन्न व औषध प्रशासन मंत्री नरहरी झिरवाळ, विभागीय आयुक्त डॉ. प्रवीण गेडाम, राज्यपाल यांचे सचिव प्रशांत नारनवरे, आदिवासी
+
+FINAL CANDIDATES:
+01. शिका… मेहनत करा
+02. खूप शिका… मेहनत
+03. शिकून मोठे व्हा
+04. मुलांनो खूप
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  शिका… मेहनत करा -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_064
+TITLE: 16.08.2026 राज्यपाल जिष्णु देव वर्मा यांची सीओईपी तंत्रज्ञान विद्यापीठाच्‍या दीक्षांत समारंभाला उपस्थिती
+
+TEXT:
+राज्यपाल जिष्णु देव वर्मा यांची सीओईपी तंत्रज्ञान विद्यापीठाच्‍या दीक्षांत समारंभाला उपस्थिती अभियंत्यांनी इतरांसाठी संधी आणि नोकऱ्या निर्माण करणारे उद्योग आणि संस्था स्थापन कराव्यात- राज्यपाल पुणे, दि. १६: सीओईपी तंत्रज्ञान विद्यापीठाची भारताच्या आर्थिक वाढीत आणि राष्ट्रीय विकासात अर्थपूर्ण योगदान देतील अशा तंत्र उद्योजकांच्या आणि नवोन्मेषकांच्या नवीन पिढीसाठी दिशा देणारी संस्था बनण्याची क्षमता आहे, असे प्रतिपादन महाराष्ट्राचे राज्यपाल आणि विद्यापीठांचे कुलपती जिष्णु देव वर्मा यांनी केले. अभियं
+
+FINAL CANDIDATES:
+01. जिष्णु देव वर्मा
+02. कराव्यात- राज्यपाल पुणे
+03. देव वर्मा यांची
+04. राज्यपाल जिष्णु देव
+05. समारंभाला उपस्थिती अभियंत्यांनी
+06. स्थापन कराव्यात- राज्यपाल
+07. विद्यापीठाच्‍या दीक्षांत समारंभाला
+08. दीक्षांत समारंभाला उपस्थिती
+09. वर्मा यांची सीओईपी
+10. यांची सीओईपी तंत्रज्ञान
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  जिष्णु देव वर्मा -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_194
+TITLE: 14.04.2026: राज्यपालांच्या हस्ते अग्निशमन सेवा सप्ताहाचे उदघाटन
+
+TEXT:
+राज्यपालांच्या हस्ते अग्निशमन सेवा सप्ताहाचे उदघाटन मुंबईतील १२ अग्निशमन अधिकारी, जवानांना राष्ट्रपती पदके प्रदान राष्ट्रीय अग्निशमन दिनानिमित्त आज राज्यपाल जिष्णु देव वर्मा यांच्या प्रमुख उपस्थितीत लोकभवन मुंबई येथे अग्निशमन सेवा सप्ताहाचा शुभारंभ करण्यात आला. यावेळी मुंबई अग्निशमन दल, एमआयडीसी व महाराष्ट्र अग्निशमन सेवेतील १२ अग्निशमन अधिकारी व कर्मचाऱ्यांना राज्यपालांच्या हस्ते अग्निशमन सेवेकरिता जाहीर झालेले राष्ट्रपती पदक समारंभपूर्वक प्रदान करण्यात आले. गेल्या काही दशकांत अग्निशमन दलासमोरी
+
+FINAL CANDIDATES:
+01. सप्ताहाचे उदघाटन मुंबईतील
+02. जिष्णु देव वर्मा
+03. प्रमुख उपस्थितीत लोकभवन
+04. जवानांना राष्ट्रपती पदके
+05. राज्यपालांच्या हस्ते अग्निशमन
+06. राष्ट्रपती पदके प्रदान
+07. अग्निशमन अधिकारी
+08. अग्निशमन सेवा
+09. मुंबई अग्निशमन
+10. राज्यपालांनी सांगितले
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  सप्ताहाचे उदघाटन मुंबईतील -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: LokBhavan_MR_041
+TITLE: 07.09.2026: लोकभवन येथे जन्माष्टमी निमित्त भजन संध्या
+
+TEXT:
+लोकभवन येथे जन्माष्टमी निमित्त भजन संध्या महाराष्ट्र लोकभवनातील दरबार हॉल आज भक्तिरसात न्हाऊन निघाला. जन्माष्टमीचे औचित्य साधून भजन सम्राट अनुप जलोटा यांच्या भजनांचा कार्यक्रम विविध क्षेत्रातील मान्यवरांच्या उपस्थितीत आज संपन्न झाला. राज्यपाल जिष्णु देव वर्मा यांच्या प्रमुख उपस्थितीत झालेल्या कार्यक्रमाला जलोटा यांनी कृष्ण भजन व इतर लोकप्रिय भजन सादर केले. कार्यक्रमाला अभिनेते शेखर सुमन, रुपिणी महुआकर, अंजन श्रीवास्तव, संध्या पुरेचा, ब्रह्माकुमारी रुक्मिणीबेन, रामकृष्ण मठातील स्वामी दयाधीपानंद, 
+
+FINAL CANDIDATES:
+01. लोकभवन येथे जन्माष्टमी
+02. भक्तिरसात न्हाऊन निघाला
+03. येथे जन्माष्टमी निमित्त
+04. महाराष्ट्र लोकभवनातील दरबार
+05. लोकभवनातील दरबार हॉल
+06. जन्माष्टमी निमित्त भजन
+07. संध्या महाराष्ट्र लोकभवनातील
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  लोकभवन येथे जन्माष्टमी -> USEFUL
+
+--------------------------------------------------------------------------------
+ID: MahaSamvad_MR_003
+TITLE: श्री संत रविदास महाराज यांच्या स्मारकासाठी राज्य शासन निधी उपलब्ध करून देणार – मुख्यमंत्री देवेंद्र फडणवीस
+
+TEXT:
+चर्मकार समाजातील गुणवंत विद्यार्थ्यांचा सत्कार ६५० व्या जयंती वर्षाचे औचित्य साधून राज्यभरात विविध कार्यक्रमांचे आयोजन नागपूर, दि. २७:- चर्मकार समाजाच्या शैक्षणिक आणि सामाजिक प्रगतीसाठी राज्य शासन कटिबद्ध आहे. याअनुषंगाने नागपूरनजीकच्या बाबुळखेडा परिसरात श्री संत रविदास महाराजांचे स्मारक व सभागृहाच्या बांधकामासाठी राज्य शासन निधी उपलब्ध करून देईल. तसेच विद्यार्थ्यांना स्पर्धा परीक्षांचा अभ्यास करता यावा यासाठी अद्ययावत ई-लायब्ररीही सुरू करण्यात येईल. श्री संत रविदास महाराजांच्या ६५० व्या जयंती व
+
+FINAL CANDIDATES:
+01. व्या जयंती वर्षाचे
+02. जयंती वर्षाचे औचित्य
+03. औचित्य साधून राज्यभरात
+04. मंत्री नितीन गडकरी
+05. श्री संत रविदास
+06. वर्षाचे औचित्य साधून
+07. कार्यक्रमांचे आयोजन नागपूर
+08. महामार्ग मंत्री नितीन
+
+MANUAL CATEGORY:
+For each phrase manually mark one:
+  USEFUL / GENERIC / GRAMMATICAL / ENTITY_LIKE / FRAGMENT
+Example:
+  व्या जयंती वर्षाचे -> USEFUL
+
+
+================================================================================
+MANUAL AUDIT SUMMARY
+================================================================================
+
+Fill after manual review:
+USEFUL: ____
+GENERIC: ____
+GRAMMATICAL: ____
+ENTITY_LIKE: ____
+FRAGMENT: ____
